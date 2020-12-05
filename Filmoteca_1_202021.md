@@ -14,26 +14,33 @@ PROGRAMA
 
 ***
 
-# PREÁMBULO
+## PREÁMBULO
 
-Enrique HERRERA-VIEDMA; Javier LÓPEZ-GIJÓN (2013). Libraries Social Role in the Information Age. Science, Vol. 339, 22 March 2013.
+# Enrique HERRERA-VIEDMA; Javier LÓPEZ-GIJÓN (2013). Libraries Social Role in the Information Age. Science, Vol. 339, 22 March 2013.
+
 https://drive.google.com/file/d/1DMIT-F-mTp8EvrT015F90tWgB-YDxuZd/view?usp=sharing
 
-The James B. Hunt Jr. Library
+- - -
+
+# The James B. Hunt Jr. Library
+
 https://www.lib.ncsu.edu/huntlibrary
 
-Seattle Central Library
+# Seattle Central Library
+
 http://oma.eu/projects/seattle-central-library
 
-Arlington Heights Memorial Library
+# Arlington Heights Memorial Library
+
 http://www.ahml.info/
 
-UVU Library
+# UVU Library
+
 https://www.uvu.edu/library/
 
 ***
 
-# DIRECCIONES CAMBIANTES EN EL ESCENARIO CINEMATOGRÁFICO; CINEFILIA Y CREACIÓN FÍLMICA DIGITAL
+## DIRECCIONES CAMBIANTES EN EL ESCENARIO CINEMATOGRÁFICO; CINEFILIA Y CREACIÓN FÍLMICA DIGITAL
 
 ### Im Lauf der Zeit (Dir. Wim Wenders, 1976)
 xxx
@@ -78,7 +85,7 @@ xxx
 
 ***
 
-# FILMOTECAS EN LA ENCRUCIJADA (EPÍLOGO)
+## FILMOTECAS EN LA ENCRUCIJADA (EPÍLOGO)
 
 ### Pablo GARCÍA CASADO; Jordi ALBERICH PASCUAL (2014). Filmotecas en la encrucijada. Función y expansión de la actividad filmotecaria en el nuevo escenario digital. El profesional de la información, Enero-Febrero, Vol.23(1), EPI, Barcelona, pp. 59-64.
 https://drive.google.com/file/d/19lem2h4a_Jlcfyma8U0ka0hiQdew5A38/view?usp=sharing
