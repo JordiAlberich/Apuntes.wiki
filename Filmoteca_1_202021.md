@@ -14,7 +14,7 @@ PROGRAMA
 
 ***
 
-## PREÁMBULO
+## I. PREÁMBULO
 
 ### Enrique HERRERA-VIEDMA; Javier LÓPEZ-GIJÓN (2013). Libraries Social Role in the Information Age. Science, Vol. 339, 22 March 2013.
 
@@ -40,7 +40,7 @@ https://www.uvu.edu/library/
 
 ***
 
-## DIRECCIONES CAMBIANTES EN EL ESCENARIO CINEMATOGRÁFICO; CINEFILIA Y CREACIÓN FÍLMICA DIGITAL
+## II. DIRECCIONES CAMBIANTES EN EL ESCENARIO CINEMATOGRÁFICO; CINEFILIA Y CREACIÓN FÍLMICA DIGITAL
 
 ### Im Lauf der Zeit (Dir. Wim Wenders, 1976)
 xxx
@@ -85,7 +85,7 @@ xxx
 
 ***
 
-## FILMOTECAS EN LA ENCRUCIJADA (EPÍLOGO)
+## III. EPÍLOGO 
 
 ### Pablo GARCÍA CASADO; Jordi ALBERICH PASCUAL (2014). Filmotecas en la encrucijada. Función y expansión de la actividad filmotecaria en el nuevo escenario digital. El profesional de la información, Enero-Febrero, Vol.23(1), EPI, Barcelona, pp. 59-64.
 https://drive.google.com/file/d/19lem2h4a_Jlcfyma8U0ka0hiQdew5A38/view?usp=sharing
