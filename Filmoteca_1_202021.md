@@ -16,25 +16,25 @@ PROGRAMA
 
 ## PREÁMBULO
 
-# Enrique HERRERA-VIEDMA; Javier LÓPEZ-GIJÓN (2013). Libraries Social Role in the Information Age. Science, Vol. 339, 22 March 2013.
+### Enrique HERRERA-VIEDMA; Javier LÓPEZ-GIJÓN (2013). Libraries Social Role in the Information Age. Science, Vol. 339, 22 March 2013.
 
 https://drive.google.com/file/d/1DMIT-F-mTp8EvrT015F90tWgB-YDxuZd/view?usp=sharing
 
 - - -
 
-# The James B. Hunt Jr. Library
+### The James B. Hunt Jr. Library
 
 https://www.lib.ncsu.edu/huntlibrary
 
-# Seattle Central Library
+### Seattle Central Library
 
 http://oma.eu/projects/seattle-central-library
 
-# Arlington Heights Memorial Library
+### Arlington Heights Memorial Library
 
 http://www.ahml.info/
 
-# UVU Library
+### UVU Library
 
 https://www.uvu.edu/library/
 
