@@ -78,10 +78,10 @@ http://www.upv.es/laboluz/revista/pages/numero5/rev-5/manovich.htm
 - - -
 
 ### The Third & The Seventh (Dir. Álex Román, 2009)
-xxx
+https://drive.google.com/file/d/1y1S31Tbvc-Ue076TdAKUBINxOmpklGyR/view?usp=sharing
 
 ### Capturing Avatar (Dir. James Cameron, 2010)
-xxx
+https://drive.google.com/file/d/13Wl7HiyG9iRi6vLx5bQ0k5P7SeYCipAG/view?usp=sharing
 
 ***
 
