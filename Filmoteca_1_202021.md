@@ -48,6 +48,7 @@ https://www.uvu.edu/library/
 
 ### Manuel J. LOMBARDO, Adiós a la Historia del cine, 2012
 https://drive.google.com/file/d/1CAgZK4ah44bZc6785TPhMnxKskNuUuaW/view?usp=sharing
+
 http://blogs.grupojoly.com/cine-y-otras-castastrofes/tag/manovich/ 
 
 ### Esteve RIAMBAU, El cine en la era digital, 2014
