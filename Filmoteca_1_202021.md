@@ -43,7 +43,6 @@ https://www.uvu.edu/library/
 ## II. DIRECCIONES CAMBIANTES EN EL ESCENARIO CINEMATOGRÁFICO; CINEFILIA Y CREACIÓN FÍLMICA DIGITAL
 
 ### Im Lauf der Zeit (Dir. Wim Wenders, 1976)
-xxx
 
 - - -
 
@@ -78,7 +77,7 @@ http://www.upv.es/laboluz/revista/pages/numero5/rev-5/manovich.htm
 - - -
 
 ### The Third & The Seventh (Dir. Álex Román, 2009)
-https://drive.google.com/file/d/1y1S31Tbvc-Ue076TdAKUBINxOmpklGyR/view?usp=sharing
+https://vimeo.com/7809605
 
 ### Capturing Avatar (Dir. James Cameron, 2010)
 https://drive.google.com/file/d/13Wl7HiyG9iRi6vLx5bQ0k5P7SeYCipAG/view?usp=sharing
