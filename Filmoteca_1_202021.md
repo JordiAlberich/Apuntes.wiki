@@ -7,12 +7,12 @@ PROGRAMA
 
 * Las filmotecas: justificación, interés y razón de ser.
 * El archivo NO-DO.
-* **De filmotecas a centros de conservación y difusión de la cultura audiovisual y multimedia.**
-* **Direcciones cambiantes en la gestión y accesibilidad digital a la cinematografía.**
 * Fondos fílmicos. Fundamentos y desarrollo. La recuperación y preservación de soportes cinematográficos.
 * El caso de la Filmoteca de Andalucía. El Centro de documentación cinematográfica. La programación cinematográfica.
 * La digitalización del patrimonio audiovisual.
 * Normas internacionales y organismos para la conservación fílmica digital.
+* **De filmotecas a centros de conservación y difusión de la cultura audiovisual y multimedia.**
+* **Direcciones cambiantes en la gestión y accesibilidad digital a la cinematografía.**
 
 ***
 
@@ -50,11 +50,11 @@ https://drive.google.com/file/d/11fIKZNHP15l8Q0hwAojHOnrjPFCBPFdm/view?usp=shari
 - - -
 
 ### Manuel J. LOMBARDO, Adiós a la Historia del cine, 2012
-https://drive.google.com/file/d/1CAgZK4ah44bZc6785TPhMnxKskNuUuaW/view?usp=sharing                                       
+https://drive.google.com/file/d/1CAgZK4ah44bZc6785TPhMnxKskNuUuaW/view?usp=sharing                                                       
 http://blogs.grupojoly.com/cine-y-otras-castastrofes/tag/manovich/ 
 
 ### Esteve RIAMBAU, El cine en la era digital, 2014
-https://drive.google.com/file/d/1VxzGYspp600kWAcYbVlyOxoLrdui_LCy/view?usp=sharing
+https://drive.google.com/file/d/1VxzGYspp600kWAcYbVlyOxoLrdui_LCy/view?usp=sharing             
 http://bid.ub.edu/es/33/riambau2.htm
 
 - - -
@@ -70,11 +70,11 @@ http://sociedad.elpais.com/sociedad/2012/11/02/actualidad/1351882349_528064.html
 - - -
 
 ### Ángel QUINTANA, Después del cine. Imagen y realidad en la era digital, 2011
-https://drive.google.com/file/d/1jF470_7VmWKNKcgZmhUYJ5CJGEeLdmVt/view?usp=sharing
+https://drive.google.com/file/d/1jF470_7VmWKNKcgZmhUYJ5CJGEeLdmVt/view?usp=sharing                
 http://www.acantilado.es/catalogo/despues-del-cine-566.htm  
 
 ### Lev MANOVICH, ¿Qué es el cine digital?, 1995
-https://drive.google.com/file/d/1nUzDPbs_fscPFYKL5C581sjMqJjGsVzo/view?usp=sharing
+https://drive.google.com/file/d/1nUzDPbs_fscPFYKL5C581sjMqJjGsVzo/view?usp=sharing 
 http://www.upv.es/laboluz/revista/pages/numero5/rev-5/manovich.htm 
 
 - - -
