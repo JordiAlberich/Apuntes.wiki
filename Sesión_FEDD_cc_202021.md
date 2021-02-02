@@ -15,9 +15,9 @@ Lo hago sólo por-desde mi voluntad de colaborar con la iniciativa, loable, de g
 
 PREÁMBULO DOBLE
 
-incremento, explosión, crecimiento exponencial como docentes ... difundir, facilitar, publicar, compartir, 
+1. Incremento, explosión, crecimiento exponencial contenidos docentes on ... difundir, facilitar, publicar, compartir, 
 
-auge, movimiento por la ciencia abierta, declaración DORA, Open Data, Open Knowledge Foundation, MOOCs, ... OpenCourseWare
+2. auge, movimiento por la ciencia abierta, declaración DORA, Open Data, Open Knowledge Foundation, MOOCs, ... OpenCourseWare (over 1.4 billion works have been shared and counting!)
 
 
 CONTEXTO/PRECEDENTES HISTÓRICOS
@@ -33,19 +33,24 @@ LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
 - Las licencias Creative Commons persiguen facilitar la redistribución de 'algo'
 
-('CC traffic light')
+![](https://lh3.googleusercontent.com/proxy/29GUet5ouRQ8SRPLJrwuItgnipqUKAmTNyEb3KdB7zX5jU69Ps_6HFangxtFDgqs2G5Yvv7tgsme-5YTDRaYio_I3NiDZYn0K9_2tWsu0cKArNhcmJMkG_q3f8PnycKchuSmchPSHKB0l0LWkJ-hijyHXacmF8Qs4aG9IUJfimRuL9r_WlVv)
 
-- over 1.4 billion works have been shared and counting!
+- "Some rights reserved"
 
 
 LICENCIAS CREATIVE COMMONS: MÓDULOS (4) 
 
 - Attribution / Atribución (BY), requiere la referencia al autor original.
+
 - Share Alike / Compartir Igual (SA), permite obras derivadas bajo la misma licencia o similar (posterior u otra versión por estar en distinta jurisdicción).
+
 - Non-Commercial / No Comercial (NC), obliga a que la obra no sea utilizada con fines comerciales.
+
 - No Derivative Works / No Derivadas (ND), no permite modificar la obra de ninguna manera.
 
 LICENCIAS CREATIVE COMMONS: TIPOS (6)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/1043px-Creative_Commons_Semaforoa.svg.png)
 
 Attribution / Atribución (CC BY).
 Attribution Share Alike / Atribución-CompartirIgual (CC BY-SA).
@@ -59,7 +64,9 @@ LICENCIAS CREATIVE COMMONS: COMO HACER USO
 https://creativecommons.org/
 
 https://creativecommons.org/faq/
+
 https://creativecommons.org/licenses/?lang=es_ES
+
 https://creativecommons.org/share-your-work/
 
 ALGUNOS EJEMPLOS 
