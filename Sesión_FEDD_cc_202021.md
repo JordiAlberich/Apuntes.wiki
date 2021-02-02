@@ -45,7 +45,7 @@ LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
 CREATIVE COMMONS TRAFFIC LIGHT
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/782px-Creative_Commons_Semaforoa.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/611px-Creative_Commons_Semaforoa.svg.png)
 
 ***
 
