@@ -39,7 +39,13 @@ LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
 (2) "Some rights reserved"
 
-![](https://ikusimakusi.eus/wp-content/uploads/2018/07/cc-traffic-light-3.0-400px.png)
+
+***
+
+
+CREATIVE COMMONS TRAFFIC LIGHT
+
+![](https://ikusimakusi.eus/pub/2018/cc-traffic-light-3.0.svg)
 
 ***
 
