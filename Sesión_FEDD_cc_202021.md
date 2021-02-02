@@ -1,6 +1,5 @@
-# Apuntes sesión licencias Creative Commons FEDD FCD-UGR 2020-21
-
-# Jordi Alberich Pascual
+## Apuntes sesión licencias Creative Commons FEDD FCD-UGR 2020-21
+### Jordi Alberich Pascual
 
 ![](https://www.redeszone.net/app/uploads-redeszone.net/2014/01/creativecommons_main.png)
 
