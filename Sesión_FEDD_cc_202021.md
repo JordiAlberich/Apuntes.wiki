@@ -6,7 +6,7 @@
 
 ### DECLARACIÓN PREVIA
 
-"NO soy experto en derecho, NO soy experto en licencias digitales ... hablo sólo como creador de contenidos docentes que ha empleado licencias CC en su propio quehacer docente e investigador de la última década, desde mi voluntad de colaborar con la iniciativa, loable, de gran interés, de los equipos FEDD de la Facultad de Comunicación y Documentación de la Universidad de Granada."
+"NO soy experto en derecho, NO soy experto en licencias digitales ... hablo sólo como creador de contenidos docentes que ha empleado licencias CC en su propio quehacer docente e investigador a lo largo de la última década, desde mi voluntad de colaborar con la iniciativa, loable, de gran interés, de formación del Equipo para la Docencia Digital (FEDD) de la Facultad de Comunicación y Documentación de la Universidad de Granada."
 
 ***
 
