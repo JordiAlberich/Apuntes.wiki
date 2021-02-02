@@ -15,10 +15,14 @@ Lo hago sólo por-desde mi voluntad de colaborar con la iniciativa, loable, de g
 
 PREÁMBULO DOBLE
 
-1. Incremento, explosión, crecimiento exponencial contenidos docentes on ... difundir, facilitar, publicar, compartir, 
+1. Incremento, explosión, crecimiento exponencial contenidos docentes digitales/on-line ... 
 
-2. auge, movimiento por la ciencia abierta, declaración DORA, Open Data, Open Knowledge Foundation, MOOCs, ... OpenCourseWare (over 1.4 billion works have been shared and counting!)
+2. Auge del movimiento por la ciencia abierta, declaración DORA, cultura de datos abiertos, Open Knowledge Foundation, MOOCs, OpenCourseWare 
 
+(over 1.4 billion works have been shared and counting!)
+
+
+***
 
 CONTEXTO/PRECEDENTES HISTÓRICOS
 
@@ -29,13 +33,17 @@ CONTEXTO/PRECEDENTES HISTÓRICOS
 2001, Creative Commons Foundation, Lawrence LESSIG et al, ...
 
 
+***
+
 LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
-- Las licencias Creative Commons persiguen facilitar la redistribución de 'algo'
+(1) Las licencias Creative Commons persiguen facilitar la redistribución de 'algo': difundir, facilitar el acceso, publicar, compartir, ...
 
-![](https://lh3.googleusercontent.com/proxy/29GUet5ouRQ8SRPLJrwuItgnipqUKAmTNyEb3KdB7zX5jU69Ps_6HFangxtFDgqs2G5Yvv7tgsme-5YTDRaYio_I3NiDZYn0K9_2tWsu0cKArNhcmJMkG_q3f8PnycKchuSmchPSHKB0l0LWkJ-hijyHXacmF8Qs4aG9IUJfimRuL9r_WlVv)
+(2) "Some rights reserved"
 
-- "Some rights reserved"
+![](https://ikusimakusi.eus/wp-content/uploads/2018/07/cc-traffic-light-3.0-400px.png)
+
+***
 
 
 LICENCIAS CREATIVE COMMONS: MÓDULOS (4) 
@@ -50,14 +58,21 @@ LICENCIAS CREATIVE COMMONS: MÓDULOS (4)
 
 LICENCIAS CREATIVE COMMONS: TIPOS (6)
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/1043px-Creative_Commons_Semaforoa.svg.png)
+
 
 Attribution / Atribución (CC BY).
+
 Attribution Share Alike / Atribución-CompartirIgual (CC BY-SA).
+
 Attribution NoDerivatives / Atribución-NoDerivadas (CC BY-ND).
+
 Attribution Non-Commercial / Atribución-NoComercial (CC BY-NC).
+
 Attribution Non-Commercial Share Alike / Atribución-NoComercial-CompartirIgual (CC BY-NC-SA).
+
 Attribution Non-Commercial No Derivatives / Atribución-NoComercial-NoDerivadas (CC BY-NC-ND).
+
+***
 
 LICENCIAS CREATIVE COMMONS: COMO HACER USO
 
@@ -68,6 +83,8 @@ https://creativecommons.org/faq/
 https://creativecommons.org/licenses/?lang=es_ES
 
 https://creativecommons.org/share-your-work/
+
+***
 
 ALGUNOS EJEMPLOS 
 
@@ -80,6 +97,9 @@ a ciencia cerca
 mmdd uoc 
 
 artnodes
+
+
+***
 
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
