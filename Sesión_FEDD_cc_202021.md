@@ -4,11 +4,9 @@
 
 ***
 
-DECLARACIÓN PREVIA
+### DECLARACIÓN PREVIA
 
-NO soy experto en derecho, NO soy experto en licencias digitales ... hablo desde-como un creador de contenido 'medio', que ha conocido y experimentado el uso de licencias CC en su quehacer docente e investigador en la última década, desde el que me atrevo a hablar, poco más
-
-Lo hago sólo por-desde mi voluntad de colaborar con la iniciativa, loable, de gran interés, de los FEDD ...
+"NO soy experto en derecho, NO soy experto en licencias digitales ... hablo sólo como creador de contenidos docentes que ha empleado licencias CC en su propio quehacer docente e investigador de la última década, desde mi voluntad de colaborar con la iniciativa, loable, de gran interés, de los equipos FEDD de la Facultad de Comunicación y Documentación de la Universidad de Granada."
 
 ***
 
