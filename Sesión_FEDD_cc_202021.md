@@ -45,7 +45,7 @@ LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
 CREATIVE COMMONS TRAFFIC LIGHT
 
-![](https://ikusimakusi.eus/pub/2018/cc-traffic-light-3.0.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/782px-Creative_Commons_Semaforoa.svg.png)
 
 ***
 
