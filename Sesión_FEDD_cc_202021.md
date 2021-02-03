@@ -102,16 +102,17 @@ _https://creativecommons.org/faq/_
 
 ALGUNOS (AUTO)EJEMPLOS 
 
+PRADO
+
 mmdd master icc
 
-ppt 1A cdnca
+presentación cdnca
 
 a ciencia cerca
 
 mmdd uoc 
 
 artnodes
-
 
 ***
 
