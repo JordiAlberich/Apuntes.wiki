@@ -58,24 +58,24 @@ LICENCIAS CREATIVE COMMONS: MÓDULOS/ICONOS/PICTOGRAMAS (4)
 
 LICENCIAS CREATIVE COMMONS: TIPOS (6)
 
-![](http://blog.aulaformativa.com/wp-content/uploads/2017/01/como-funcionan-licencias-creative-commons-tipo-licencias.jpg)
+![](https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/hrs3/fileadmin/user_upload/area_docencia/formacion_continua/creative_commons.jpg)
 
-Attribution / Atribución (CC BY).
-
-
-Attribution Share Alike / Atribución-CompartirIgual (CC BY-SA).
+**Attribution / Atribución (CC BY).**
 
 
-Attribution NoDerivatives / Atribución-NoDerivadas (CC BY-ND).
+**Attribution Share Alike / Atribución-CompartirIgual (CC BY-SA).**
 
 
-Attribution Non-Commercial / Atribución-NoComercial (CC BY-NC).
+**Attribution NoDerivatives / Atribución-NoDerivadas (CC BY-ND).**
 
 
-Attribution Non-Commercial Share Alike / Atribución-NoComercial-CompartirIgual (CC BY-NC-SA).
+**Attribution Non-Commercial / Atribución-NoComercial (CC BY-NC).**
 
 
-Attribution Non-Commercial No Derivatives / Atribución-NoComercial-NoDerivadas (CC BY-NC-ND).
+**Attribution Non-Commercial Share Alike / Atribución-NoComercial-CompartirIgual (CC BY-NC-SA).**
+
+
+**Attribution Non-Commercial No Derivatives / Atribución-NoComercial-NoDerivadas (CC BY-NC-ND).**
 
 ***
 CREATIVE COMMONS TRAFFIC LIGHT
@@ -83,7 +83,7 @@ CREATIVE COMMONS TRAFFIC LIGHT
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/611px-Creative_Commons_Semaforoa.svg.png)
 
 ***
-LICENCIAS CREATIVE COMMONS: COMO HACER USO
+LICENCIAS CREATIVE COMMONS: GUÍA DE USO
 
 https://creativecommons.org/
 
