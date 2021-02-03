@@ -58,7 +58,7 @@ LICENCIAS CREATIVE COMMONS: MÓDULOS/ICONOS/PICTOGRAMAS (4)
 
 LICENCIAS CREATIVE COMMONS: TIPOS (6)
 
-![](https://www.andaluciacompromisodigital.org/wp-content/uploads/2017/04/creative-commons-icons.png)
+![](http://blog.aulaformativa.com/wp-content/uploads/2017/01/como-funcionan-licencias-creative-commons-tipo-licencias.jpg)
 
 Attribution / Atribución (CC BY).
 
