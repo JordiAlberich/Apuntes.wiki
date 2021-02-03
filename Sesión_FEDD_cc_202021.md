@@ -62,7 +62,7 @@ LICENCIAS CREATIVE COMMONS: MÓDULOS (4)
 
 LICENCIAS CREATIVE COMMONS: TIPOS (6)
 
-![](https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/hrs3/fileadmin/user_upload/area_docencia/formacion_continua/creative_commons.jpg)
+![](https://drive.google.com/file/d/1Lf3hYBzGKmntxIPqnSF_0sU1ZyS2NzjO/view?usp=sharing)
 
 **Attribution / Atribución (CC BY).**
 
@@ -100,7 +100,7 @@ https://creativecommons.org/choose
 
 ***
 
-ALGUNOS EJEMPLOS 
+ALGUNOS (AUTO)EJEMPLOS 
 
 mmdd master icc
 
