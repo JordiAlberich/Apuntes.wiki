@@ -62,7 +62,7 @@ LICENCIAS CREATIVE COMMONS: MÓDULOS (4)
 
 LICENCIAS CREATIVE COMMONS: TIPOS (6)
 
-![](https://drive.google.com/file/d/1Lf3hYBzGKmntxIPqnSF_0sU1ZyS2NzjO/view?usp=sharing)
+![](https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/hrs3/fileadmin/user_upload/area_docencia/formacion_continua/creative_commons.jpg)
 
 **Attribution / Atribución (CC BY).**
 
@@ -87,16 +87,16 @@ CREATIVE COMMONS TRAFFIC LIGHT
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/489px-Creative_Commons_Semaforoa.svg.png)
 
 ***
-LICENCIAS CREATIVE COMMONS: GUÍA DE USO
+LICENCIAS CREATIVE COMMONS: USO
 
 _Sobre las licencias CC_
 https://creativecommons.org/licenses/?lang=es_ES
 
-FAQs CC
+_Creative Commons FAQs_ 
 _https://creativecommons.org/faq/_
 
-_Selector de licencia CC_
-https://creativecommons.org/choose
+**_Selector de licencia CC_**
+**https://creativecommons.org/choose**
 
 ***
 
