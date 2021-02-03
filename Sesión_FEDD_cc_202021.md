@@ -41,8 +41,12 @@ LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
 
 ***
+LICENCIAS CREATIVE COMMONS: CAPAS (3)
 
-LICENCIAS CREATIVE COMMONS: MÓDULOS/ICONOS/PICTOGRAMAS (4) 
+
+***
+
+LICENCIAS CREATIVE COMMONS: MÓDULOS (4) 
 
 ![](https://s3.amazonaws.com/libapps/accounts/53051/images/cc-icons.jpg)
 
@@ -80,18 +84,19 @@ LICENCIAS CREATIVE COMMONS: TIPOS (6)
 ***
 CREATIVE COMMONS TRAFFIC LIGHT
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/611px-Creative_Commons_Semaforoa.svg.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/489px-Creative_Commons_Semaforoa.svg.png)
 
 ***
 LICENCIAS CREATIVE COMMONS: GUÍA DE USO
 
-https://creativecommons.org/
-
-https://creativecommons.org/faq/
-
+_Sobre las licencias CC_
 https://creativecommons.org/licenses/?lang=es_ES
 
-https://creativecommons.org/share-your-work/
+FAQs CC
+_https://creativecommons.org/faq/_
+
+_Selector de licencia CC_
+https://creativecommons.org/choose
 
 ***
 
