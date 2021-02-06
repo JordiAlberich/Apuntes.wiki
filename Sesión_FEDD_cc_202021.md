@@ -105,7 +105,7 @@ https://creativecommons.org/faq/
 **Selector de licencia CC**
 **https://creativecommons.org/choose**
 
-_Uso de licencias Creative Commons en obras/contenidos ON-LINE _
+_Uso de licencias Creative Commons en obras/contenidos ON-LINE_
  
 _Uso de licencias Creative Commons en obras/contenidos OFF-LINE_
 
