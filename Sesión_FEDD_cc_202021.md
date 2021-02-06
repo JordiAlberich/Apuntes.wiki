@@ -103,7 +103,8 @@ _https://creativecommons.org/faq/_
 ### **_Selector de licencia CC_**
 ### **https://creativecommons.org/choose**
 
-*Para OBRA/DOCUMENTO/MATERIAL ON-LINE  
+*Para OBRA/DOCUMENTO/MATERIAL ON-LINE 
+ 
 *Para OBRA/DOCUMENTO/MATERIAL OFF-LINE
 
 ![](http://cv.uoc.edu/webapps/campus/estudiant/estudiant/permalink/eb54cc56-28ca-11eb-89d7-0e215763260e.svg)
