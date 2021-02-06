@@ -54,13 +54,13 @@ _**(over 1.4 billion works have been shared and counting!)**_
 
 ![](https://s3.amazonaws.com/libapps/accounts/53051/images/cc-icons.jpg)
 
-**Attribution / Atribución (BY)**, requiere la referencia al autor original.
+Attribution / Atribución (BY), requiere la referencia al autor original.
 
-**Non-Commercial / No Comercial (NC)**, obliga a que la obra no sea utilizada con fines comerciales.
+Non-Commercial / No Comercial (NC), obliga a que la obra no sea utilizada con fines comerciales.
 
-**No Derivative Works / No Derivadas (ND)**, no permite modificar la obra de ninguna manera.
+No Derivative Works / No Derivadas (ND), no permite modificar la obra de ninguna manera.
 
-**Share Alike / Compartir Igual (SA)**, permite obras derivadas bajo la misma licencia o similar (posterior u otra versión por estar en distinta jurisdicción)
+Share Alike / Compartir Igual (SA), permite obras derivadas bajo la misma licencia o similar (posterior u otra versión por estar en distinta jurisdicción).
 
 ***
 
