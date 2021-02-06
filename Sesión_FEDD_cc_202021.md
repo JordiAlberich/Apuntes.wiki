@@ -19,8 +19,6 @@ CONTEXTO DOBLE DEL USO DE LICENCIAS CC
 
 _**(over 1.4 billion works have been shared and counting!)**_
 
-![](https://lh5.googleusercontent.com/pFbRGagEWKuD4yre3ZvHQhK-cddqVyoFnqyd2koe-JYGFJDILiY3RxXXAFcRcDoJ3t4QRlqTLN6q_6SWtE7eqazHv6ZjNxYZovDhsM_da4W-PaOiZAjJ=w1280)
-
 ***
 
 CONTEXTO/PRECEDENTES HISTÓRICOS (3)
@@ -39,6 +37,8 @@ LICENCIAS CREATIVE COMMONS: CLAVES (2)
 (1) Persiguen facilitar la redistribución de 'algo': difundir, facilitar el acceso, publicar, compartir, ...
 
 (2) ... pero reservando algunos derechos ("Some rights reserved")
+
+![](https://lh3.googleusercontent.com/pfX2Y_Q_12toK_9KQbNzM-DhSOgDgqZcUtPOLO8jo8cOtKqbGtu6nfsG1ZB4ezjer1wUx2cIUUTcqesHe_TSoZq-kyNEGBlHxq6NrLA9nyiN2axHaA=w1280)
 
 
 ***
