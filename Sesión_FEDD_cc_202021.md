@@ -38,7 +38,7 @@ LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
 (2) ... pero reservando algunos derechos ("Some rights reserved")
 
-![](https://lh3.googleusercontent.com/pfX2Y_Q_12toK_9KQbNzM-DhSOgDgqZcUtPOLO8jo8cOtKqbGtu6nfsG1ZB4ezjer1wUx2cIUUTcqesHe_TSoZq-kyNEGBlHxq6NrLA9nyiN2axHaA=w1280)
+![](https://lh6.googleusercontent.com/_U62_0kWE-xHoh9Do5POAQa3jeQxKOXD6pODUg0Vcfb2BA2SQVnp3iDXqagNk2oRnC-s6U9IH_T_1qEt80CSuq2JTEpGPZusJB_TPyHw39Acl0fdChc=w1280)
 
 
 ***
