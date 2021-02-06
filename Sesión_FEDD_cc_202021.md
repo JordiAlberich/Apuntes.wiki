@@ -11,7 +11,7 @@
 ***
 
 
-CONTEXTO DOBLE DEL USO DE LICENCIAS CC
+### CONTEXTO DOBLE DEL USO DE LICENCIAS CC
 
 (1) Incremento, explosión, crecimiento exponencial de difusión/publicación de contenidos docentes on-line ... 
 
@@ -21,7 +21,7 @@ _**(over 1.4 billion works have been shared and counting!)**_
 
 ***
 
-CONTEXTO/PRECEDENTES HISTÓRICOS (3)
+### CONTEXTO/PRECEDENTES HISTÓRICOS (3)
 
 1985, Free Software Foundation (Richard Stallman), Copyleft, General Public License (GPL), ... 
 
@@ -32,14 +32,14 @@ CONTEXTO/PRECEDENTES HISTÓRICOS (3)
 
 ***
 
-LICENCIAS CREATIVE COMMONS: CLAVES (2)
+### LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
 (1) Persiguen facilitar la redistribución de 'algo': difundir, facilitar el acceso, publicar, compartir, ...
 
 (2) ... pero reservando algunos derechos ("Some rights reserved")
 
 ***
-LICENCIAS CREATIVE COMMONS: CAPAS (3)
+### LICENCIAS CREATIVE COMMONS: CAPAS (3)
 
 (1) Capa de Código Legal
 
@@ -50,7 +50,7 @@ LICENCIAS CREATIVE COMMONS: CAPAS (3)
 
 ***
 
-LICENCIAS CREATIVE COMMONS: MÓDULOS (4) 
+### LICENCIAS CREATIVE COMMONS: MÓDULOS (4) 
 
 ![](https://s3.amazonaws.com/libapps/accounts/53051/images/cc-icons.jpg)
 
@@ -64,7 +64,7 @@ LICENCIAS CREATIVE COMMONS: MÓDULOS (4)
 
 ***
 
-LICENCIAS CREATIVE COMMONS: TIPOS (6)
+### LICENCIAS CREATIVE COMMONS: TIPOS (6)
 
 ![](https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/hrs3/fileadmin/user_upload/area_docencia/formacion_continua/creative_commons.jpg)
 
@@ -87,12 +87,12 @@ LICENCIAS CREATIVE COMMONS: TIPOS (6)
 
 
 ***
-CREATIVE COMMONS TRAFFIC LIGHT
+### CREATIVE COMMONS TRAFFIC LIGHT
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/489px-Creative_Commons_Semaforoa.svg.png)
 
 ***
-LICENCIAS CREATIVE COMMONS: USO
+### LICENCIAS CREATIVE COMMONS: SELECCIÓN Y USO
 
 _Sobre las licencias CC_
 _https://creativecommons.org/_
@@ -106,15 +106,13 @@ _https://creativecommons.org/faq/_
 *Para OBRA/DOCUMENTO/MATERIAL ON-LINE  
 *Para OBRA/DOCUMENTO/MATERIAL OFF-LINE
 
-***
-
 ![](http://cv.uoc.edu/webapps/campus/estudiant/estudiant/permalink/eb54cc56-28ca-11eb-89d7-0e215763260e.svg)
 
 Fuente: http://biblioteca.uoc.edu/sites/default/files/copyright_Es.pdf
 
 ***
 
-ALGUNOS (AUTO)EJEMPLOS 
+### ALGUNOS (AUTO)EJEMPLOS 
 
 PRADO
 
