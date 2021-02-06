@@ -15,14 +15,15 @@ CONTEXTO DOBLE DEL USO DE LICENCIAS CC
 
 (1) Incremento, explosión, crecimiento exponencial de difusión/publicación de contenidos docentes on-line ... 
 
-(2) Auge del movimiento por la ciencia abierta, declaración DORA, cultura de datos abiertos, Open Knowledge Foundation, MOOCs, OpenCourseWare 
+(2) Auge del movimiento por la ciencia abierta, declaración DORA, cultura de datos abiertos, Open Knowledge Foundation, MOOCs, OpenCourseWare ...
 
 _**(over 1.4 billion works have been shared and counting!)**_
 
+![](https://lh4.googleusercontent.com/_JIy0xbsr9DRbAh1mEe6FzkzPLj7kUXH5KtzI-EmH-L0ylJ4s-aXRmxRQp9M6w11iq1WZxwZz55Qy3KmHJ09bY0lMibdoNk-YKgUHWu2Ux09Z5VO6PM=w1280)
 
 ***
 
-CONTEXTO/PRECEDENTES HISTÓRICOS
+CONTEXTO/PRECEDENTES HISTÓRICOS (3)
 
 1985, Free Software Foundation (Richard Stallman), Copyleft, General Public License (GPL), ... 
 
@@ -42,6 +43,12 @@ LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
 ***
 LICENCIAS CREATIVE COMMONS: CAPAS (3)
+
+(1) Capa de Código Legal
+
+(2) Capa de resumen de la licencia o "legible por humanos"
+
+(3) Capa de software o "legible por máquinas"
 
 
 ***
