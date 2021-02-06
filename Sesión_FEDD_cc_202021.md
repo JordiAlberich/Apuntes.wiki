@@ -38,9 +38,6 @@ LICENCIAS CREATIVE COMMONS: CLAVES (2)
 
 (2) ... pero reservando algunos derechos ("Some rights reserved")
 
-![](https://lh6.googleusercontent.com/_U62_0kWE-xHoh9Do5POAQa3jeQxKOXD6pODUg0Vcfb2BA2SQVnp3iDXqagNk2oRnC-s6U9IH_T_1qEt80CSuq2JTEpGPZusJB_TPyHw39Acl0fdChc=w1280)
-
-
 ***
 LICENCIAS CREATIVE COMMONS: CAPAS (3)
 
