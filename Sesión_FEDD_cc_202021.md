@@ -91,24 +91,26 @@ _**(over 1.4 billion works have been shared and counting!)**_
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Creative_Commons_Semaforoa.svg/489px-Creative_Commons_Semaforoa.svg.png)
 
+Fuente: https://es.wikipedia.org/wiki/Archivo:Creative_Commons_Semaforoa.svg
+
 ***
 ### LICENCIAS CREATIVE COMMONS: SELECCIÓN Y USO
 
-_Sobre las licencias CC_
-_https://creativecommons.org/_
+Sobre las licencias CC
+https://creativecommons.org/
 
-_Creative Commons FAQs_ 
-_https://creativecommons.org/faq/_
+Creative Commons FAQs
+https://creativecommons.org/faq/
 
-### **_Selector de licencia CC_**
-### **https://creativecommons.org/choose**
+**Selector de licencia CC**
+**https://creativecommons.org/choose**
 
-*Para OBRA/CONTENIDO ON-LINE 
+_Uso de licencias Creative Commons en obras/contenidos ON-LINE _
  
-*Para OBRA/CONTENIDO OFF-LINE
+_Uso de licencias Creative Commons en obras/contenidos OFF-LINE_
 
 ***
-¿QUÉ SE PUEDE HACER CON UN CONTENIDO SEGÚN LA LICENCIA CREATIVE COMMONS QUE TENGA?
+### ¿QUÉ SE PUEDE HACER CON UN CONTENIDO SEGÚN LA LICENCIA CREATIVE COMMONS QUE TENGA?
 
 ![](http://cv.uoc.edu/webapps/campus/estudiant/estudiant/permalink/eb54cc56-28ca-11eb-89d7-0e215763260e.svg)
 
