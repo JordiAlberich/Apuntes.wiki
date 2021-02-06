@@ -54,13 +54,13 @@ _**(over 1.4 billion works have been shared and counting!)**_
 
 ![](https://s3.amazonaws.com/libapps/accounts/53051/images/cc-icons.jpg)
 
-Attribution / Atribución (BY), requiere la referencia al autor original.
+(1) Attribution / Atribución (BY), requiere la referencia al autor original.
 
-Non-Commercial / No Comercial (NC), obliga a que la obra no sea utilizada con fines comerciales.
+(2) Non-Commercial / No Comercial (NC), obliga a que la obra no sea utilizada con fines comerciales.
 
-No Derivative Works / No Derivadas (ND), no permite modificar la obra de ninguna manera.
+(3) No Derivative Works / No Derivadas (ND), no permite modificar la obra de ninguna manera.
 
-Share Alike / Compartir Igual (SA), permite obras derivadas bajo la misma licencia o similar (posterior u otra versión por estar en distinta jurisdicción).
+(4) Share Alike / Compartir Igual (SA), permite obras derivadas bajo la misma licencia o similar (posterior u otra versión por estar en distinta jurisdicción).
 
 ***
 
@@ -68,22 +68,22 @@ Share Alike / Compartir Igual (SA), permite obras derivadas bajo la misma licenc
 
 ![](https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/hrs3/fileadmin/user_upload/area_docencia/formacion_continua/creative_commons.jpg)
 
-**Attribution / Atribución (CC BY).**
+(1) Attribution / Atribución (CC BY).
 
 
-**Attribution Share Alike / Atribución-CompartirIgual (CC BY-SA).**
+(2) Attribution Share Alike / Atribución-CompartirIgual (CC BY-SA).
 
 
-**Attribution NoDerivatives / Atribución-NoDerivadas (CC BY-ND).**
+(3) Attribution NoDerivatives / Atribución-NoDerivadas (CC BY-ND).
 
 
-**Attribution Non-Commercial / Atribución-NoComercial (CC BY-NC).**
+(4) Attribution Non-Commercial / Atribución-NoComercial (CC BY-NC).
 
 
-**Attribution Non-Commercial Share Alike / Atribución-NoComercial-CompartirIgual (CC BY-NC-SA).**
+(5) Attribution Non-Commercial Share Alike / Atribución-NoComercial-CompartirIgual (CC BY-NC-SA).
 
 
-**Attribution Non-Commercial No Derivatives / Atribución-NoComercial-NoDerivadas (CC BY-NC-ND).**
+(6) Attribution Non-Commercial No Derivatives / Atribución-NoComercial-NoDerivadas (CC BY-NC-ND).
 
 
 ***
