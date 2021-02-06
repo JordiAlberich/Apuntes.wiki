@@ -85,6 +85,7 @@ LICENCIAS CREATIVE COMMONS: TIPOS (6)
 
 **Attribution Non-Commercial No Derivatives / Atribución-NoComercial-NoDerivadas (CC BY-NC-ND).**
 
+
 ***
 CREATIVE COMMONS TRAFFIC LIGHT
 
@@ -94,13 +95,22 @@ CREATIVE COMMONS TRAFFIC LIGHT
 LICENCIAS CREATIVE COMMONS: USO
 
 _Sobre las licencias CC_
-https://creativecommons.org/licenses/?lang=es_ES
+_https://creativecommons.org/_
 
 _Creative Commons FAQs_ 
 _https://creativecommons.org/faq/_
 
-**_Selector de licencia CC_**
-**https://creativecommons.org/choose**
+### **_Selector de licencia CC_**
+### **https://creativecommons.org/choose**
+
+*Para OBRA/DOCUMENTO/MATERIAL ON-LINE  
+*Para OBRA/DOCUMENTO/MATERIAL OFF-LINE
+
+***
+
+![](http://cv.uoc.edu/webapps/campus/estudiant/estudiant/permalink/eb54cc56-28ca-11eb-89d7-0e215763260e.svg)
+
+Fuente: http://biblioteca.uoc.edu/sites/default/files/copyright_Es.pdf
 
 ***
 
