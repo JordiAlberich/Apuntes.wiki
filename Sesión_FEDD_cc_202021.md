@@ -19,7 +19,7 @@ CONTEXTO DOBLE DEL USO DE LICENCIAS CC
 
 _**(over 1.4 billion works have been shared and counting!)**_
 
-![](https://lh4.googleusercontent.com/_JIy0xbsr9DRbAh1mEe6FzkzPLj7kUXH5KtzI-EmH-L0ylJ4s-aXRmxRQp9M6w11iq1WZxwZz55Qy3KmHJ09bY0lMibdoNk-YKgUHWu2Ux09Z5VO6PM=w1280)
+![](https://lh6.googleusercontent.com/tqM8vQqQJyR6pA1qkiAugbHTt4sRDrNy4kYoQofdI_V9AnhbqZ1-lmKeLj3lf3HDqvOXCIJSD9YwVaIiaY3iCmR9RoV9mQiW57jMr8B65u0IG3kprqw=w1280)
 
 ***
 
