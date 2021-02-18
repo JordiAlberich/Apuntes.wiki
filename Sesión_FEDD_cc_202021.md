@@ -120,17 +120,17 @@ Fuente: http://biblioteca.uoc.edu/sites/default/files/copyright_Es.pdf
 
 ### ALGUNOS (AUTO)EJEMPLOS 
 
-PRADO
+[Plataforma de Recursos de Apoyo a la Docencia PRADO de la Universidad de Granada](https://prado.ugr.es/)
 
-mmdd master icc
+[Materiales didácticos asignatura La comunicación social de la ciencia y la tecnología, Máster en Información y Comunicación Científica de la Universidad de Granada](https://drive.google.com/file/d/1L43ubIb0SPOw8FUnULKSwmPafSj4bZJU/view?usp=sharing)
 
-presentación cdnca
+[Presentación interactiva asignatura Creación y difusión de nuevos contenidos audiovisuales, Grado en Comunicacion Audiovisual de la Universidad de Granada](https://utopolis.ugr.es/media/cdncav/)
 
-a ciencia cerca
+[#aCienciaCerca, Unidad de Cultura Científica de la Universidad de Granada](https://www.youtube.com/watch?v=6jC4y1oP4eI&list=PL9bUmTqTetzbT8ehtKnzkQENPcg2vPEhw&index=1)
 
-mmdd uoc 
+[Transmedia Narratives: Introduction, Artnodes, Journal on Art, Science and Technology](https://www.raco.cat/index.php/Artnodes/article/view/n18-sanchez-alberich-rosendo/408675)
 
-artnodes
+[Materiales didácticos asignatura Diseño visual y expresión gráfica, Grado en Comunicación de la Universitat Oberta de Catalunya](https://drive.google.com/file/d/17CoQkF0aBkJdjl9W5kal6SZB8P1wOgzF/view?usp=sharing)
 
 ***
 
