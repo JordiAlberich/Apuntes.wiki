@@ -133,7 +133,25 @@ Fuente: http://biblioteca.uoc.edu/sites/default/files/copyright_Es.pdf
 [Materiales didácticos asignatura Estética y teoría del arte, Grado en Humanidades de la Universitat Oberta de Catalunya](https://drive.google.com/file/d/1FQEvQRugmCGoQC5oJ_F2Q3h50Ki9lR5f/view?usp=sharing)
 
 ***
+### BANCOS DE RECURSOS DE IMÁGENES CC
 
+[Pixabay](https://pixabay.com/es/)
+
+[Pexels](https://www.pexels.com/es-es/)
+
+[Banco de imágenes y sonidos INTEF](https://intef.es/recursos-educativos/banco-de-imagenes-y-sonidos/)
+
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page)
+
+***
+
+### BUSQUEDA DE RECURSOS CC
+
+[Google](https://www.google.es/search?q=olivetti+lettera+32&safe=active&sxsrf=ALeKk00xf1XZ2w4qpc-v17KpDcjtqiRTkw:1614078481602&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjdhqT07v_uAhX_ShUIHSeOB4MQ_AUoAnoECAMQBA&biw=1343&bih=636)
+
+Youtube, Vimeo, ...
+
+***
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
 
