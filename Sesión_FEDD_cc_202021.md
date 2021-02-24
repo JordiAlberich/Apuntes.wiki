@@ -120,8 +120,6 @@ Fuente: http://biblioteca.uoc.edu/sites/default/files/copyright_Es.pdf
 
 ### ALGUNOS (AUTO)EJEMPLOS 
 
-[Plataforma de Recursos de Apoyo a la Docencia PRADO de la Universidad de Granada](https://prado.ugr.es/)
-
 [Materiales didácticos asignatura La comunicación social de la ciencia y la tecnología, Máster en Información y Comunicación Científica de la Universidad de Granada](https://drive.google.com/file/d/1L43ubIb0SPOw8FUnULKSwmPafSj4bZJU/view?usp=sharing)
 
 [Presentación interactiva asignatura Creación y difusión de nuevos contenidos audiovisuales, Grado en Comunicacion Audiovisual de la Universidad de Granada](https://utopolis.ugr.es/media/cdncav/)
