@@ -60,7 +60,7 @@ _**(over 1.4 billion works have been shared and counting!)**_
 
 (3) No Derivative Works / No Derivadas (ND), no permite modificar la obra de ninguna manera.
 
-(4) Share Alike / Compartir Igual (SA), permite obras derivadas bajo la misma licencia o similar (posterior u otra versión por estar en distinta jurisdicción).
+(4) Share Alike / Compartir Igual (SA), permite obras derivadas bajo la misma licencia (o similar: posterior u otra versión por estar en distinta jurisdicción).
 
 ***
 
