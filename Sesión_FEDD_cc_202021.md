@@ -41,9 +41,9 @@ _**(over 1.4 billion works have been shared and counting!)**_
 ***
 ### LICENCIAS CREATIVE COMMONS: CAPAS (3)
 
-(1) Capa de Código Legal
+(1) [Capa de Código legal](https://creativecommons.org/licenses/by/4.0/legalcode.es)
 
-(2) Capa de resumen de la licencia o "legible por humanos"
+(2) [Capa de resumen de la licencia o "legible por humanos"](https://creativecommons.org/licenses/by/4.0/deed.es)
 
 (3) Capa de software o "legible por máquinas"
 
