@@ -23,11 +23,11 @@ _**(over 1.4 billion works have been shared and counting!)**_
 
 ### CONTEXTO/PRECEDENTES HISTÓRICOS (3)
 
-1985, Free Software Foundation (Richard Stallman), Copyleft, General Public License (GPL), ... 
+1985, [Free Software Foundation](https://es.wikipedia.org/wiki/Software_libre#Las_cuatro_libertades_del_software_libre) (Richard Stallman), Copyleft, General Public License (GPL), ... 
 
 1988, Open Source Initiative (Eric S. Raymond), ..
 
-2001, Creative Commons Foundation, Lawrence Lessig et al, ...
+2001, Creative Commons Foundation (Lawrence Lessig, Hal Abelson, ...)
 
 
 ***
