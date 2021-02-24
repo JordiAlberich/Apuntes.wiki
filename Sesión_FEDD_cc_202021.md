@@ -141,6 +141,8 @@ Fuente: http://biblioteca.uoc.edu/sites/default/files/copyright_Es.pdf
 
 [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page)
 
+[Freepik](https://www.freepik.es)
+
 ***
 
 ### BUSQUEDA DE RECURSOS CC
