@@ -128,8 +128,6 @@ Fuente: http://biblioteca.uoc.edu/sites/default/files/copyright_Es.pdf
 
 [Transmedia Narratives: Introduction, Artnodes, Journal on Art, Science and Technology](https://www.raco.cat/index.php/Artnodes/article/view/n18-sanchez-alberich-rosendo/408675)
 
-[Materiales didácticos asignatura Estética y teoría del arte, Grado en Humanidades de la Universitat Oberta de Catalunya](https://drive.google.com/file/d/1FQEvQRugmCGoQC5oJ_F2Q3h50Ki9lR5f/view?usp=sharing)
-
 ***
 ### BANCOS DE RECURSOS DE IMÁGENES CC
 
