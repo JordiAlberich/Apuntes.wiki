@@ -1,32 +1,56 @@
 Universidad de Granada
+
 Grado en Comunicación audiovisual
+
 CREACIÓN Y DIFUSIÓN DE NUEVOS CONTENIDOS AUDIOVISUALES
-2020-21
-TEMA 2A LA CULTURA DEL REMIX EN LOS NUEVOS MEDIOS
-(Elogio de la impureza)
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-Richard Dawkins, El gen egoista. Las bases biológicas de nuestra conducta (1976)
+
+# TEMA 2A LA CULTURA DEL REMIX EN LOS NUEVOS MEDIOS 
+# (Elogio de la impureza)
+
+
+***
+
+
+### Richard Dawkins, El gen egoista. Las bases biológicas de nuestra conducta (1976)
+
 https://www.richarddawkins.net
+
 Para que se dé un proceso evolutivo se requiere:
+
 1- abundancia de elementos diferentes,
+
 2- herencia o replicación,
+
 3- idoneidad diferencial o número de copias en función de su interacción con el
 medio.
-Caracter sticas propias de todo proceso evolutivo: ı́
+
+Características propias de todo proceso evolutivo: 
+
 1- fecundidad (algunas ideas son especialmente efectivas, como la idea de Dios, por
-ejemplo),
+ejemplo)
+
 2- longevidad (muchas de ellas persisten durante mucho tiempo: la monogamia, o la
-fe, por ejemplo),
+fe, por ejemplo)
+
 3- fidelidad en la replicación (carácter conservador de las tradiciones y de muchas
 creencias y supuestos, especialmente las transmitidas verticalmente: de padres a
 hijos o de maestros a alumnos).
+
 «las ideas buenas no son propiamente buenas si no son capaces de ser, al mismo
-tiempo, buenas replicadoras de s mismas» ı́
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-Conexiones. Una visión alternativa del cambio científico.
+tiempo, buenas replicadoras de sí mismas» 
+
+
+***
+
+
+### Conexiones. Una visión alternativa del cambio científico.
 (Dir. James Burke, BBC, 1978, 1994, 1997).
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-Everything is a Remix (Dir. Kirby Ferguson & Rob G. Wilson, 2011)
+
+
+***
+
+
+### Everything is a Remix (Dir. Kirby Ferguson & Rob G. Wilson, 2011)
 http://everythingisaremix.info
 
 
@@ -55,10 +79,7 @@ https://interactive.quipu-project.com/#/en/quipu/intro
 
 Impresionismo (Seurat), postimpresionismo (Tolouse-Lautrec), fauvismo, cubismo (Picasso), dadaismo (Tristan Tzara), ...
 
-Collage, fotocollage, ready-made ...
-
-https://culturacolectiva.com/arte/marcel-duchamp-la-fuente-obra-de-arte-
-polemica/
+Collage, fotocollage, ready-made ... https://culturacolectiva.com/arte/marcel-duchamp-la-fuente-obra-de-arte-polemica/
 
 Origen del concepto de 'remix' (años 70' siglo XX, Djs, Clubbing, Scratching, ...)
 
@@ -83,10 +104,10 @@ http://www.looplabs.com/
 ## RIP! A Remix Manifesto (Dir. Brett Gaylor, 2008)
 http://www.archive.org/download/RipARemixManifestoes/RipARemixManifestoEs.avi
 
-### 1. La cultura siempre se basa en el pasado.
-### 2. El pasado siempre intentará controlar al futuro.
-### 3. El futuro se está volviendo cada vez menos libre.
-### 4. Para construir sociedades libres, es necesario limitar el control del pasado.
+1. La cultura siempre se basa en el pasado.
+2. El pasado siempre intentará controlar al futuro.
+3. El futuro se está volviendo cada vez menos libre.
+4. Para construir sociedades libres, es necesario limitar el control del pasado.
 
 ***
 
@@ -94,6 +115,7 @@ http://www.archive.org/download/RipARemixManifestoes/RipARemixManifestoEs.avi
 
 Healthmap
 http://www.healthmap.org/es/
+
 Foursquare
 http://www.foursquare.com
 
