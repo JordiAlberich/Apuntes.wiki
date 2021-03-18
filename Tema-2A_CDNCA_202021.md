@@ -21,8 +21,7 @@ Para que se dé un proceso evolutivo se requiere:
 
      2- herencia o replicación,
 
-     3- idoneidad diferencial o número de copias en función de su interacción con el
-medio.
+     3- idoneidad diferencial o número de copias en función de su interacción con el medio.
 
 Características propias de todo proceso evolutivo: 
 
