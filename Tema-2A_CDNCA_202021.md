@@ -120,7 +120,7 @@ http://www.foursquare.com
 
 
 Mash-up audiovisual Beyoncé Paco Paco Paco
-http://www.zappinternet.com/video/XeZkSewBan/
+https://www.dailymotion.com/video/x88lhk
 
 Mash-up(s) El intermedio
 http://www.lasexta.com/programas/el-intermedio/videos-manipulados/
