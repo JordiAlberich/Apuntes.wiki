@@ -17,24 +17,24 @@ https://www.richarddawkins.net
 
 Para que se dé un proceso evolutivo se requiere:
 
-1- abundancia de elementos diferentes,
+     1- abundancia de elementos diferentes,
 
-2- herencia o replicación,
+     2- herencia o replicación,
 
-3- idoneidad diferencial o número de copias en función de su interacción con el
+     3- idoneidad diferencial o número de copias en función de su interacción con el
 medio.
 
 Características propias de todo proceso evolutivo: 
 
-1- fecundidad (algunas ideas son especialmente efectivas, como la idea de Dios, por
-ejemplo)
+     1- fecundidad (algunas ideas son especialmente efectivas, como la idea de Dios, por
+     ejemplo)
 
-2- longevidad (muchas de ellas persisten durante mucho tiempo: la monogamia, o la
-fe, por ejemplo)
+     2- longevidad (muchas de ellas persisten durante mucho tiempo: la monogamia, o la
+     fe, por ejemplo)
 
-3- fidelidad en la replicación (carácter conservador de las tradiciones y de muchas
-creencias y supuestos, especialmente las transmitidas verticalmente: de padres a
-hijos o de maestros a alumnos).
+     3- fidelidad en la replicación (carácter conservador de las tradiciones y de muchas
+     creencias y supuestos, especialmente las transmitidas verticalmente: de padres a
+     hijos o de maestros a alumnos).
 
 «las ideas buenas no son propiamente buenas si no son capaces de ser, al mismo
 tiempo, buenas replicadoras de sí mismas» 
