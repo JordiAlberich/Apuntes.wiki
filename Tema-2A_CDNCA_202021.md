@@ -67,8 +67,6 @@ http://web.mit.edu/cms/People/henry3/
 Hibridación (Lev Manovich)
 http://manovich.net/index.php/projects/software-takes-command
 
-Proyecto Quipu
-https://interactive.quipu-project.com/#/en/quipu/intro
 
 
 ***
@@ -97,6 +95,8 @@ https://www.mataderomadrid.org/programacion/fabrica-de-cine-sin-autor-1
 Eclectic Method, Video Turntables, VirtualDJ software, Looplabs ...
 http://www.looplabs.com/
 
+Proyecto Quipu
+https://interactive.quipu-project.com/#/en/quipu/intro
 
 ***
 
