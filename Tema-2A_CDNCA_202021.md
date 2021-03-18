@@ -6,7 +6,7 @@ CREACIÓN Y DIFUSIÓN DE NUEVOS CONTENIDOS AUDIOVISUALES
 
 # TEMA 2A LA CULTURA DEL REMIX EN LOS NUEVOS MEDIOS 
 # (Elogio de la impureza)
-
+![](https://i1.wp.com/www.brainpickings.org/wp-content/uploads/2009/06/rip1.png?w=500&ssl=1)
 
 ***
 
