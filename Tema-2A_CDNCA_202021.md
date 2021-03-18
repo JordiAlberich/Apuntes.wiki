@@ -83,7 +83,7 @@ Collage, fotocollage, ready-made ... https://culturacolectiva.com/arte/marcel-du
 Origen del concepto de 'remix' (años 70' siglo XX, Djs, Clubbing, Scratching, ...)
 
 Barbara Kruger, 'We Don't Need Another Heroe', 1987.
-http://www.maryboonegallery.com/artist_info/kruger_info.html
+https://www.maryboonegallery.com/artist/barbara-kruger
 
 Richard Prince, 'Cowboys', 1989.
 http://www.richardprince.com/photographs/cowboys/
