@@ -6,7 +6,7 @@ CREACIÓN Y DIFUSIÓN DE NUEVOS CONTENIDOS AUDIOVISUALES
 
 # TEMA 2A LA CULTURA DEL REMIX EN LOS NUEVOS MEDIOS 
 # (Elogio de la impureza)
-![](https://i1.wp.com/www.brainpickings.org/wp-content/uploads/2009/06/rip1.png?w=500&ssl=1)
+![](https://i.ytimg.com/vi/lC9bTE-y9so/hqdefault.jpg)
 
 ***
 
@@ -103,10 +103,10 @@ http://www.looplabs.com/
 ## RIP! A Remix Manifesto (Dir. Brett Gaylor, 2008)
 http://www.archive.org/download/RipARemixManifestoes/RipARemixManifestoEs.avi
 
-1. La cultura siempre se basa en el pasado.
-2. El pasado siempre intentará controlar al futuro.
-3. El futuro se está volviendo cada vez menos libre.
-4. Para construir sociedades libres, es necesario limitar el control del pasado.
+     1. La cultura siempre se basa en el pasado.
+     2. El pasado siempre intentará controlar al futuro.
+     3. El futuro se está volviendo cada vez menos libre.
+     4. Para construir sociedades libres, es necesario limitar el control del pasado.
 
 ***
 
