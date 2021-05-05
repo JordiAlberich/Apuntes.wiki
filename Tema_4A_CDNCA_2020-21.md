@@ -1,5 +1,5 @@
 ## Apuntes Sesión Licencias Creative Commons CDNCA 2020-21
-### Jordi Alberich Pascual
+
 ![](https://autoeditarte.com/wp-content/uploads/2018/07/Sin-t%C3%ADtulo-1.jpg)
 
 
