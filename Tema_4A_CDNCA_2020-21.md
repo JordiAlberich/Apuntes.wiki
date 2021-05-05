@@ -1,12 +1,7 @@
-## Apuntes sesión licencias Creative Commons FEDD FCD-UGR 2020-21
+## Apuntes Sesión Licencias Creative Commons CDNCA 2020-21
 ### Jordi Alberich Pascual
 ![](https://autoeditarte.com/wp-content/uploads/2018/07/Sin-t%C3%ADtulo-1.jpg)
 
-***
-
-### DECLARACIÓN PREVIA
-
-"NO soy experto en derecho, NO soy experto en licencias digitales ... hablo sólo a) como profesor que ha empleado licencias CC en su propio quehacer docente e investigador a lo largo de la última década, y b) desde mi voluntad de colaborar con la iniciativa de Formación del Equipo para la Docencia Digital (FEDD) de la Facultad de Comunicación y Documentación de la Universidad de Granada."
 
 ***
 
