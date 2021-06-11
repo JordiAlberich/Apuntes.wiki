@@ -372,6 +372,8 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ---
 
+![](https://lh6.googleusercontent.com/hGg3Kx9fkRhPQ2q13wkki2FHJsep6cfxoQrNCqVFG2jDipcT-54vr589iOBvoaOXGkrN7Jl8MPKl-jGV0q2iTk_p5JXVrQczAc9HW3J0cXiHGZLCPQm7tA4EQ46djWMkNQ=w1280)
+
 ## III. PROYECTO INVESTIGADOR
 
 **III.1 Contexto de investigación**
