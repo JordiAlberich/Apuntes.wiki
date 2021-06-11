@@ -371,6 +371,12 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 ### I.4. BIBLIOGRAFÍA GENERAL DEL PROYECTO DOCENTE
 
 ---
+![](https://lh6.googleusercontent.com/lukwNkGNOX8XlhUoZmv9dp2eyvHwLpSTYimujfq5EpLM8jMwuHLlkShiOwnTak8RpBYwVt_ir0iWNRXS8b_EP2K9RZJrXpd3cYjce7rr50N_j-d3_ZAHUUUExmAH0_gjcg=w1280)
+---
+![](https://lh6.googleusercontent.com/jaLgIjEMOqBnB9hAnVEEe2DjQ1LpHNJ6xKpR9R6-r_dSQU6uIFCQnVVo-L6yYY1Uc8yIZCTHKcYmr75NcU6y29e4Opya7-5SB6zkrOCv57da0EsnMXJnOC4J7lfEkLqX6w=w1280)
+---
+![](https://lh4.googleusercontent.com/Py6BPq5i0D8hL2MHAfUrqvSrM9jcMpIf9HG_tDV7rYxEYw_zPbFbTQuizKoGDLa-7psLMVzNxlm6CTCa3PxG7CwYrX3LUwjnbTtSt_VV3wnPQ4Z2faWFVkuNyfvuiBgp2A=w1280)
+---
 
 ## III. PROYECTO INVESTIGADOR
 
