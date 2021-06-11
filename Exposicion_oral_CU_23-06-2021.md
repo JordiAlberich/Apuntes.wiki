@@ -1,3 +1,5 @@
+![](https://1.bp.blogspot.com/-C0vifXUvluk/YMM0QtKqn5I/AAAAAAAA1vE/x7JWiq8TCFQZj7jnGZyzclwvuTTc6cqlACLcBGAsYHQ/s0/logo-UGR-color-vertical%2B%2528240%2529.jpg)
+
 JORDI ALBERICH PASCUAL 
 
 ### EXPOSICIÓN ORAL
