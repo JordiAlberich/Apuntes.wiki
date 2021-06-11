@@ -1,19 +1,19 @@
-[logo ugr]
-
 EXPOSICIÓN ORAL 
 
 JORDI ALBERICH PASCUAL
 
-PARA OPTAR A LA CONVOCATORIA DE CONCURSO DE ACCESO
-A UNA PLAZA DE CATEDRÁTICO DE UNIVERSIDAD EN EL ÁREA DE CONOCIMIENTO
-DE COMUNICACIÓN AUDIOVISUAL Y PUBLICIDAD, SEGÚN RESOLUCIÓN
-DE 6 DE ABRIL DE 2021 DE LA UNIVERSIDAD DE GRANADA.
+PARA OPTAR A LA CONVOCATORIA DE CONCURSO DE ACCESO A UNA PLAZA DE CATEDRÁTICO DE UNIVERSIDAD EN EL ÁREA DE CONOCIMIENTO DE COMUNICACIÓN AUDIOVISUAL Y PUBLICIDAD, SEGÚN RESOLUCIÓN DE 6 DE ABRIL DE 2021 DE LA UNIVERSIDAD DE GRANADA.
 
 Código: 4/2/2021
+
 Cuerpo docente: Catedrático/a de Universidad.
+
 Ámbito de Conocimiento: Comunicación Audiovisual y Publicidad.
+
 Departamento: Información y Comunicación.
+
 Actividad docente: Teoría y análisis del discurso audiovisual.
+
 Actividad investigadora: Transmedialización y crowdsourcing audiovisual.
 
 ---
