@@ -296,157 +296,174 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ## II. PROYECTO DOCENTE
 
-II.1 Fundamentos teóricos, metodológicos y disciplinares
+**II.1 Fundamentos teóricos, metodológicos y disciplinares**
 
-II.2 Marco legal, institucional y curricular
+**II.2 Marco legal, institucional y curricular**
 
-II.3 Propuesta curricular
+**II.3 Propuesta curricular**
 
-II.4 Bibliografía general
+**II.4 Bibliografía general**
 
 ---
 
 ### II.1. FUNDAMENTOS TEÓRICOS, METODOLÓGICOS Y DISCIPLINARES
 
-– La Universidad en el siglo XXI
+**1. La Universidad en el siglo XXI**
 
-– Opacidades analíticas, complejidad y burocratización del campo científico de la Comunicación
+> “Valores e imagen pública de la Universidad en la era digital: veracidad ante la posverdad”, Ponencia presentada por Antonio Ángel Ruiz Rodríguez, Presidente de la Conferencia Española de Defensores Universitarios (CEDU), en el marco del XXI Encuentro Estatal de Defensores Universitarios (León, 24 octubre 2018), en cuya redacción tomé parte como miembro (desde 2015) del Comité Asesor de la Oficina del Defensor de la Universidad de Granada.
 
-– La enseñanza universitaria de la Comunicación Audiovisual en la sociedad de la información
+**2. Opacidades analíticas, complejidad y burocratización del campo científico de la Comunicación**
 
-– Convergencias e hibridaciones de sector audiovisual y sector multimedia
+> Alberich-Pascual, J. & Martínez, R. (2017). "Dificultades y opacidades analíticas para la visibilidad e indexación de la investigación en Comunicación en España". En: Bernardo Díaz-Nosty & Ruth Frutos (Eds.). Tendencias de la investigación española universitaria en Comunicación. Madrid: Editorial Thomson Reuters-Aranzadi.
 
-“Valores e imagen pública de la Universidad en la era digital: veracidad ante la posverdad”, Ponencia presentada por Antonio Ángel Ruiz Rodríguez, Presidente de la Conferencia Española de Defensores Universitarios (CEDU), en el marco del XXI Encuentro Estatal de Defensores Universitarios (León, 24 octubre 2018), en cuya redacción tomé parte como miembro (desde 2015) del Comité Asesor de la Oficina del Defensor de la Universidad de Granada.
+**3. La enseñanza universitaria de la Comunicación Audiovisual en la sociedad de la información**
 
-Alberich-Pascual, J. & Martínez, R. (2017). "Dificultades y opacidades analíticas para la visibilidad e indexación de la investigación en Comunicación en España". En: Bernardo Díaz-Nosty & Ruth Frutos (Eds.). Tendencias de la investigación española universitaria en Comunicación. Madrid: Editorial Thomson Reuters-Aranzadi.
+> Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, 7(3), 113-130. https://doi.org/10.7195/ri14.v7i3.306
 
-Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, 7(3), 113-130. https://doi.org/10.7195/ri14.v7i3.306
+**4. Convergencias e hibridaciones de sector audiovisual y sector multimedia**
 
-Alberich-Pascual, J. (2015). "Del sector audiovisual al sector multimedia: retos y oportunidades". En: Francisco J. Gómez Pérez (Coord.). Políticas de impulso a las industrias audiovisuales. Salamanca: Editorial Comunicación Social.
+> Alberich-Pascual, J. (2015). "Del sector audiovisual al sector multimedia: retos y oportunidades". En: Francisco J. Gómez Pérez (Coord.). Políticas de impulso a las industrias audiovisuales. Salamanca: Editorial Comunicación Social.
 
 ---
 
-II.2 MARCO LEGAL, INSTITUCIONAL Y CURRICULAR
+### II.2 MARCO LEGAL, INSTITUCIONAL Y CURRICULAR
 
-– Regulación jurídica de la Universidad en España
+**1. Regulación jurídica de la Universidad en España**
 
-– La enseñanza universitaria en el Espacio Europeo de Educación Superior
+**2. La enseñanza universitaria en el Espacio Europeo de Educación Superior**
 
-– Los estudios universitarios de Comunicación Audiovisual en España y Andalucía
+**3. Los estudios universitarios de Comunicación Audiovisual en España y Andalucía**
 
-– Los estudios de Información y Comunicación en la Facultad de Comunicación y Documentación de la Universidad de Granada
+**4. Los estudios de Información y Comunicación en la Facultad de Comunicación y Documentación de la Universidad de Granada**
 
-– El proceso de diseño del Grado en Comunicación Audiovisual de la Universidad de Granada en el marco universitario de Andalucía
+> Bolaños-Carmona, J. & Alberich Pascual, J. (2020). “Los estudios de Información y Comunicación en la Universidad de Granada”. En: Docencia e Investigación en Comunicación en España. Observatorio ATIC, nº3. M. del Mar Ramírez y Jorge Clemente (Coords.). Madrid: Editorial Comunicación Social.
 
-– La asignatura de Teoría y análisis del discurso audiovisual en el Plan de Estudios del Grado en Comunicación Audiovisual de la Universidad de Granada
+**5. El proceso de diseño del Grado en Comunicación Audiovisual de la Universidad de Granada en el marco universitario de Andalucía**
 
-Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, 7(3), 113-130. https://doi.org/10.7195/ri14.v7i3.306
+> Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, 7(3), 113-130. https://doi.org/10.7195/ri14.v7i3.306
 
-Bolaños-Carmona, J. & Alberich Pascual, J. (2020). “Los estudios de Información y Comunicación en la Universidad de Granada”. En: Docencia e Investigación en Comunicación en España. Observatorio ATIC, nº3. M. del Mar Ramírez y Jorge Clemente (Coords.). Madrid: Editorial Comunicación Social.
+**6. La asignatura de Teoría y análisis del discurso audiovisual en el Plan de Estudios del Grado en Comunicación Audiovisual de la Universidad de Granada**
+
+---
+
+### II.3. PROPUESTA CURRICULAR
+
+**1. Descripción**
+
+**2. Objetivos y competencias**
+
+**3. Temario de la asignatura**
+
+**4. Recursos**
+
+**5. Metodología docente**
+
+**6. Evaluación**
+
+**7. Apoyo y tutorización al estudiante**
+
+**8. Planificación del aprendizaje**
+
+**9. Desarrollo básico de los contenidos docentes**
      
 ---
 
-II.3. PROPUESTA CURRICULAR
-
-– Descripción 
-
-– Objetivos y competencias
-
-– Temario de la asignatura
-
-– Recursos
-
-– Metodología docente
-
-– Evaluación
-
-– Apoyo y tutorización al estudiante 
-
-– Planificación del aprendizaje 
-
-– Desarrollo básico de los contenidos docentes
-     
----
-
-I.4. BIBLIOGRAFÍA GENERAL DEL PROYECTO DOCENTE
+### I.4. BIBLIOGRAFÍA GENERAL DEL PROYECTO DOCENTE
 
 ---
 
-III. PROYECTO INVESTIGADOR
+## III. PROYECTO INVESTIGADOR
 
-III.1 Contexto de investigación
-III.2 Transmedialización y crowdsourcing en la cultura mediática contemporánea
-III.3 Proyecto(s) de investigación
-III.4 Artículos inéditos en evaluación
-III.5 Bibliografía general del proyecto investigador
+**III.1 Contexto de investigación**
 
----
+**III.2 Transmedialización y crowdsourcing en la cultura mediática contemporánea**
 
-III.1 CONTEXTO DE INVESTIGACIÓN
+**III.3 Proyecto(s) de investigación**
 
-– Bases teóricas y metodológicas para la investigación en medios audiovisuales en la era digital
-– La investigación en Comunicación en la Universidad de Granada (2006-2015)
-– El Grupo de investigación Procesos de creación, producción y postproducción audiovisual y multimedia (PAIDI SEJ-585)
-– Trayectoria y lineas de investigación en curso
+**III.4 Artículos inéditos en evaluación**
 
-"La investigación sobre prácticas sociales en Comunicación en la Universidad de Granada: grupos, proyectos, tesis doctorales y producción científica (2006-2015)" fue presentada y aceptada como comunicación en el marco del III Congreso Nacional de Metodología de la Investigación en Comunicación, Asociación Española de Investigación en Comunicación (AE-IC) y la Facultad de Ciencias de la Comunicación de la Universidad de Málaga, 12 y 13 de noviembre de 2015, y publicada posteriormente en el libro de actas “Rumbos de la Investigación en España sobre Comunicación” (Málaga, 2016).
+**III.5 Bibliografía general del proyecto investigador**
 
 ---
 
-III.2 TRANSMEDIALIZACIÓN Y CROWDSOURCING EN LA CULTURA MEDIÁTICA CONTEMPORÁNEA 
+### III.1 CONTEXTO DE INVESTIGACIÓN
 
-– Emergencia y auge del crowdsourcing como práctica cultural
-– Cine colaborativo y narrativas transmediales en la era digital
-– Vectores estéticos en procesos comunicativos transmediales 
+**1. Bases teóricas y metodológicas para la investigación en medios audiovisuales en la era digital**
+
+**2. La investigación en Comunicación en la Universidad de Granada (2006-2015)**
+
+> "La investigación sobre prácticas sociales en Comunicación en la Universidad de Granada: grupos, proyectos, tesis doctorales y producción científica (2006-2015)", En: “Rumbos de la Investigación en España sobre Comunicación” (Málaga, 2016).Actas del III Congreso Nacional de Metodología de la Investigación en Comunicación, Asociación Española de Investigación en Comunicación (AE-IC) y la Facultad de Ciencias de la Comunicación de la Universidad de Málaga, 12 y 13 de noviembre de 2015.
+
+**3. El Grupo de investigación Procesos de creación, producción y postproducción audiovisual y multimedia (PAIDI SEJ-585)**
+
+**4. Trayectoria y lineas de investigación en curso**
+
+---
+
+### III.2 TRANSMEDIALIZACIÓN Y CROWDSOURCING EN LA CULTURA MEDIÁTICA CONTEMPORÁNEA 
+
+1. Emergencia y auge del crowdsourcing como práctica cultural
+
+> “Procesos de transmedialización en la creación audiovisual colaborativa contemporánea. De Life in a Day (2011) a Spain in a Day” (2016), En: Domingo Sánchez-Mesa (Ed.), Narrativas Transmediales, Barcelona: Editorial Gedisa, 2019.
+
+2. Cine colaborativo y narrativas transmediales en la era digital
+
+> "Rompiendo el sistema de autoría. Prácticas cinematográficas colaborativas y narrativas transmediales en la era digital" (2019). Balaguer Pérez, J., & Alberich Pascual, J. Pasavento: Revista de estudios hispánicos, 7(2).
+
+3. Vectores estéticos en procesos comunicativos transmediales 
         
-"Rompiendo el sistema de autoría. Prácticas cinematográficas colaborativas y narrativas transmediales en la era digital" (2019). Balaguer Pérez, J., & Alberich Pascual, J. Pasavento: Revista de estudios hispánicos, 7(2)
-
-"Tiento para una Estética transmedia. Vectores estéticos en la creación, producción, uso y consumo de narrativas transmediales" (2017). Alberich-Pascual, J., & Gómez-Pérez, F. J. (2017). Tropelías: Revista de Teoría de la Literatura y Literatura Comparada, (28)
-
-“Procesos de transmedialización en la creación audiovisual colaborativa contemporánea. De Life in a Day (2011) a Spain in a Day” (2016), En: Domingo Sánchez-Mesa (Ed.), Narrativas Transmediales, Barcelona: Editorial Gedisa, 2019.
+> "Tiento para una Estética transmedia. Vectores estéticos en la creación, producción, uso y consumo de narrativas transmediales" (2017). Alberich-Pascual, J., & Gómez-Pérez, F. J. (2017). Tropelías: Revista de Teoría de la Literatura y Literatura Comparada, (28)
 
 ---
 
-III.3 PROYECTO(S) DE INVESTIGACIÓN
+### III.3 PROYECTO(S) DE INVESTIGACIÓN
           
 – Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)
 
-https://fcd.ugr.es/informacion/noticias/seminario-internacional-transmedializacion-y-crowdsourcing
+> https://fcd.ugr.es/informacion/noticias/seminario-internacional-transmedializacion-y-crowdsourcing
 
 – Transmedialización y establecimiento de sinergias innovadoras de la industria cinematográfica andaluza con el hipersector audiovisual-TIC: retos y oportunidades (CINATIC)
 
+> https://investigacion.ugr.es/ayudas/plan-andaluz/feder
+
 – Ficción, creación transmedial y posverdad en la cultura mediática contemporánea (FICTRANS)
+
+> https://investigacion.ugr.es/ayudas/plan-nacional/2020/inicio
           
 ---
 
-III.4. ARTÍCULOS INÉDITOS EN EVALUACIÓN
+### III.4. ARTÍCULOS INÉDITOS EN EVALUACIÓN
 
-– Audiovisual colaborativo y procesos de aprendizaje en el entorno digital 
+> Audiovisual colaborativo y procesos de aprendizaje en el entorno digital. 
 
-– Analysis of factors and variables for the development and success in film crowdfunding campaigns. Evidences from the case study of Verkami
+> Analysis of factors and variables for the development and success in film crowdfunding campaigns. Evidences from the case study of Verkami.
        
 ---
 
-III.5. BIBLIOGRAFÍA GENERAL DEL PROYECTO INVESTIGADOR
+### III.5. BIBLIOGRAFÍA GENERAL DEL PROYECTO INVESTIGADOR
 
 ---
 
-IV. AGRADECIMIENTOS Y ELOGIOS
+## IV. AGRADECIMIENTOS Y ELOGIOS
 
-A mi familia
+> A mi familia
 
-A mis profesores
+> A mis profesores
 
-A mis compañeros 
+> A mis compañeros 
 
-A mis alumnos 
+> A mis alumnos 
 
-A la Facultad de Comunicación y Documentación
+> A la Facultad de Comunicación y Documentación
 
-A la Universidad de Granada
+> A la Universidad de Granada
 
-De la hibridación
+> De la hibridación
 
-De lo colectivo
+> De lo colectivo
 
-De las ciencias humanas y sociales
+> De las ciencias humanas y sociales
+
+
+
+
