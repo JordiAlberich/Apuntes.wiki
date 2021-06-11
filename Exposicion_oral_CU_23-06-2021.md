@@ -1,4 +1,4 @@
-![](https://1.bp.blogspot.com/-C0vifXUvluk/YMM0QtKqn5I/AAAAAAAA1vE/x7JWiq8TCFQZj7jnGZyzclwvuTTc6cqlACLcBGAsYHQ/s0/logo-UGR-color-vertical%2B%2528240%2529.jpg)
+![](https://1.bp.blogspot.com/-yzPB-qVT7w4/YMM3aGn9VyI/AAAAAAAA1vU/9qtLZSLN9nIgIgmLj467FATrXwpFAlYEACLcBGAsYHQ/s0/logo-mono-footer.png)
 
 JORDI ALBERICH PASCUAL 
 
