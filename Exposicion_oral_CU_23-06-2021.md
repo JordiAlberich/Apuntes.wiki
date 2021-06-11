@@ -378,8 +378,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 
 ***
-![](https://1.bp.blogspot.com/-2tgFBTkjfw/YMMtoczBeFI/AAAAAAAA1t0/Tiu1pAykCyIaJdXjFHpNNuutOtLh474HACLcBGAsYHQ/s16000/mapcom.png)
-
+![](https://1.bp.blogspot.com/-2tgFBTkj-fw/YMMtoczBeFI/AAAAAAAA1t0/Tiu1pAykCyIaJdXjFHpNNuutOtLh474HACLcBGAsYHQ/s16000/mapcom.png)
 
 ***
 
