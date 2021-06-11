@@ -378,7 +378,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 
 ***
-![](https://i2.wp.com/orsieg.es/wp-content/uploads/2018/01/MapCom__0002_Capa-3-1.jpg?w=1326&ssl=1)
+![](https://1.bp.blogspot.com/-0ofEdLDem_I/YMMtNadjjwI/AAAAAAAA1ts/wWAEh8monEEx1Fct35nIy8yb_En2XcIUwCLcBGAsYHQ/s320/mapcom%2B720.png)
 
 
 ***
