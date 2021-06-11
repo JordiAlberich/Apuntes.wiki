@@ -306,6 +306,8 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ## II. PROYECTO DOCENTE
 
+![](https://1.bp.blogspot.com/-6K0DrZpeUTY/YMOQ3KJBDfI/AAAAAAAA1wU/p7VXyFWjwxMVjpi5WtOZmo14iaIn1j5KgCLcBGAsYHQ/s16000/graduacion_IMG_0664_ok.jpg)
+
 **II.1 Fundamentos teóricos, metodológicos y disciplinares**
 
 **II.2 Marco legal, institucional y curricular**
