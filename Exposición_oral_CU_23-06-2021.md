@@ -1,6 +1,6 @@
-EXPOSICIÓN ORAL 
+JORDI ALBERICH PASCUAL 
 
-JORDI ALBERICH PASCUAL
+### EXPOSICIÓN ORAL
 
 PARA OPTAR A LA CONVOCATORIA DE CONCURSO DE ACCESO A UNA PLAZA DE CATEDRÁTICO DE UNIVERSIDAD EN EL ÁREA DE CONOCIMIENTO DE COMUNICACIÓN AUDIOVISUAL Y PUBLICIDAD, SEGÚN RESOLUCIÓN DE 6 DE ABRIL DE 2021 DE LA UNIVERSIDAD DE GRANADA.
 
@@ -31,14 +31,19 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 I. HISTORIAL ACADÉMICO DOCENTE E INVESTIGADOR
 
 I.1 Experiencia docente
+
 I.2 Actividad investigadora
+
 I.3 Publicaciones
+
 I.4 Puestos y cargos de gestión desempeñados
+
 I.5 Premios y distinciones recibidas
 
 Doble criterio de selección:
 
 1. Los méritos que muestren mi Liderazgo académico (L) y Reconocimiento externo (R) obtenido
+
 2. Los méritos más destacados en relación con el doble perfil docente e investigador de la plaza a concurso
 
 ---
