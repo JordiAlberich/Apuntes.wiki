@@ -384,9 +384,10 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 
 ***
-![](https://1.bp.blogspot.com/-QXjhSJd5UJ8/YMMvoUcpywI/AAAAAAAA1uM/tye8-7E7n-0pU1F4y9W0ZIL_E1rf-QwiACLcBGAsYHQ/s16000/mapcom%2B640.png)
 
 ## III. PROYECTO INVESTIGADOR
+
+![](https://1.bp.blogspot.com/-QXjhSJd5UJ8/YMMvoUcpywI/AAAAAAAA1uM/tye8-7E7n-0pU1F4y9W0ZIL_E1rf-QwiACLcBGAsYHQ/s16000/mapcom%2B640.png)
 
 **III.1 Contexto de investigación**
 
