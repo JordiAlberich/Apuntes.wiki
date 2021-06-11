@@ -52,19 +52,28 @@ I.1 EXPERIENCIA DOCENTE
 
 - Profesor de enseñanzas universitarias oficiales de grado y posgrado de forma ininterrumpida, en seis universidades estatales distintas, a lo largo de los últimos 22 años, desde septiembre de 1999 hasta la actualidad:
  
-Universitat Oberta de Catalunya (1999-2005) 
+Universitat Oberta de Catalunya (1999-2005)
+ 
 Universitat Politécnica de Catalunya-Centro de la Imagen y la Tecnología Multimedia (2001-2005)
+
 Centro Andaluz de Estudios Empresariales-Prifysgol Cymru-University of Wales (2005-2007)
+
 Universidad de Granada (2007-actualidad)
+
 Universidad Internacional de la Rioja (2013-2015)
-Universidad de Córdoba (2012-actualidad).
+
+Universidad de Córdoba (2012-actualidad)
 
 - Profesor habitual en cinco Másteres Oficiales Universitarios a lo largo de la última década: 
 
 Máster Universitario Oficial en Información y Comunicación Científica de la Universidad de Granada (2012-actualidad)
+
 Máster Universitario Oficial en Nuevos Medios Interactivos y Periodismo Multimedia de la Universidad de Granada (2014-actualidad)
+
 Máster Universitario Oficial sobre la Sociedad de la Información y del Conocimiento de la Universitat Oberta de Catalunya (2004-2017)
+
 Máster Universitario Oficial en e-Learning y Redes Sociales de la Universidad Internacional de la Rioja (2013-2015)
+
 Máster Universitario Oficial en Cinematografía de la Universidad de Córdoba (2012-actualidad)
 
 - Profesor a tiempo completo durante los últimos 13 años, desde octubre de 2007 y hasta la actualidad, en el Departamento de Información y Comunicación de la Universidad de Granada, primero como Profesor Contratado Doctor (2007-2009), y a continuación como Profesor Titular de Universidad (2010-actualidad).
@@ -74,12 +83,19 @@ Máster Universitario Oficial en Cinematografía de la Universidad de Córdoba (
 - Profesor en dos licenciaturas universitarias en Comunicación audiovisual, y hasta en seis grados universitarios oficiales distintos en España del ámbito de la Comunicación: 
 
 Grado en Imagen y Creación digital de la Universitat Politécnica de Catalunya (2000-2005)
+
 Grado en Diseño Multimedia de la Universitat Politécnica de Catalunya (2000-2005)
+
 Licenciatura en Comunicación audiovisual de la Universitat Oberta de Catalunya (2002-2005)
+
 Licenciatura en Comunicación audiovisual Universidad de Granada (2007-2010)
+
 Grado en Comunicación audiovisual de la Universidad de Granada (2010-actualidad)
-Grado en Bellas Artes de la Universidad de Granada (2015-2019) de la Universidad de Granada
+
+Grado en Bellas Artes de la Universidad de Granada de la Universidad de Granada (2015-2019) 
+
 Grado en Comunicación de la Universitat Oberta de Catalunya (2016-actualidad)
+
 Grado en Multimedia de la Universitat Oberta de Catalunya (1999-2003; 2017-actualidad) 
 
 - Dirección de más de 100 trabajos de investigación tutelada, entre Tesis Doctorales (7), Trabajos Fin de Máster (58), y Trabajos Fin de Grado (36)
@@ -101,15 +117,25 @@ Grado en Multimedia de la Universitat Oberta de Catalunya (1999-2003; 2017-actua
 - Autoría de más de 20 manuales docentes y materiales didácticos universitarios multimedia a lo largo de las últimas dos décadas, para titulaciones oficiales universitarias de Grado y Posgrado de los Estudios de Ciencias de la Información y de la Comunicación, y de los Estudios de Informática, Telecomunicaciones y Multimedia de Universitat Oberta de Catalunya:
 
 Producción y tratamiento de gráficos por ordenador (Grado en Multimedia, 2000)
+
 Estética en sistemas multimedia (Grado en Multimedia, 2001, 2006)
+
 E-Tipografía. Uso y creación de tipografía para la Web (Grado en Multimedia, 2002)
+
 Cultura Visual Digital (Máster sobre la Sociedad de la Información y el Conocimiento, 2004)
+
 Prácticum (Licenciatura en Comunicación Audiovisual, 2004)
+
 Arte y estética digital (Licenciatura en Comunicación Audiovisual, 2003, 2006)
+
 Diseño visual (Licenciatura en Comunicación Audiovisual, 2007)
+
 Los Media en la sociedad de la información (Máster sobre la Sociedad de la Información y el Conocimiento, 2010)
+
 Cultura Audiovisual Digital (Máster sobre la Sociedad de la Información y el Conocimiento, 2011)
+
 Comunicación, diseño y estética digital (Máster en Aplicaciones Interactivas, 2009)
+
 Diseño visual y expresión gráfica (Grado en Comunicación, 2015, 2020)
 
 ---
@@ -242,8 +268,7 @@ Otros puestos y cargos de gestión:
 
 - MIEMBRO DE LA COMISIÓN ACADÉMICA DE LA FACULTAD DE COMUNICACIÓN Y DOCUMENTACIÓN DE LA UNIVERSIDAD DE GRANADA, del 15/10/2008 al 30/04/2015, durante un periodo de más de 6 años.
 
-- MIEMBRO DE LA COMISIÓN DE INFRAESTRUCTURAS, ASUNTOS ECONÓMICOS E INVESTIGACIÓN DE LA FACULTAD DE COMUNICACIÓN Y DOCUMENTACIÓN DE LA
-UNIVERSIDAD DE GRANADA, del 30/06/2011 al 30/04/2015, durante un periodo de cerca de 4 años.
+- MIEMBRO DE LA COMISIÓN DE INFRAESTRUCTURAS, ASUNTOS ECONÓMICOS E INVESTIGACIÓN DE LA FACULTAD DE COMUNICACIÓN Y DOCUMENTACIÓN DE LA UNIVERSIDAD DE GRANADA, del 30/06/2011 al 30/04/2015, durante un periodo de cerca de 4 años.
 
 - MIEMBRO DE LA COMISIÓN DE ESTUDIANTES, BIBLIOTECA Y ACTIVIDADES CULTURALES DE LA FACULTAD DE COMUNICACIÓN Y DOCUMENTACIÓN DE LA UNIVERSIDAD DE GRANADA, del 30/06/2011 al 30/04/2015, durante un periodo de cerca de 4 años.
 
@@ -270,8 +295,11 @@ I.5 PREMIOS Y DISTINCIONES RECIBIDAS
 II. PROYECTO DOCENTE
 
 II.1 Fundamentos teóricos, metodológicos y disciplinares
+
 II.2 Marco legal, institucional y curricular
+
 II.3 Propuesta curricular
+
 II.4 Bibliografía general
 
 ---
@@ -279,8 +307,11 @@ II.4 Bibliografía general
 II.1. FUNDAMENTOS TEÓRICOS, METODOLÓGICOS Y DISCIPLINARES
 
 – La Universidad en el siglo XXI
+
 – Opacidades analíticas, complejidad y burocratización del campo científico de la Comunicación
+
 – La enseñanza universitaria de la Comunicación Audiovisual en la sociedad de la información
+
 – Convergencias e hibridaciones de sector audiovisual y sector multimedia
 
 “Valores e imagen pública de la Universidad en la era digital: veracidad ante la posverdad”, Ponencia presentada por Antonio Ángel Ruiz Rodríguez, Presidente de la Conferencia Española de Defensores Universitarios (CEDU), en el marco del XXI Encuentro Estatal de Defensores Universitarios (León, 24 octubre 2018), en cuya redacción tomé parte como miembro (desde 2015) del Comité Asesor de la Oficina del Defensor de la Universidad de Granada.
@@ -296,10 +327,15 @@ Alberich-Pascual, J. (2015). "Del sector audiovisual al sector multimedia: retos
 II.2 MARCO LEGAL, INSTITUCIONAL Y CURRICULAR
 
 – Regulación jurídica de la Universidad en España
+
 – La enseñanza universitaria en el Espacio Europeo de Educación Superior
+
 – Los estudios universitarios de Comunicación Audiovisual en España y Andalucía
+
 – Los estudios de Información y Comunicación en la Facultad de Comunicación y Documentación de la Universidad de Granada
+
 – El proceso de diseño del Grado en Comunicación Audiovisual de la Universidad de Granada en el marco universitario de Andalucía
+
 – La asignatura de Teoría y análisis del discurso audiovisual en el Plan de Estudios del Grado en Comunicación Audiovisual de la Universidad de Granada
 
 Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, 7(3), 113-130. https://doi.org/10.7195/ri14.v7i3.306
@@ -311,13 +347,21 @@ Bolaños-Carmona, J. & Alberich Pascual, J. (2020). “Los estudios de Informaci
 II.3. PROPUESTA CURRICULAR
 
 – Descripción 
+
 – Objetivos y competencias
+
 – Temario de la asignatura
+
 – Recursos
+
 – Metodología docente
+
 – Evaluación
+
 – Apoyo y tutorización al estudiante 
+
 – Planificación del aprendizaje 
+
 – Desarrollo básico de los contenidos docentes
      
 ---
