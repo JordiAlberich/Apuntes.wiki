@@ -86,7 +86,9 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 
 **Profesor a tiempo completo durante los últimos 13 años, desde octubre de 2007 y hasta la actualidad, en el Departamento de Información y Comunicación de la Universidad de Granada, primero como Profesor Contratado Doctor (2007-2009), y a continuación como Profesor Titular de Universidad (2010-actualidad).**
 
-> En afinidad con el perfil de la plaza a concurso, a lo largo de estos 13 años me he responsabilizado en exclusiva de la docencia de las asignaturas **TEORÍA DE LA COMUNICACIÓN AUDIOVISUAL** (Licenciatura en Comunicación Audiovisual 2007-2011) y **TEORÍA Y ANÁLISIS DEL DISCURSO AUDIOVISUAL** (Grado en Comunicación Audiovisual 2012-2021). 
+> **TEORÍA DE LA COMUNICACIÓN AUDIOVISUAL** (Licenciatura en Comunicación Audiovisual 2007-2011).
+
+> **TEORÍA Y ANÁLISIS DEL DISCURSO AUDIOVISUAL** (Grado en Comunicación Audiovisual 2012-2021). 
 
 **Profesor en dos licenciaturas universitarias en Comunicación audiovisual, y hasta en seis grados universitarios oficiales distintos en España del ámbito de la Comunicación:** 
 
