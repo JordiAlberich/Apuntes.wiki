@@ -374,11 +374,15 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
      
 ---
 
-### I.4. BIBLIOGRAFÍA GENERAL DEL PROYECTO DOCENTE
+### II.4. BIBLIOGRAFÍA GENERAL DEL PROYECTO DOCENTE
 
----
 
-![](https://lh6.googleusercontent.com/hGg3Kx9fkRhPQ2q13wkki2FHJsep6cfxoQrNCqVFG2jDipcT-54vr589iOBvoaOXGkrN7Jl8MPKl-jGV0q2iTk_p5JXVrQczAc9HW3J0cXiHGZLCPQm7tA4EQ46djWMkNQ=w1280)
+***
+![](https://i2.wp.com/orsieg.es/wp-content/uploads/2018/01/MapCom__0002_Capa-3-1.jpg?w=1326&ssl=1)
+
+
+***
+
 
 ## III. PROYECTO INVESTIGADOR
 
