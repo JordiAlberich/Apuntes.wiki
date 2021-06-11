@@ -16,7 +16,13 @@ PARA OPTAR A LA CONVOCATORIA DE CONCURSO DE ACCESO A UNA PLAZA DE CATEDRÁTICO D
 
 > Actividad investigadora: Transmedialización y crowdsourcing audiovisual.
 
----
+
+***
+
+![](https://ychef.files.bbci.co.uk/976x549/p01khxt2.jpg)
+
+***
+
 
 I. HISTORIAL ACADÉMICO, DOCENTE E INVESTIGADOR
 
