@@ -40,11 +40,11 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 
 **I.5 Premios y distinciones recibidas**
 
-_Doble criterio de selección:_
+> Criterios de selección:
 
-_1. Los méritos que muestren mi Liderazgo académico (L) y Reconocimiento externo (R) obtenido_
+> _Méritos que muestren mi Liderazgo académico (L) y Reconocimiento externo (R) obtenido._
 
-_2. Los méritos más destacados en relación con el doble perfil docente e investigador de la plaza a concurso_
+> _Méritos más destacados en relación con el doble perfil docente e investigador de la plaza a concurso._
 
 ---
 
@@ -402,15 +402,15 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ### III.2 TRANSMEDIALIZACIÓN Y CROWDSOURCING EN LA CULTURA MEDIÁTICA CONTEMPORÁNEA 
 
-1. Emergencia y auge del crowdsourcing como práctica cultural
+**1. Emergencia y auge del crowdsourcing como práctica cultural**
 
 > “Procesos de transmedialización en la creación audiovisual colaborativa contemporánea. De Life in a Day (2011) a Spain in a Day” (2016), En: Domingo Sánchez-Mesa (Ed.), Narrativas Transmediales, Barcelona: Editorial Gedisa, 2019.
 
-2. Cine colaborativo y narrativas transmediales en la era digital
+**2. Cine colaborativo y narrativas transmediales en la era digital**
 
 > "Rompiendo el sistema de autoría. Prácticas cinematográficas colaborativas y narrativas transmediales en la era digital" (2019). Balaguer Pérez, J., & Alberich Pascual, J. Pasavento: Revista de estudios hispánicos, 7(2).
 
-3. Vectores estéticos en procesos comunicativos transmediales 
+**3. Vectores estéticos en procesos comunicativos transmediales** 
         
 > "Tiento para una Estética transmedia. Vectores estéticos en la creación, producción, uso y consumo de narrativas transmediales" (2017). Alberich-Pascual, J., & Gómez-Pérez, F. J. (2017). Tropelías: Revista de Teoría de la Literatura y Literatura Comparada, (28)
 
@@ -418,15 +418,15 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ### III.3 PROYECTO(S) DE INVESTIGACIÓN
           
-– Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)
+**1. Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)**
 
 > https://fcd.ugr.es/informacion/noticias/seminario-internacional-transmedializacion-y-crowdsourcing
 
-– Transmedialización y establecimiento de sinergias innovadoras de la industria cinematográfica andaluza con el hipersector audiovisual-TIC: retos y oportunidades (CINATIC)
+**2. Transmedialización y establecimiento de sinergias innovadoras de la industria cinematográfica andaluza con el hipersector audiovisual-TIC: retos y oportunidades (CINATIC)**
 
 > https://investigacion.ugr.es/ayudas/plan-andaluz/feder
 
-– Ficción, creación transmedial y posverdad en la cultura mediática contemporánea (FICTRANS)
+**3. Ficción, creación transmedial y posverdad en la cultura mediática contemporánea (FICTRANS)**
 
 > https://investigacion.ugr.es/ayudas/plan-nacional/2020/inicio
           
@@ -434,9 +434,9 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ### III.4. ARTÍCULOS INÉDITOS EN EVALUACIÓN
 
-> Audiovisual colaborativo y procesos de aprendizaje en el entorno digital. 
+> **"Audiovisual colaborativo y procesos de aprendizaje en el entorno digital".**
 
-> Analysis of factors and variables for the development and success in film crowdfunding campaigns. Evidences from the case study of Verkami.
+> **"Analysis of factors and variables for the development and success in film crowdfunding campaigns. Evidences from the case study of Verkami".**
        
 ---
 
