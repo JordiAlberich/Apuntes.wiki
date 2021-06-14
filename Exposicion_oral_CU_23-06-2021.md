@@ -483,9 +483,9 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ### III.4. ARTÍCULOS INÉDITOS EN EVALUACIÓN
 
-> **"Audiovisual colaborativo y procesos de aprendizaje en el entorno digital".**
+> "Audiovisual colaborativo y procesos de aprendizaje en el entorno digital".
 
-> **"Analysis of factors and variables for the development and success in film crowdfunding campaigns. Evidences from the case study of Verkami".**
+> "Analysis of factors and variables for the development and success in film crowdfunding campaigns. Evidences from the case study of Verkami".
        
 ---
 
@@ -494,6 +494,8 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 ---
 
 ## IV. AGRADECIMIENTOS Y ELOGIOS
+
+**Agradecimientos:**
 
 > A mi familia
 
@@ -507,11 +509,13 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 > A la Universidad de Granada
 
-> De la hibridación
+**Elogios:**
+
+> De la impureza
 
 > De lo colectivo
 
-> De las ciencias humanas y sociales
+> De las Ciencias Humanas y Sociales
 
 
 
