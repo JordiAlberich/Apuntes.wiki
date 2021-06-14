@@ -162,45 +162,45 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 
 2 PROYECTOS ERASMUS+:
 
-> “Post-Crisis Journalism in Post-Crisis Libya: A Bottom-up Approach to the Development of a Cross-Media Journalism (PAGES)", REF. EAC/A05/2017, 2019-2021.
+> **Post-Crisis Journalism in Post-Crisis Libya: A Bottom-up Approach to the Development of a Cross-Media Journalism (PAGES)**, REF. EAC/A05/2017, 2019-2021.
 
-> “Images of Migration on the Southern Border (MIGRIMAGE)", REF. 2020-1-ES01-KA203-082886, 2020-2022.
+> **Images of Migration on the Southern Border (MIGRIMAGE)**, REF. 2020-1-ES01-KA203-082886, 2020-2022.
 
 4 PROYECTOS DEL PLAN NACIONAL:
 
-> “Arte, Estética & New Media (AE&NM)”, REF. HUM2006-02317, 2006-2009.
+> **Arte, Estética & New Media (AE&NM)**, REF. HUM2006-02317, 2006-2009.
 
-> “El sistema de investigacion en españa sobre practicas sociales de comunicacion. Mapa de proyectos, grupos, lineas, objetos de estudio y metodos (MAPCOM)", REF. CSO2013-47933-C4-3P; 2014-2018.
+> **El sistema de investigacion en españa sobre practicas sociales de comunicacion. Mapa de proyectos, grupos, lineas, objetos de estudio y metodos (MAPCOM)**, REF. CSO2013-47933-C4-3P; 2014-2018.
 
-> “Las narrativas transmediales: nuevos modos de ficción audiovisual, comunicación informativa y performance en la cultura digital” (NARTRANS), REF. CSO2013-47288; 2014-2017.
+> **Las narrativas transmediales: nuevos modos de ficción audiovisual, comunicación informativa y performance en la cultura digital (NARTRANS)**, REF. CSO2013-47288; 2014-2017.
 
-> “Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)", REF. CSO2017-85965-P, 2018-2021.
+> **Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)**, REF. CSO2017-85965-P, 2018-2021.
 
 IP GRUPO DE INVESTIGACIÓN PAIDI:
 
-> "Procesos de creación, producción y postproducción audiovisual y multimedia (SEJ-585)", 2016-actualidad.
+> **Procesos de creación, producción y postproducción audiovisual y multimedia (SEJ-585)**, 2016-actualidad.
 
 **Labor continuada de tutorización y formación de investigadores contratados en becas y/o contratos de iniciación a la investigación bajo mi supervisión (2008-2021):**
 
-> Sonia Moreno Molinero, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Guía on-line de Aplicaciones Libres para Proyectos Audiovisuales" (01/09/2008 a 01/09/2009)
+> **Sonia Moreno Molinero**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Guía on-line de Aplicaciones Libres para Proyectos Audiovisuales" (01/09/2008 a 01/09/2009)
 
-> Gloria Hoyos López, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Internet: nuevas vías para la producción audiovisual" (01/09/2009 a 01/09/2010)
+> **Gloria Hoyos López**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Internet: nuevas vías para la producción audiovisual" (01/09/2009 a 01/09/2010)
 
-> Francisco David Martínez Gallardo, Beca-contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Crowdsourcing y crowdfunding: nuevos usos de la red en la producción colaborativa" (01/09/2011 a 01/09/2012)
+> **Francisco David Martínez Gallardo**, Beca-contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Crowdsourcing y crowdfunding: nuevos usos de la red en la producción colaborativa" (01/09/2011 a 01/09/2012)
 
-> Begoña López Ávila, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU14/04599], para el desarrollo del plan de investigación "Accesibilidad y comunicación social de la fotografía patrimonial", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2015 a 23/07/2019)
+> **Begoña López Ávila**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU14/04599], para el desarrollo del plan de investigación "Accesibilidad y comunicación social de la fotografía patrimonial", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2015 a 23/07/2019)
 
-> Irene Parrilla Vallespín, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU15/02162], para el desarrollo del plan de investigación "La enseñanza cinematográfica española", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2016 a 23/07/2020)
+> **Irene Parrilla Vallespín**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU15/02162], para el desarrollo del plan de investigación "La enseñanza cinematográfica española", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2016 a 23/07/2020)
 
-> María Dolores López Soler, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, para el desarrollo del proyecto "Aplicacion de las nuevas tecnologías a la creación audiovisual" (01/09/2016 a 30/06/2017)
+> **María Dolores López Soler**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, para el desarrollo del proyecto "Aplicacion de las nuevas tecnologías a la creación audiovisual" (01/09/2016 a 30/06/2017)
 
-> María de las Nieves Corral Rey, Estancia de investigación en el Departamento de Información y Comunicación de la Universidad de Granada, bajo la tutela y dirección del profesor Jordi Alberich Pascual (05/02/2018 al 05/03/2018)
+> **María de las Nieves Corral Rey**, Estancia de investigación en el Departamento de Información y Comunicación de la Universidad de Granada, bajo la tutela y dirección del profesor Jordi Alberich Pascual (05/02/2018 al 05/03/2018)
 
-> Elvira Damaris MArtínez Teruel, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedido por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019) 
+> **Elvira Damaris MArtínez Teruel**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedido por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019) 
 
-> Juan José Balaguer Pérez, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019) 
+> **Juan José Balaguer Pérez**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019) 
 
-> José Manuel Blázquez, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2020 a 30/06/2021)
+> **José Manuel Blázquez Jordán**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2020 a 30/06/2021)
 
 ---
 
@@ -212,39 +212,41 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **De los libros y capítulos de libro aportados (18), más de la mitad de éstos han sido publicados en editoriales de calidad contrastada indexadas en Scholarly Publishers Indicators (SPI), 7 en el primer tercil de la categoría Comunicación, 5 en el segundo tercil, y 4 más en el tercer y último tercil.**
 
-> Editor, coordinador y coautor de la introducción y de capítulo interior de la antología editorial pionera y de referencia en la escena internacional sobre las corrientes de transformación del sector audiovisual ante la emergencia de la era de la información **Comunicación audiovisual digital. Nuevos medios, nuevos usos, nuevas formas**. Alberich-Pascual, Jordi & Roig Telo, Antoni (Eds.). Barcelona: Editorial UOC. 1ª edición, 2005. ISBN: 9788490296806. Nº de citas: 123 (Google Scholar), con reseñas en revistas científicas especializadas como ZER, revista científica indexada en los principales directorios de referencia en Ciencias de la Comunicación (Latindex, In-Recs, o DICE). Obra destacada e incluida en el directorio final de publicaciones académicas científicas de referencia en el informe final 'La investigación y los estudios de comunicación en Cataluña (2004-2006), del Dr. Miquel de Moragas i Spà, Universitat Autònoma de Barcelona, 2007.
+**Editor, coordinador y coautor de antologías editoriales de referencia:**
 
-> Editor, coordinador y coautor de la introducción y de capítulo interior de la antología editorial **Epistemología de la comunicación y cultura digital: retos emergentes**. Granada: Editorial Universidad de Granada. 432 pp. Sierra Caballero, F.; Alberich Pascual, J. (Coords.). (2019). Obra que recoge una selección de las aportaciones del I Seminario Internacional de Epistemología de la Comunicación, organizado por la Sección de Teorías y Métodos de Investigación en Comunicación de la Asociación Española de Investigación en Comunicación AE-IC, Facultad de Comunicación y Documentación de la Universidad de Granada, 20 al 22 de Junio de 2018.
+> **Comunicación audiovisual digital. Nuevos medios, nuevos usos, nuevas formas**. Alberich-Pascual, Jordi & Roig Telo, Antoni (Eds.). Barcelona: Editorial UOC. 1ª edición, 2005. ISBN: 9788490296806. Nº de citas: 124 (Google Scholar), con reseñas en revistas científicas especializadas como ZER. Obra destacada e incluida en el directorio final de publicaciones académicas científicas de referencia en el informe final 'La investigación y los estudios de comunicación en Cataluña (2004-2006), del Dr. Miquel de Moragas i Spà, Universitat Autònoma de Barcelona, 2007.
+
+> **Epistemología de la comunicación y cultura digital: retos emergentes**. Granada: Editorial Universidad de Granada. 432 pp. Sierra Caballero, F.; Alberich Pascual, J. (Coords.). (2019). Obra que recoge una selección de las aportaciones del I Seminario Internacional de Epistemología de la Comunicación, organizado por la Sección de Teorías y Métodos de Investigación en Comunicación de la Asociación Española de Investigación en Comunicación AE-IC, Facultad de Comunicación y Documentación de la Universidad de Granada, 20 al 22 de Junio de 2018.
 
 **Coordinación de tres números monográficos de revistas científicas indexadas:** 
 
 > **Papers d'Art** (“Arte en y para la Red. Creación, producción y distribución de net.art en España”, 2006).
 
-> **Pasavento. Revista de estudios hispánicos** (“Narrativas transmediales: entre la industrialización de la mitología y la creación colaborativa”, 2019).
+> **Artnodes. Journal on Art, Science & Technology** (“Transmedia narratives”, 2016), publicación científica indexada en los primeros cuartiles (Q1-Q2) en Scopus-Scimago Journal Rank (SJR) en la categoría de Visual Arts and Performing Arts. 
 
-> **Artnodes. Journal on Art, Science & Technology** (“Transmedia narratives”, 2016), publicación científica indexada en el segundo cuartil (Q2) en Scopus-Scimago Journal Rank (SJR) en la categoría de Visual Arts and Performing Arts del año 2016. .
+> **Pasavento. Revista de estudios hispánicos** (“Narrativas transmediales: entre la industrialización de la mitología y la creación colaborativa”, 2019).
 
 **Publicación continuada de artículos científicos y capítulos de libro sobre Transmedialización y/o crowdsourcing audiovisual:**
 
-> Alberich-Pascual, J.; Roig, A. (2008). **Creación y producción audiovisual colaborativa. Implicaciones sociales y culturales del uso de software libre y recursos audiovisuales de código abierto**. UOC Papers. Revista sobre la sociedad del conocimiento, Vol.7, Fundació per a la Universitat Oberta de Catalunya, Barcelona, ISSN 1885-1541.
+> **Creación y producción audiovisual colaborativa. Implicaciones sociales y culturales del uso de software libre y recursos audiovisuales de código abierto**. Alberich-Pascual, J.; Roig, A. (2008). UOC Papers. Revista sobre la sociedad del conocimiento, Vol.7, Fundació per a la Universitat Oberta de Catalunya, Barcelona, ISSN 1885-1541.
 
-> Alberich-Pascual, J.; Roig, A. (2010). **Creación colectiva audiovisual y cultura colaborativa on-line; proyectos y estrategias**. Icono 14. Revista de Comunicación audiovisual y Nuevas tecnologías, Vol.18, Universidad Complutense de Madrid, ISSN 1797-8293.
+> **Creación colectiva audiovisual y cultura colaborativa on-line; proyectos y estrategias**. Alberich-Pascual, J.; Roig, A. (2010). Icono 14. Revista de Comunicación audiovisual y Nuevas tecnologías, Vol.18, Universidad Complutense de Madrid, ISSN 1797-8293.
 
-> Martínez-Gallardo, F.D. & Alberich-Pascual, J. (2013). **Plataformas y proyectos de crowdsourcing y crowdfunding cinematográfico en España (2007-2011)**. Historia y Comunicación Social, Vol. 18, Servicio de Publicaciones de la Universidad Complutense de Madrid, ISSN 1137-0734.
+> **Plataformas y proyectos de crowdsourcing y crowdfunding cinematográfico en España (2007-2011)**. Martínez-Gallardo, F.D. & Alberich-Pascual, J. (2013). Historia y Comunicación Social, Vol. 18, Servicio de Publicaciones de la Universidad Complutense de Madrid, ISSN 1137-0734.
 
-> Alberich-Pascual, J. & Gómez-Pérez, F.J. (2016). **Exploraciones transmedia en la creación cinematográfica colaborativa iberoamericana contemporánea**. ArtNodes, Journal on Art, Science & Technology, Vol. 18, Fundació per a la Universitat Oberta de Catalunya, ISSN 1695-5951.
+> **Exploraciones transmedia en la creación cinematográfica colaborativa iberoamericana contemporánea**. Alberich-Pascual, J. & Gómez-Pérez, F.J. (2016). ArtNodes, Journal on Art, Science & Technology, Vol. 18, Fundació per a la Universitat Oberta de Catalunya, ISSN 1695-5951.
 
-> Alberich-Pascual, J.; Gómez-Pérez, F.J. (2017). **Tiento para una Estética transmedia. Vectores estéticos en la creación, producción, uso y consumo de narrativas transmediales**. Tropelías. Revista de Teoría de la Literatura y Literatura Comparada, Vol. 28, Universidad de Zaragoza, España, ISSN 2255-5463.
+> **Tiento para una Estética transmedia. Vectores estéticos en la creación, producción, uso y consumo de narrativas transmediales**. Alberich-Pascual, J.; Gómez-Pérez, F.J. (2017). Tropelías. Revista de Teoría de la Literatura y Literatura Comparada, Vol. 28, Universidad de Zaragoza, España, ISSN 2255-5463.
 
-> Alberich-Pascual, J.; Sedeño-Valdellós, A. (2019). **Videoactivismo online y problematización del concepto de autoría**. El anonimato en el colectivo audiovisual Malaguistán. Signa. Revista de la Asociación Española de Semiótica, Vol.28, págs. 353-371.
+> **Videoactivismo online y problematización del concepto de autoría**. Alberich-Pascual, J.; Sedeño-Valdellós, A. (2019). . Signa. Revista de la Asociación Española de Semiótica, Vol.28, págs. 353-371.
 
-> Alberich-Pascual, J. & Mateos, E. (2019). **"Evolución transmedia de la creación audiovisual colaborativa contemporánea. De Life in a Day (2011) a Spain in a Day (2019)"**. In: Domingo Sánchez-Mesa Martínez (Ed.). Narrativas transmediales: La metamorfosis del relato en los nuevos medios digitales. Barcelona: Editorial Gedisa.
+> **"Evolución transmedia de la creación audiovisual colaborativa contemporánea. De Life in a Day (2011) a Spain in a Day (2019)"**. Alberich-Pascual, J. & Mateos, E. (2019). En: Domingo Sánchez-Mesa Martínez (Ed.). Narrativas transmediales: La metamorfosis del relato en los nuevos medios digitales. Barcelona: Editorial Gedisa.
 
-> Balaguer-Pérez, J.J., Alberich-Pascual, J. (2019). **Rompiendo el sistema de autoría. Prácticas cinematográficas colaborativas y narrativas transmediales en la era digital**. Pasavento. Revista de Estudios Hispánicos. Vol.7, núm.2.
+> **Rompiendo el sistema de autoría. Prácticas cinematográficas colaborativas y narrativas transmediales en la era digital**. Balaguer-Pérez, J.J., Alberich-Pascual, J. (2019). Pasavento. Revista de Estudios Hispánicos. Vol.7, núm.2.
 
-> Alberich-Pascual, J. Rosendo, N. De la Torre, M. (2019). **"Activismo, comunicación y narrativas transmediales"**. En: Ana Sedeño (ed.). Arte, activismo y comunicación en el ámbito académico. Madrid: Editorial Dykinson.
+> **"Activismo, comunicación y narrativas transmediales"**. Alberich-Pascual, J. Rosendo, N. De la Torre, M. (2019). En: Ana Sedeño (ed.). Arte, activismo y comunicación en el ámbito académico. Madrid: Editorial Dykinson.
 
-> Trillo-Domínguez, M. Alberich-Pascual, J. (2020). **Análisis y tipificación de formatos emergentes en el ciberperiodismo español: de la adaptación multimedia a la disrupción transmedia**, Estudios sobre el mensaje periodístico.
+> **Análisis y tipificación de formatos emergentes en el ciberperiodismo español: de la adaptación multimedia a la disrupción transmedia**. Trillo-Domínguez, M. Alberich-Pascual, J. (2020). Estudios sobre el mensaje periodístico, Vol. 26 Núm. 1.
 
 ---
 
@@ -252,25 +254,25 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **En la Facultad de Comunicación y Documentación de la Universidad de Granada:**
 
-> COORDINADOR ACADÉMICO DE LA LICENCIATURA EN COMUNICACIÓN AUDIOVISUAL (FACULTAD DE COMUNICACIÓN Y DOCUMENTACIÓN), desde el 10/10/2008 hasta el 01/07/2010, durante un periodo de 1,5 años (aprox.).
+> COORDINADOR ACADÉMICO DE LA LICENCIATURA EN COMUNICACIÓN AUDIOVISUAL, desde el 10/10/2008 hasta el 01/07/2010, durante un periodo de 1,5 años (aprox.).
 
 > COORDINADOR DEL EQUIPO DOCENTE ENCARGADO DE ELABORAR EL ANTEPROYECTO DE NUEVO GRADO EN COMUNICACIÓN AUDIOVISUAL DE LA UNIVERSIDAD DE GRANADA ADAPTADO AL EEES, del 30/10/2008 al 30/10/2009, durante un periodo de 1 año.
 
-> COORDINADOR ACADÉMICO DEL GRADO EN COMUNICACIÓN AUDIOVISUAL (FACULTAD DE COMUNICACIÓN Y DOCUMENTACIÓN), desde el 09/04/2015, hasta el 14/01/2021, durante un periodo de 5,5 años.
+> COORDINADOR ACADÉMICO DEL GRADO EN COMUNICACIÓN AUDIOVISUAL, desde el 09/04/2015, hasta el 14/01/2021, durante un periodo de 5,5 años.
 
-> VICEDECANO DE ESTUDIANTES, ACTIVIDADES CULTURALES E INFRAESTRUCTURAS (FACULTAD DE COMUNICACIÓN Y DOCUMENTACIÓN), desde el 01/06/2011 hasta el 30/11/2012, durante un periodo de 1,5 años (aprox.).
+> VICEDECANO DE ESTUDIANTES, ACTIVIDADES CULTURALES E INFRAESTRUCTURAS, desde el 01/06/2011 hasta el 30/11/2012, durante un periodo de 1,5 años (aprox.).
 
-> VICEDECANO DE ESTUDIANTES, ACTIVIDADES CULTURALES E INFRAESTRUCTURAS (FACULTAD DE COMUNICACIÓN Y DOCUMENTACIÓN), desde el 01/12/2012 hasta el 08/04/2015, durante un periodo de 2,5 años (aprox.).
+> VICEDECANO DE ESTUDIANTES, ACTIVIDADES CULTURALES E INFRAESTRUCTURAS, desde el 01/12/2012 hasta el 08/04/2015, durante un periodo de 2,5 años (aprox.).
 
 **En la actualidad:**
 
 > SUBDIRECTOR DEL DEPARTAMENTO INFORMACIÓN Y COMUNICACIÓN, desde el 07/06/2016, durante un periodo de 5 años (aprox.).
 
-> MIEMBRO DE LA COMISIÓN ACADÉMICA DEL PROGRAMA DE DOCTORADO EN CIENCIAS SOCIALES DE LA ESCUELA INTERNACIONAL DE POSGRADO DE LA UNIVERSIDAD DE GRANADA, desde el 30/09/2018, en representación del sector profesores doctores con vinculación permanente.
+> MIEMBRO DE LA COMISIÓN ACADÉMICA DEL PROGRAMA DE DOCTORADO EN CIENCIAS SOCIALES DE LA ESCUELA INTERNACIONAL DE POSGRADO DE LA UNIVERSIDAD DE GRANADA, desde el 30/09/2018.
 
 > MIEMBRO DE LA COMISIÓN ACADÉMICA DEL MÁSTER EN NUEVOS MEDIOS Y PERIODISMO MULTIMEDIA DE LA ESCUELA INTERNACIONAL DE POSGRADO DE LA UNIVERSIDAD DE GRANADA, desde el 30/09/2015, durante un periodo de más de 6 años.
 
-> MIEMBRO DE LA COMISIÓN ACADÉMICA DEL MÁSTER EN INFORMACIÓN Y COMUNICACIÓN CIENTÍFICA DE LA ESCUELA INTERNACIONAL DE POSGRADO DE LA UNIVERSIDAD DE GRANADA, desde el 15/01/2018, durante un periodo de 3 años (aprox.), en representación del sector profesores doctores con vinculación permanente.
+> MIEMBRO DE LA COMISIÓN ACADÉMICA DEL MÁSTER EN INFORMACIÓN Y COMUNICACIÓN CIENTÍFICA DE LA ESCUELA INTERNACIONAL DE POSGRADO DE LA UNIVERSIDAD DE GRANADA, desde el 15/01/2018, durante un periodo de 3 años (aprox.).
 
 **Otros puestos y cargos de gestión:**
 
