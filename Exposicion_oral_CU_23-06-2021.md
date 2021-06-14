@@ -60,29 +60,29 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 
 **Profesor de enseñanzas universitarias oficiales de grado y posgrado de forma ininterrumpida, en seis universidades estatales distintas, a lo largo de los últimos 22 años, desde septiembre de 1999 hasta la actualidad:**
  
-> Universitat Oberta de Catalunya (1999-2005)
+> Universitat Oberta de Catalunya (1999-2005).
 
-> Universitat Politécnica de Catalunya-Centro de la Imagen y la Tecnología Multimedia (2001-2005)
+> Universitat Politécnica de Catalunya-Centro de la Imagen y la Tecnología Multimedia (2001-2005).
 
-> Centro Andaluz de Estudios Empresariales-Prifysgol Cymru-University of Wales (2005-2007)
+> Centro Andaluz de Estudios Empresariales-Prifysgol Cymru-University of Wales (2005-2007).
 
-> Universidad de Granada (2007-actualidad)
+> Universidad de Granada (2007-actualidad).
 
-> Universidad Internacional de la Rioja (2013-2015)
+> Universidad Internacional de la Rioja (2013-2015).
 
-> Universidad de Córdoba (2012-actualidad)
+> Universidad de Córdoba (2012-actualidad).
 
 **Profesor habitual en cinco Másteres Oficiales Universitarios a lo largo de la última década:**
 
-> Máster Universitario Oficial en Información y Comunicación Científica de la Universidad de Granada (2012-actualidad)
+> Máster Universitario Oficial en Información y Comunicación Científica de la Universidad de Granada (2012-actualidad).
 
-> Máster Universitario Oficial en Nuevos Medios Interactivos y Periodismo Multimedia de la Universidad de Granada (2014-actualidad)
+> Máster Universitario Oficial en Nuevos Medios Interactivos y Periodismo Multimedia de la Universidad de Granada (2014-actualidad).
 
-> Máster Universitario Oficial sobre la Sociedad de la Información y del Conocimiento de la Universitat Oberta de Catalunya (2004-2017)
+> Máster Universitario Oficial sobre la Sociedad de la Información y del Conocimiento de la Universitat Oberta de Catalunya (2004-2017).
 
-> Máster Universitario Oficial en e-Learning y Redes Sociales de la Universidad Internacional de la Rioja (2013-2015)
+> Máster Universitario Oficial en e-Learning y Redes Sociales de la Universidad Internacional de la Rioja (2013-2015).
 
-> Máster Universitario Oficial en Cinematografía de la Universidad de Córdoba (2012-actualidad)
+> Máster Universitario Oficial en Cinematografía de la Universidad de Córdoba (2012-actualidad).
 
 **Profesor a tiempo completo durante los últimos 13 años, desde octubre de 2007 y hasta la actualidad, en el Departamento de Información y Comunicación de la Universidad de Granada, primero como Profesor Contratado Doctor (2007-2009), y a continuación como Profesor Titular de Universidad (2010-actualidad).**
 
@@ -92,61 +92,61 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 
 **Profesor en dos licenciaturas universitarias en Comunicación audiovisual, y hasta en seis grados universitarios oficiales distintos en España del ámbito de la Comunicación:** 
 
-> Grado en Imagen y Creación digital de la Universitat Politécnica de Catalunya (2000-2005)
+> Grado en Imagen y Creación digital de la Universitat Politécnica de Catalunya (2000-2005).
 
-> Grado en Diseño Multimedia de la Universitat Politécnica de Catalunya (2000-2005)
+> Grado en Diseño Multimedia de la Universitat Politécnica de Catalunya (2000-2005).
 
-> Licenciatura en Comunicación audiovisual de la Universitat Oberta de Catalunya (2002-2005)
+> Licenciatura en Comunicación audiovisual de la Universitat Oberta de Catalunya (2002-2005).
 
-> Licenciatura en Comunicación audiovisual Universidad de Granada (2007-2010)
+> Licenciatura en Comunicación audiovisual Universidad de Granada (2007-2010).
 
-> Grado en Comunicación audiovisual de la Universidad de Granada (2010-actualidad)
+> Grado en Comunicación audiovisual de la Universidad de Granada (2010-actualidad).
 
-> Grado en Bellas Artes de la Universidad de Granada de la Universidad de Granada (2015-2019) 
+> Grado en Bellas Artes de la Universidad de Granada de la Universidad de Granada (2015-2019).
 
-> Grado en Comunicación de la Universitat Oberta de Catalunya (2016-actualidad)
+> Grado en Comunicación de la Universitat Oberta de Catalunya (2016-actualidad).
 
-> Grado en Multimedia de la Universitat Oberta de Catalunya (1999-2003; 2017-actualidad) 
+> Grado en Multimedia de la Universitat Oberta de Catalunya (1999-2003; 2017-actualidad).
 
 **Dirección de más de 100 trabajos de investigación tutelada, entre Tesis Doctorales (7), Trabajos Fin de Máster (58), y Trabajos Fin de Grado (36)**
 
-> _“La producción ejecutiva-creativa de las series de ficción televisiva contemporánea: conceptualización, responsabilidades y dinámicas de autoría vinculadas al perfil audiovisual del showrunner” (Dra. María José Higueras Ruiz, 2020)_
+> _“La producción ejecutiva-creativa de las series de ficción televisiva contemporánea: conceptualización, responsabilidades y dinámicas de autoría vinculadas al perfil audiovisual del showrunner” (Dra. María José Higueras Ruiz, 2020)._
 
-> _“Socialización digital y creatividad audiovisual. Construcción social de la imagen a través de Instagram” (Dr. Francisco Javier Cantón Correa, 2019)_
+> _“Socialización digital y creatividad audiovisual. Construcción social de la imagen a través de Instagram” (Dr. Francisco Javier Cantón Correa, 2019)._
 
-> _“Activismo mediático, empoderamiento comunicacional y emancipación tecnológica como factores de la transformación social y cultural de los movimientos sociales (Dr. Ildefonso Cordero Sánchez, 2017)_
+> _“Activismo mediático, empoderamiento comunicacional y emancipación tecnológica como factores de la transformación social y cultural de los movimientos sociales (Dr. Ildefonso Cordero Sánchez, 2017)._
 
-> _“Filmotecas en la encrucijada. Función y expansión de la actividad filmotecaria en el nuevo escenario digital” (Dr. Pablo García Casado, 2016)_
+> _“Filmotecas en la encrucijada. Función y expansión de la actividad filmotecaria en el nuevo escenario digital” (Dr. Pablo García Casado, 2016)._
 
-> _“Dispositius de mitificació del treball artístic i creatiu en els nous mitjans” (Dra. Ruth Pagès Parra, 2015)_
+> _“Dispositius de mitificació del treball artístic i creatiu en els nous mitjans” (Dra. Ruth Pagès Parra, 2015)._
 
-> _“Érase unas veces: análisis de las filiaciones en obras narrativas digitales” (Dra. Raquel Herrera Ferrer, 2014)_
+> _“Érase unas veces: análisis de las filiaciones en obras narrativas digitales” (Dra. Raquel Herrera Ferrer, 2014)._
 
-> _“El discurso en los medios digitales. El caso Facebook” (Dra. Inmaculada Berlanga Fernández, 2012)_
+> _“El discurso en los medios digitales. El caso Facebook” (Dra. Inmaculada Berlanga Fernández, 2012)._
 
 **Autoría y/o coautoría de más de 20 manuales docentes y materiales didácticos universitarios multimedia a lo largo de las últimas dos décadas, para titulaciones oficiales universitarias de Grado y Posgrado de los Estudios de Ciencias de la Información y de la Comunicación, y de los Estudios de Informática, Telecomunicaciones y Multimedia de Universitat Oberta de Catalunya:**
 
-> Producción y tratamiento de gráficos por ordenador (Grado en Multimedia, 2000)
+> Producción y tratamiento de gráficos por ordenador (Grado en Multimedia, 2000).
 
-> Estética en sistemas multimedia (Grado en Multimedia, 2001, 2006)
+> Estética en sistemas multimedia (Grado en Multimedia, 2001, 2006).
 
-> E-Tipografía. Uso y creación de tipografía para la Web (Grado en Multimedia, 2002)
+> E-Tipografía. Uso y creación de tipografía para la Web (Grado en Multimedia, 2002).
 
-> Cultura Visual Digital (Máster sobre la Sociedad de la Información y el Conocimiento, 2004)
+> Cultura Visual Digital (Máster sobre la Sociedad de la Información y el Conocimiento, 2004).
 
-> Prácticum (Licenciatura en Comunicación Audiovisual, 2004)
+> Prácticum (Licenciatura en Comunicación Audiovisual, 2004).
 
-> Arte y estética digital (Licenciatura en Comunicación Audiovisual, 2003, 2006)
+> Arte y estética digital (Licenciatura en Comunicación Audiovisual, 2003, 2006).
 
-> Diseño visual (Licenciatura en Comunicación Audiovisual, 2007)
+> Diseño visual (Licenciatura en Comunicación Audiovisual, 2007).
 
-> Los Media en la sociedad de la información (Máster sobre la Sociedad de la Información y el Conocimiento, 2010)
+> Los Media en la sociedad de la información (Máster sobre la Sociedad de la Información y el Conocimiento, 2010).
 
-> Cultura Audiovisual Digital (Máster sobre la Sociedad de la Información y el Conocimiento, 2011)
+> Cultura Audiovisual Digital (Máster sobre la Sociedad de la Información y el Conocimiento, 2011).
 
-> Comunicación, diseño y estética digital (Máster en Aplicaciones Interactivas, 2009)
+> Comunicación, diseño y estética digital (Máster en Aplicaciones Interactivas, 2009).
 
-> Diseño visual y expresión gráfica (Grado en Comunicación, 2015, 2020)
+> Diseño visual y expresión gráfica (Grado en Comunicación, 2015, 2020).
 
 ---
 
@@ -182,25 +182,25 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **Labor continuada de tutorización y formación de investigadores contratados en becas y/o contratos de iniciación a la investigación bajo mi supervisión (2008-2021):**
 
-> **Sonia Moreno Molinero**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Guía on-line de Aplicaciones Libres para Proyectos Audiovisuales" (01/09/2008 a 01/09/2009)
+> **Sonia Moreno Molinero**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Guía on-line de Aplicaciones Libres para Proyectos Audiovisuales" (01/09/2008 a 01/09/2009).
 
-> **Gloria Hoyos López**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Internet: nuevas vías para la producción audiovisual" (01/09/2009 a 01/09/2010)
+> **Gloria Hoyos López**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Internet: nuevas vías para la producción audiovisual" (01/09/2009 a 01/09/2010).
 
-> **Francisco David Martínez Gallardo**, Beca-contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Crowdsourcing y crowdfunding: nuevos usos de la red en la producción colaborativa" (01/09/2011 a 01/09/2012)
+> **Francisco David Martínez Gallardo**, Beca-contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Crowdsourcing y crowdfunding: nuevos usos de la red en la producción colaborativa" (01/09/2011 a 01/09/2012).
 
-> **Begoña López Ávila**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU14/04599], para el desarrollo del plan de investigación "Accesibilidad y comunicación social de la fotografía patrimonial", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2015 a 23/07/2019)
+> **Begoña López Ávila**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU14/04599], para el desarrollo del plan de investigación "Accesibilidad y comunicación social de la fotografía patrimonial", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2015 a 23/07/2019).
 
-> **Irene Parrilla Vallespín**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU15/02162], para el desarrollo del plan de investigación "La enseñanza cinematográfica española", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2016 a 23/07/2020)
+> **Irene Parrilla Vallespín**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU15/02162], para el desarrollo del plan de investigación "La enseñanza cinematográfica española", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2016 a 23/07/2020).
 
-> **María Dolores López Soler**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, para el desarrollo del proyecto "Aplicacion de las nuevas tecnologías a la creación audiovisual" (01/09/2016 a 30/06/2017)
+> **María Dolores López Soler**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, para el desarrollo del proyecto "Aplicacion de las nuevas tecnologías a la creación audiovisual" (01/09/2016 a 30/06/2017).
 
-> **María de las Nieves Corral Rey**, Estancia de investigación en el Departamento de Información y Comunicación de la Universidad de Granada, bajo la tutela y dirección del profesor Jordi Alberich Pascual (05/02/2018 al 05/03/2018)
+> **María de las Nieves Corral Rey**, Estancia de investigación en el Departamento de Información y Comunicación de la Universidad de Granada, bajo la tutela y dirección del profesor Jordi Alberich Pascual (05/02/2018 al 05/03/2018).
 
-> **Elvira Damaris Martínez Teruel**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedido por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019) 
+> **Elvira Damaris Martínez Teruel**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedido por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019).
 
-> **Juan José Balaguer Pérez**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019) 
+> **Juan José Balaguer Pérez**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019).
 
-> **José Manuel Blázquez Jordán**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2020 a 30/06/2021)
+> **José Manuel Blázquez Jordán**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2020 a 30/06/2021).
 
 ---
 
