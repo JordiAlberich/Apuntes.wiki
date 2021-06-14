@@ -368,6 +368,30 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **3. Temario de la asignatura**
 
+> **I. Conocimiento histórico de los paradigmas relacionados con las teorías de la comunicación audiovisual: ¿qué es el cine?, ¿qué es un autor?.**
+
+> I.1 “La resistencia a la teoría” (Paul de Man, 1990) - Rashomon (Dir. Akira Kurosawa, 1950)
+> I.2 “¿Qué es el cine digital?” (Lev Manovich, 1995) – La nuit américaine (Dir. François Truffaut, 1973)
+> I.3 “¿Qué es un autor?” (Michel Foucault, 1969) - Amator (Dir. Krzysztof Kieslowski, 1979)
+
+> **II. Fundamentos técnicos y expresivos en los lenguajes audiovisuales y multimedia: la imagen movimiento, la imagen tiempo.**
+
+> II.1 “La paradoja del comediante” (Denis Diderot, 1830) - The Immortal Story (Dir. Orson Welles, 1968)
+> II.2 “La imagen-movimiento y sus tres variedades” (Gilles Deleuze, 1983) - Film (Dir. Alan Schneider, 1965)
+> II.3 “Esculpir en el tiempo” (Andrei Tarkovski, 1984) - En construcción (Dir. José Luis Guerín, 2001)
+
+> **III. Comprensión teórica de la estética de las representaciones audiovisuales: estética de la recepción, estética de la desaparición.**
+
+> III.1 “El manifiesto de las siete artes” (Ricciotto Canudo, 1911) - The Cook, the Thief, His Wife & Her Lover (Dir. Peter Greenaway, 1989)
+> III.2 “Las poéticas contradictorias del cine” (Jacques Ranciere, 2005) - L'Année dernière à Marienbad (Dir. Alain Resnais, 1961)
+> III.3 “Estética de la desaparición” (Paul Virilio, 1980) - Memento (Dir. Christopher Nolan, 2000)
+
+> **IV. Teoría y análisis de los géneros audiovisuales y de la cultura mediática contemporánea: pantalla global, pantalla total.**
+
+> IV.1 “Sobremodernidad. Del mundo de hoy al mundo de mañana” (Marc Augé, 2007) - Code 46 (Dir. Michael Winterbottom, 2003)
+> IV.2 "Quentin Tarantino's Star Wars?: Digital Cinema, Media Convergence, and Participatory Culture" (Henry Jenkins, 2003) – Life in a Day (Dir. Kevin Macdonald, 2011)
+> IV.3 "¿Es posible atravesar la fantasía en el ciberespacio?" (Slavoj Zizek, 2006) – The Matrix (Dirs. Lana Wachowski & Lilly Wachowski, 1999).
+
 **4. Recursos**
 
 **5. Metodología docente**
