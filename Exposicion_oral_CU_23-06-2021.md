@@ -220,11 +220,11 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **Coordinación de tres números monográficos de revistas científicas indexadas:** 
 
-> **“Arte en y para la Red. Creación, producción y distribución de net.art en España", Papers d'Art (2006)**.
+> **“Arte en y para la Red. Creación, producción y distribución de net.art en España"**, Papers d'Art (2006).
 
-> **“Transmedia narratives”, Artnodes. Journal on Art, Science & Technology (2016)**, publicación científica indexada en los primeros cuartiles (Q1-Q2) en Scopus-Scimago Journal Rank (SJR) en la categoría de Visual Arts and Performing Arts. 
+> **“Transmedia narratives”**, Artnodes. Journal on Art, Science & Technology (2016), publicación científica indexada en los primeros cuartiles (Q1-Q2) en Scopus-Scimago Journal Rank (SJR) en la categoría de Visual Arts and Performing Arts. 
 
-> **“Narrativas transmediales: entre la industrialización de la mitología y la creación colaborativa”, Pasavento. Revista de estudios hispánicos (2019)**.
+> **“Narrativas transmediales: entre la industrialización de la mitología y la creación colaborativa”**, Pasavento. Revista de estudios hispánicos (2019).
 
 **Publicación continuada de artículos científicos y capítulos de libro sobre Transmedialización y/o crowdsourcing audiovisual:**
 
@@ -294,11 +294,11 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ### I.5 PREMIOS Y DISTINCIONES RECIBIDAS
 
-> **Primer Premio de Investigación Nadal Batle i Nicolau 1998**, al mejor ensayo inédito cuyo tema se base en situaciones, hechos o investigaciones que correspondan a cualquier aspecto del pasado o del presente de las tecnologías de la información y su impacto social, otorgado por el Consejo Social de la Universidad de las Islas Baleares, dotado con 6.000€ y publicación de la obra ganadora en coedición Edicions Di7-Serveis Editorials de la Universitat de les Illes Balears.
+> **Primer Premio de Investigación Nadal Batle i Nicolau**, al mejor ensayo inédito cuyo tema se base en situaciones, hechos o investigaciones que correspondan a cualquier aspecto del pasado o del presente de las tecnologías de la información y su impacto social, otorgado por el Consejo Social de la Universidad de las Islas Baleares, dotado con 6.000€ y publicación de la obra ganadora en coedición Edicions Di7-Serveis Editorials de la Universitat de les Illes Balears, diciembre 1998.
 
-> **IX Premio ESPAIS-ACCA 1999** al mejor ensayo inédito que tenga por objeto temas vinculados con la crítica, la historia, la historiografía, la museología y la teoría del arte contemporáneo, otorgado por la Fundación ESPAIS de arte contemporáneo de Girona, y la Asociación Catalana de Críticos de Arte (ACCA), galardonado con la publicación del ensayo ganador en la Colección Assaig Inèdit de la Fundación Espais d'Art Contemporani, Girona, España.
+> **IX Premio ESPAIS-ACCA** al mejor ensayo inédito que tenga por objeto temas vinculados con la crítica, la historia, la historiografía, la museología y la teoría del arte contemporáneo, otorgado por la Fundación ESPAIS de arte contemporáneo de Girona, y la Asociación Catalana de Críticos de Arte (ACCA), galardonado con la publicación del ensayo ganador en la Colección Assaig Inèdit de la Fundación Espais d'Art Contemporani, Girona, marzo 1999.
 
-> **Premio Ciutat de Terrassa 1999**, al mejor proyecto educativo que tenga por objeto la integración de la ciudad de Terrassa como objeto y temática curricular en la enseñanza obligatoria, por el proyecto 'Arte y Ciudad. La escultura pública en Terrassa', otorgado por el Patronato Municipal de Educación del Ayuntamiento de Terrassa (Barcelona), dotado con 4.500€ y la publicación del proyecto educativo ganador en la Colección Terrassa Projecte Educatiu del Ayuntamiento de Terrassa.
+> **Premio Ciutat de Terrassa**, al mejor proyecto educativo que tenga por objeto la integración de la ciudad de Terrassa como objeto y temática curricular en la enseñanza obligatoria, por el proyecto 'Arte y Ciudad. La escultura pública en Terrassa', otorgado por el Patronato Municipal de Educación del Ayuntamiento de Terrassa (Barcelona), dotado con 4.500€ y la publicación del proyecto educativo ganador en la Colección Terrassa Projecte Educatiu del Ayuntamiento de Terrassa, mayo 1999.
 
 > **Reconocimiento a una Trayectoria Investigadora de Impacto Científico Internacional en el Ámbito de la Comunicación Audiovisual**, en el marco de la entrega anual de distinciones con motivo del Acto Académico de celebración de la Festividad del Patrón San Benito de Nursia de la Facultad de Comunicación y Documentación de la Universidad de Granada, 20 de marzo de 2019.
 
