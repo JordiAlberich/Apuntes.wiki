@@ -86,9 +86,9 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 
 **Profesor a tiempo completo durante los últimos 13 años, desde octubre de 2007 y hasta la actualidad, en el Departamento de Información y Comunicación de la Universidad de Granada, primero como Profesor Contratado Doctor (2007-2009), y a continuación como Profesor Titular de Universidad (2010-actualidad).**
 
-> **Teoría de la comunicación audiovisual** (Licenciatura en Comunicación Audiovisual 2007-2011).
+> **Teoría de la comunicación audiovisual (Licenciatura en Comunicación Audiovisual 2007-2011).**
 
-> **Teoría y análisis del discurso audiovisual** (Grado en Comunicación Audiovisual 2012-2021). 
+> **Teoría y análisis del discurso audiovisual (Grado en Comunicación Audiovisual 2012-2021).** 
 
 **Profesor en dos licenciaturas universitarias en Comunicación audiovisual, y hasta en seis grados universitarios oficiales distintos en España del ámbito de la Comunicación:** 
 
@@ -160,13 +160,13 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 
 **Proyectos, contratos y grupos de investigación:**
 
-2 PROYECTOS ERASMUS+:
+DOS PROYECTOS ERASMUS+:
 
 > **Post-Crisis Journalism in Post-Crisis Libya: A Bottom-up Approach to the Development of a Cross-Media Journalism (PAGES)**, REF. EAC/A05/2017, 2019-2021.
 
 > **Images of Migration on the Southern Border (MIGRIMAGE)**, REF. 2020-1-ES01-KA203-082886, 2020-2022.
 
-4 PROYECTOS DEL PLAN NACIONAL:
+CUATRO PROYECTOS DEL PLAN NACIONAL:
 
 > **Arte, Estética & New Media (AE&NM)**, REF. HUM2006-02317, 2006-2009.
 
@@ -214,9 +214,9 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **Editor, coordinador y coautor de antologías editoriales de referencia:**
 
-> **Comunicación audiovisual digital. Nuevos medios, nuevos usos, nuevas formas**. Alberich-Pascual, Jordi & Roig Telo, Antoni (Eds.). Barcelona: Editorial UOC. 1ª edición, 2005. ISBN: 9788490296806. Nº de citas: 124 (Google Scholar), con reseñas en revistas científicas especializadas como ZER. Obra destacada e incluida en el directorio final de publicaciones académicas científicas de referencia en el informe final 'La investigación y los estudios de comunicación en Cataluña (2004-2006), del Dr. Miquel de Moragas i Spà, Universitat Autònoma de Barcelona, 2007.
+> **Comunicación audiovisual digital. Nuevos medios, nuevos usos, nuevas formas**. Alberich-Pascual, Jordi & Roig Telo, Antoni (Eds.). Barcelona: Editorial UOC. (2005; 2009). Nº de citas: 124 (Google Scholar), con reseñas en revistas científicas especializadas como ZER. Obra destacada e incluida en el directorio final de publicaciones académicas científicas de referencia en el informe final 'La investigación y los estudios de comunicación en Cataluña (2004-2006), del Dr. Miquel de Moragas i Spà, Universitat Autònoma de Barcelona, 2007.
 
-> **Epistemología de la comunicación y cultura digital: retos emergentes**. Granada: Editorial Universidad de Granada. 432 pp. Sierra Caballero, F.; Alberich Pascual, J. (Coords.). (2019). Obra que recoge una selección de las aportaciones del I Seminario Internacional de Epistemología de la Comunicación, organizado por la Sección de Teorías y Métodos de Investigación en Comunicación de la Asociación Española de Investigación en Comunicación AE-IC, Facultad de Comunicación y Documentación de la Universidad de Granada, 20 al 22 de Junio de 2018.
+> **Epistemología de la comunicación y cultura digital: retos emergentes**. Granada: Editorial Universidad de Granada. 432 pp. Sierra Caballero, F.; Alberich Pascual, J. (Coords.). (2019). Selección de las aportaciones del I Seminario Internacional de Epistemología de la Comunicación, organizado por la Sección de Teorías y Métodos de Investigación en Comunicación de la Asociación Española de Investigación en Comunicación AE-IC, Facultad de Comunicación y Documentación, Universidad de Granada, 20 al 22 de Junio de 2018.
 
 **Coordinación de tres números monográficos de revistas científicas indexadas:** 
 
@@ -332,7 +332,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **3. La enseñanza universitaria de la Comunicación Audiovisual en la sociedad de la información**
 
-> Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, 7(3), 113-130. https://doi.org/10.7195/ri14.v7i3.306
+> Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, Vol.7(3), 113-130. 
 
 **4. Convergencias e hibridaciones de sector audiovisual y sector multimedia**
 
@@ -354,7 +354,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **5. El proceso de diseño del Grado en Comunicación Audiovisual de la Universidad de Granada en el marco universitario de Andalucía**
 
-> Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, 7(3), 113-130. https://doi.org/10.7195/ri14.v7i3.306
+> Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, Vol.7(3), 113-130. 
 
 **6. La asignatura de Teoría y análisis del discurso audiovisual en el Plan de Estudios del Grado en Comunicación Audiovisual de la Universidad de Granada**
 
@@ -441,9 +441,11 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **2. La investigación en Comunicación en la Universidad de Granada (2006-2015)**
 
-> "La investigación sobre prácticas sociales en Comunicación en la Universidad de Granada: grupos, proyectos, tesis doctorales y producción científica (2006-2015)", En: “Rumbos de la Investigación en España sobre Comunicación” (Málaga, 2016).Actas del III Congreso Nacional de Metodología de la Investigación en Comunicación, Asociación Española de Investigación en Comunicación (AE-IC) y la Facultad de Ciencias de la Comunicación de la Universidad de Málaga, 12 y 13 de noviembre de 2015.
+> "La investigación sobre prácticas sociales en Comunicación en la Universidad de Granada: grupos, proyectos, tesis doctorales y producción científica (2006-2015)", En: “Rumbos de la Investigación en España sobre Comunicación” (Málaga, 2016). Actas del III Congreso Nacional de Metodología de la Investigación en Comunicación, Asociación Española de Investigación en Comunicación (AE-IC) y la Facultad de Ciencias de la Comunicación de la Universidad de Málaga, 12 y 13 de noviembre de 2015.
 
 **3. El Grupo de investigación Procesos de creación, producción y postproducción audiovisual y multimedia (PAIDI SEJ-585)**
+
+> http://communicav.ugr.es/index.html
 
 **4. Trayectoria y lineas de investigación en curso**
 
@@ -469,7 +471,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
           
 **1. Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)**
 
-> https://fcd.ugr.es/informacion/noticias/seminario-internacional-transmedializacion-y-crowdsourcing
+> https://www.nar-trans.com/
 
 **2. Transmedialización y establecimiento de sinergias innovadoras de la industria cinematográfica andaluza con el hipersector audiovisual-TIC: retos y oportunidades (CINATIC)**
 
@@ -513,7 +515,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 > De la impureza
 
-> De lo colectivo
+> De la colectividad
 
 > De las Ciencias Humanas y Sociales
 
