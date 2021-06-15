@@ -21,12 +21,6 @@ PARA OPTAR A LA CONVOCATORIA DE CONCURSO DE ACCESO A UNA PLAZA DE CATEDRÁTICO D
 
 ***
 
-![](https://ychef.files.bbci.co.uk/976x549/p01khxt2.jpg)
-
-
-***
-
-
 I. HISTORIAL ACADÉMICO, DOCENTE E INVESTIGADOR
 
 II. PROYECTO DOCENTE
@@ -38,6 +32,8 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 ---
 
 ## I. HISTORIAL ACADÉMICO DOCENTE E INVESTIGADOR
+
+![](https://i.guim.co.uk/img/media/338e2cff41cb79685a4bc16fd5016a5f1636a6ba/0_305_3094_1857/master/3094.jpg?width=1200&quality=85&auto=format&fit=max&s=7e401c317a546c30f1397940e193dbd7)
 
 **I.1 Experiencia docente**
 
@@ -497,6 +493,8 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 ---
 
 ## IV. AGRADECIMIENTOS Y ELOGIOS
+
+![](https://ychef.files.bbci.co.uk/976x549/p01khxt2.jpg)
 
 **Agradecimientos:**
 
