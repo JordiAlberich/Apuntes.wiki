@@ -33,7 +33,7 @@ IV. AGRADECIMIENTOS Y ELOGIOS
 
 ## I. HISTORIAL ACADÉMICO DOCENTE E INVESTIGADOR
 
-![](https://i.guim.co.uk/img/media/338e2cff41cb79685a4bc16fd5016a5f1636a6ba/0_305_3094_1857/master/3094.jpg?width=1200&quality=85&auto=format&fit=max&s=7e401c317a546c30f1397940e193dbd7)
+![](https://thepolygon.ca/wp-content/uploads/2020/04/beckett-film-2-1100x619.jpg)
 
 **I.1 Experiencia docente**
 
