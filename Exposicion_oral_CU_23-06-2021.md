@@ -179,25 +179,25 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **Labor continuada de tutorización y formación de investigadores contratados en becas y/o contratos de iniciación a la investigación bajo mi supervisión (2008-2021):**
 
-> **Sonia Moreno Molinero**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Guía on-line de Aplicaciones Libres para Proyectos Audiovisuales" (01/09/2008 a 01/09/2009).
+> **Sonia Moreno Molinero**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, Ministerio de Educación, para el desarrollo del proyecto "Guía on-line de Aplicaciones Libres para Proyectos Audiovisuales" (01/09/2008 a 01/09/2009).
 
-> **Gloria Hoyos López**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Internet: nuevas vías para la producción audiovisual" (01/09/2009 a 01/09/2010).
+> **Gloria Hoyos López**, Beca-Contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, Ministerio de Educación, para el desarrollo del proyecto "Internet: nuevas vías para la producción audiovisual" (01/09/2009 a 01/09/2010).
 
-> **Francisco David Martínez Gallardo**, Beca-contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, concedida por el Ministerio de Educación, para el desarrollo del proyecto "Crowdsourcing y crowdfunding: nuevos usos de la red en la producción colaborativa" (01/09/2011 a 01/09/2012).
+> **Francisco David Martínez Gallardo**, Beca-contrato de Colaboración con el Departamento de Biblioteconomía y Documentación de la Universidad de Granada, Ministerio de Educación, para el desarrollo del proyecto "Crowdsourcing y crowdfunding: nuevos usos de la red en la producción colaborativa" (01/09/2011 a 01/09/2012).
 
-> **Begoña López Ávila**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU14/04599], para el desarrollo del plan de investigación "Accesibilidad y comunicación social de la fotografía patrimonial", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2015 a 23/07/2019).
+> **Begoña López Ávila**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, Ministerio de Educación, Cultura y Deporte [Referencia FPU14/04599], para el desarrollo del plan de investigación "Accesibilidad y comunicación social de la fotografía patrimonial" (23/07/2015 a 23/07/2019).
 
-> **Irene Parrilla Vallespín**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, concedida por el Ministerio de Educación, Cultura y Deporte [Referencia FPU15/02162], para el desarrollo del plan de investigación "La enseñanza cinematográfica española", inscrito en el programa de doctorado en Ciencias Sociales de la Universidad de Granada (23/07/2016 a 23/07/2020).
+> **Irene Parrilla Vallespín**, Adjudicataria de una Ayuda del Programa de Formación del Profesorado Universitario (FPU), en régimen de contrato predoctoral, Ministerio de Educación, Cultura y Deporte [Referencia FPU15/02162], para el desarrollo del plan de investigación "La enseñanza cinematográfica española" (23/07/2016 a 23/07/2020).
 
-> **María Dolores López Soler**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, para el desarrollo del proyecto "Aplicacion de las nuevas tecnologías a la creación audiovisual" (01/09/2016 a 30/06/2017).
+> **María Dolores López Soler**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación, Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, para el desarrollo del proyecto "Aplicacion de las nuevas tecnologías a la creación audiovisual" (01/09/2016 a 30/06/2017).
 
 > **María de las Nieves Corral Rey**, Estancia de investigación en el Departamento de Información y Comunicación de la Universidad de Granada, bajo la tutela y dirección del profesor Jordi Alberich Pascual (05/02/2018 al 05/03/2018).
 
-> **Elvira Damaris Martínez Teruel**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedido por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019).
+> **Elvira Damaris Martínez Teruel**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación, Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019).
 
-> **Juan José Balaguer Pérez**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019).
+> **Juan José Balaguer Pérez**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación, Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2018 a 30/06/2019).
 
-> **José Manuel Blázquez Jordán**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación de la Universidad de Granada, concedida por el Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2020 a 30/06/2021).
+> **José Manuel Blázquez Jordán**, Beca-Contrato de Iniciación a la Investigación, Plan Propio de Investigación, Vicerrectorado de Investigación y Transferencia de la Universidad de Granada, bajo la dirección del profesor Jordi Alberich Pascual (01/09/2020 a 30/06/2021).
 
 ---
 
@@ -251,15 +251,15 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **En la Facultad de Comunicación y Documentación de la Universidad de Granada:**
 
-> COORDINADOR ACADÉMICO DE LA LICENCIATURA EN COMUNICACIÓN AUDIOVISUAL, desde el 10/10/2008 hasta el 01/07/2010, durante un periodo de 1,5 años (aprox.).
+> **Coordinador académico de la Licenciatura en Comunicación Audiovisual**, desde el 10/10/2008 hasta el 01/07/2010, durante un periodo de 1,5 años (aprox.).
 
-> COORDINADOR DEL EQUIPO DOCENTE ENCARGADO DE ELABORAR EL ANTEPROYECTO DE NUEVO GRADO EN COMUNICACIÓN AUDIOVISUAL DE LA UNIVERSIDAD DE GRANADA ADAPTADO AL EEES, del 30/10/2008 al 30/10/2009, durante un periodo de 1 año.
+> **Coordinador del Equipo Docente encargado de elaborar el anteproyecto de nuevo Grado En Comunicación Audiovisual de la Universidad de Granada adaptado al EEES**, del 30/10/2008 al 30/10/2009, durante un periodo de 1 año.
 
-> COORDINADOR ACADÉMICO DEL GRADO EN COMUNICACIÓN AUDIOVISUAL, desde el 09/04/2015, hasta el 14/01/2021, durante un periodo de 5,5 años.
+> **Coordinador académico del Grado en Comunicación Audiovisual**, desde el 09/04/2015, hasta el 14/01/2021, durante un periodo de 5,5 años.
 
-> VICEDECANO DE ESTUDIANTES, ACTIVIDADES CULTURALES E INFRAESTRUCTURAS, desde el 01/06/2011 hasta el 30/11/2012, durante un periodo de 1,5 años (aprox.).
+> **Vicedecano de Estudiantes, Actividades Culturales e Infraestructuras**, desde el 01/06/2011 hasta el 30/11/2012, durante un periodo de 1,5 años (aprox.).
 
-> VICEDECANO DE ESTUDIANTES, ACTIVIDADES CULTURALES E INFRAESTRUCTURAS, desde el 01/12/2012 hasta el 08/04/2015, durante un periodo de 2,5 años (aprox.).
+> **Vicedecano de Estudiantes, Actividades Culturales e Infraestructuras**, desde el 01/12/2012 hasta el 08/04/2015, durante un periodo de 2,5 años (aprox.).
 
 **En la actualidad:**
 
