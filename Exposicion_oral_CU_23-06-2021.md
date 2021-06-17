@@ -251,15 +251,15 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **En la Facultad de Comunicación y Documentación de la Universidad de Granada:**
 
-> **Coordinador académico de la Licenciatura en Comunicación Audiovisual**, desde el 10/10/2008 hasta el 01/07/2010, durante un periodo de 1,5 años (aprox.).
+> COORDINADOR ACADÉMICO DE LA LICENCIATURA EN COMUNICACIÓN AUDIOVISUAL, desde el 10/10/2008 hasta el 01/07/2010, durante un periodo de 1,5 años (aprox.).
 
-> **Coordinador del Equipo Docente encargado de elaborar el anteproyecto de nuevo Grado En Comunicación Audiovisual de la Universidad de Granada adaptado al EEES**, del 30/10/2008 al 30/10/2009, durante un periodo de 1 año.
+> COORDINADOR DEL EQUIPO DOCENTE ENCARGADO DE ELABORAR EL ANTEPROYECTO DE NUEVO GRADO EN COMUNICACIÓN AUDIOVISUAL DE LA UNIVERSIDAD DE GRANADA ADAPTADO AL EEES, del 30/10/2008 al 30/10/2009, durante un periodo de 1 año.
 
-> **Coordinador académico del Grado en Comunicación Audiovisual**, desde el 09/04/2015, hasta el 14/01/2021, durante un periodo de 5,5 años.
+> COORDINADOR ACADÉMICO DEL GRADO EN COMUNICACIÓN AUDIOVISUAL, desde el 09/04/2015, hasta el 14/01/2021, durante un periodo de 5,5 años.
 
-> **Vicedecano de Estudiantes, Actividades Culturales e Infraestructuras**, desde el 01/06/2011 hasta el 30/11/2012, durante un periodo de 1,5 años (aprox.).
+> VICEDECANO DE ESTUDIANTES, ACTIVIDADES CULTURALES E INFRAESTRUCTURAS, desde el 01/06/2011 hasta el 30/11/2012, durante un periodo de 1,5 años (aprox.).
 
-> **Vicedecano de Estudiantes, Actividades Culturales e Infraestructuras**, desde el 01/12/2012 hasta el 08/04/2015, durante un periodo de 2,5 años (aprox.).
+> VICEDECANO DE ESTUDIANTES, ACTIVIDADES CULTURALES E INFRAESTRUCTURAS, desde el 01/12/2012 hasta el 08/04/2015, durante un periodo de 2,5 años (aprox.).
 
 **En la actualidad:**
 
