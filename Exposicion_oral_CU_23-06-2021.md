@@ -460,11 +460,11 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **3. Vectores estéticos en procesos comunicativos transmediales** 
         
-_* Opticidad transmedia_
-_* Naturaleza procesual_
-_* Transflâneurie _
-_* Coautoría _
-_* Estética expandida_
+* Opticidad transmedia
+* Naturaleza procesual
+* Transflâneurie 
+* Coautoría 
+* Estética expandida
 
 > "Tiento para una Estética transmedia. Vectores estéticos en la creación, producción, uso y consumo de narrativas transmediales" (2017). Alberich-Pascual, J., & Gómez-Pérez, F. J. (2017). Tropelías: Revista de Teoría de la Literatura y Literatura Comparada, (28)
 
