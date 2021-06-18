@@ -468,6 +468,8 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
           
 **1. Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)**
 
+https://www.nar-trans.com/
+
 > 1. Profundizar en la contribución a una alfabetización transmedial de la ciudadanía, desde los agentes creativos y productores a los colectivos de investigadores, las audiencias y prosumidores de este tipo de productos y experiencias.
 
 > 2. Ampliar el bagaje de conocimiento y herramientas de análisis sobre los últimos procesos de transmedialización, contra el telón de fondo de las dinámicas de remediación, intermedialidad, demediación, adaptación y serialidad que explican los antecedentes y evolución de dichos procesos. 
@@ -478,9 +480,9 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 > 5. Determinar las ventajas e inconvenientes de estos nuevos modelos de creación cultural a través del contacto directo y la experiencia conjunta con agentes, iniciativas y empresas audiovisuales de economía social y colaborativa, en los ámbitos nacional y europeo.
 
-> https://www.nar-trans.com/
-
 **2. Transmedialización y establecimiento de sinergias innovadoras de la industria cinematográfica andaluza con el hipersector audiovisual-TIC: retos y oportunidades (CINATIC)**
+
+https://investigacion.ugr.es/ayudas/plan-andaluz/feder
 
 > 1. Identificar los ejes y elementos de transformación hacia la economía y la sociedad digital del sector cinematográfico andaluz contemporáneo, y el impacto en éste de las medidas públicas y privadas más recientes en favor de su consolidación, impulso y fomento.
 
@@ -492,9 +494,11 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 > 5. Clasificar y catalogar largometrajes y obras audiovisual-TIC andaluzas, completando las clasificaciones realizadas en investigaciones precedentes y las recogidas por el Portal de producción y coproducción audiovisual-TIC de Andalucía AvAndAlus de la Fundación Audiovisual de Andalucía.
 
-> https://investigacion.ugr.es/ayudas/plan-andaluz/feder
-
 **3. Ficción, creación transmedial y posverdad en la cultura mediática contemporánea (FICTRANS)**
+
+https://investigacion.ugr.es/ayudas/plan-nacional/2020/inicio
+
+https://investigacion.ugr.es/informacion/noticias/resolucion-provisional-proyectos-idi-plan-nacional
 
 > 1. Revisar y sistematizar el debate teórico reciente (2000-2020) sobre los nuevos modos de ficción (audiovisuales, literarios, dramáticos, ludonarrativos) en la fase contemporánea de aparente disolución de las fronteras entre ficcionalidad y factualidad.
 
@@ -507,9 +511,6 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 > 5. Organizar eventos de alcance internacional sobre ficción, creación transmedial y posverdad, tanto en el ámbito más específicamente académico (seminarios de investigación, congreso), como mediante la implementación de una exposición (final del proyecto) con los resultados teórico-críticos del mismo, así como con los avances de tipo creativo que se produzcan en el ámbito de los distintos laboratorios proyectados.
 
 > 6. Desarrollar e implementar un repositorio y wiki de acceso abierto (Open Data) con el conjunto de datos, publicaciones y aportaciones del presente proyecto sobre ficción, creación transmedial y posverdad en la cultura mediática contemporánea, con el fin de facilitar y potenciar a través de éste el establecimiento posterior de redes de investigación y de colaboración afines.
-
-> https://investigacion.ugr.es/ayudas/plan-nacional/2020/inicio
-> https://investigacion.ugr.es/informacion/noticias/resolucion-provisional-proyectos-idi-plan-nacional
           
 ---
 
