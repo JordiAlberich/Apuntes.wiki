@@ -436,6 +436,8 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **1. Bases teóricas y metodológicas para la investigación en medios audiovisuales en la era digital**
 
+> https://masteres.ugr.es/newmedia_periodismomultimedia/pages/info_academica/plan_estudios
+
 **2. La investigación en Comunicación en la Universidad de Granada (2006-2015)**
 
 > "La investigación sobre prácticas sociales en Comunicación en la Universidad de Granada: grupos, proyectos, tesis doctorales y producción científica (2006-2015)", En: “Rumbos de la Investigación en España sobre Comunicación” (Málaga, 2016). Actas del III Congreso Nacional de Metodología de la Investigación en Comunicación, Asociación Española de Investigación en Comunicación (AE-IC) y la Facultad de Ciencias de la Comunicación de la Universidad de Málaga, 12 y 13 de noviembre de 2015.
