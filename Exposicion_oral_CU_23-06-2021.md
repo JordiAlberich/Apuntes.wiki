@@ -465,6 +465,15 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 ---
 
 ### III.3 PROYECTO(S) DE INVESTIGACIÓN
+
+> - Resumen
+> - Palabras clave
+> - Antecedentes y estado actual de los conocimientos científico-técnicos de la materia del proyecto
+> - Hipótesis de partida, objetivos generales y adecuación
+> - Cronograma
+> - Impacto esperado de los resultados
+> - Relación de investigadores que componen el equipo de investigación
+> - Bibliografía básica
           
 **1. Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)**
 
