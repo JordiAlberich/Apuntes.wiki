@@ -468,15 +468,48 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
           
 **1. Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)**
 
+> 1. Profundizar en la contribución a una alfabetización transmedial de la ciudadanía, desde los agentes creativos y productores a los colectivos de investigadores, las audiencias y prosumidores de este tipo de productos y experiencias.
+
+> 2. Ampliar el bagaje de conocimiento y herramientas de análisis sobre los últimos procesos de transmedialización, contra el telón de fondo de las dinámicas de remediación, intermedialidad, demediación, adaptación y serialidad que explican los antecedentes y evolución de dichos procesos. 
+
+> 3. Contribuir a la experimentación creativa de nuevos formatos de producciones transmediales desde una perspectiva interdisciplinar,  provocando nuevas colaboraciones entre la investigación académica y el mundo empresarial interesado en este tipo de creatividad. 
+
+> 4. Fomentar, a través de un foco específico en el conocimiento, la descripción 	y visibilización de fórmulas, estrategias y equipos-empresas productoras de creaciones colaborativas transmediales, especialmente aquellas de orientación social, que consideramos fundamentales en el contexto actual de las culturas digitales interactivas.
+
+> 5. Determinar las ventajas e inconvenientes de estos nuevos modelos de creación cultural a través del contacto directo y la experiencia conjunta con agentes, iniciativas y empresas audiovisuales de economía social y colaborativa, en los ámbitos nacional y europeo.
+
 > https://www.nar-trans.com/
 
 **2. Transmedialización y establecimiento de sinergias innovadoras de la industria cinematográfica andaluza con el hipersector audiovisual-TIC: retos y oportunidades (CINATIC)**
+
+> 1. Identificar los ejes y elementos de transformación hacia la economía y la sociedad digital del sector cinematográfico andaluz contemporáneo, y el impacto en éste de las medidas públicas y privadas más recientes en favor de su consolidación, impulso y fomento.
+
+> 2. Sistematizar el conocimiento generado sobre el patrimonio cinematográfico andaluz, así como de los procesos de creación artística, explorando su conexión con el hipersector-TIC.
+
+> 3. Cuantificar el peso en la economía digital andaluza del emergente hipersector audiovisual-TIC, identificar debilidades, y necesidades de impulso, mejora e innovación del sector cinematográfico y audiovisual andaluz, y diseñar de acciones de optimización y puesta en valor de éstas.
+
+> 4. Crear redes colaborativas de trabajo con centros de conocimiento tanto públicos como privados mejorando los niveles de aporte y transferencia social de la investigación en materia de industrias culturales, con especial hincapié en el sector cinematográfico y audiovisual-TIC andaluz. 
+
+> 5. Clasificar y catalogar largometrajes y obras audiovisual-TIC andaluzas, completando las clasificaciones realizadas en investigaciones precedentes y las recogidas por el Portal de producción y coproducción audiovisual-TIC de Andalucía AvAndAlus de la Fundación Audiovisual de Andalucía.
 
 > https://investigacion.ugr.es/ayudas/plan-andaluz/feder
 
 **3. Ficción, creación transmedial y posverdad en la cultura mediática contemporánea (FICTRANS)**
 
+> 1. Revisar y sistematizar el debate teórico reciente (2000-2020) sobre los nuevos modos de ficción (audiovisuales, literarios, dramáticos, ludonarrativos) en la fase contemporánea de aparente disolución de las fronteras entre ficcionalidad y factualidad.
+
+> 2. Analizar y contribuir al estudio de casos sobre la reacción crítica de la ficción a la disolución de sus fronteras y frente a la posverdad, incluyendo géneros experimentales, novela, teatro y performance, cine, series de televisión, videojuegos, narrativas interactivas y transmediales, con especial atención por desarrollos participativos y formas de creación y producción cultural colaborativa. 
+
+> 3. Participar y colaborar en co-producciones de obras y experiencias intermediales y transmediales que experimenten con las fronteras entre ficción y factualidad, en régimen de laboratorios de investigación con colaboraciones con instituciones, artistas y empresas asociadas al proyecto, aportando modelos descriptivos y explicativos capaces de ser empleados como índices de calidad o buenas prácticas en los mercados editoriales, audiovisuales y del infoentretenimiento frente a la posverdad.
+
+> 4. Desarrollar un laboratorio específico de investigación sobre ficción y creación transmedial teatral.
+
+> 5. Organizar eventos de alcance internacional sobre ficción, creación transmedial y posverdad, tanto en el ámbito más específicamente académico (seminarios de investigación, congreso), como mediante la implementación de una exposición (final del proyecto) con los resultados teórico-críticos del mismo, así como con los avances de tipo creativo que se produzcan en el ámbito de los distintos laboratorios proyectados.
+
+> 6. Desarrollar e implementar un repositorio y wiki de acceso abierto (Open Data) con el conjunto de datos, publicaciones y aportaciones del presente proyecto sobre ficción, creación transmedial y posverdad en la cultura mediática contemporánea, con el fin de facilitar y potenciar a través de éste el establecimiento posterior de redes de investigación y de colaboración afines.
+
 > https://investigacion.ugr.es/ayudas/plan-nacional/2020/inicio
+> https://investigacion.ugr.es/informacion/noticias/resolucion-provisional-proyectos-idi-plan-nacional
           
 ---
 
