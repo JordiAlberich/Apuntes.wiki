@@ -329,7 +329,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **3. La enseñanza universitaria de la Comunicación Audiovisual en la sociedad de la información**
 
-> _Debe eludirse una concepción rígida del conjunto del sector y de la cultura audiovisual. Frente a una visión segmentada (cuando no exclusivista) del profesional/titulado de Comunicación A udiovisual focalizada únicamente en su proyección a través de su incorporación en alguna de las principales empresas productoras audiovisuales, creemos que la enseñanza universitaria hoy de la Comunicación A udiovisual debe tener en cuenta las posibilidades variables que inaugura la comunicación digital y en red._ 
+> "Debe eludirse una concepción rígida del conjunto del sector y de la cultura audiovisual. Frente a una visión segmentada (cuando no exclusivista) del profesional/titulado de Comunicación Audiovisual focalizada únicamente en su proyección a través de su incorporación en alguna de las principales empresas productoras audiovisuales, creemos que la enseñanza universitaria hoy de la Comunicación Audiovisual debe tener en cuenta las posibilidades variables que inaugura la comunicación digital y en red". 
 
 **4. Convergencias e hibridaciones de sector audiovisual y sector multimedia**
 
