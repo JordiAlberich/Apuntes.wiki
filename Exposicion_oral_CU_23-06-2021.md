@@ -329,7 +329,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **3. La enseñanza universitaria de la Comunicación Audiovisual en la sociedad de la información**
 
-> Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, Vol.7(3), 113-130. 
+> _Debe eludirse una concepción rígida del conjunto del sector y de la cultura audiovisual. Frente a una visión segmentada (cuando no exclusivista) del profesional/titulado de Comunicación A udiovisual focalizada únicamente en su proyección a través de su incorporación en alguna de las principales empresas productoras audiovisuales, creemos que la enseñanza universitaria hoy de la Comunicación A udiovisual debe tener en cuenta las posibilidades variables que inaugura la comunicación digital y en red._ 
 
 **4. Convergencias e hibridaciones de sector audiovisual y sector multimedia**
 
