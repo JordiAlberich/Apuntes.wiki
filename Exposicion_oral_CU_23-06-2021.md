@@ -509,17 +509,11 @@ https://investigacion.ugr.es/ayudas/plan-nacional/2020/inicio
 
 https://investigacion.ugr.es/informacion/noticias/resolucion-provisional-proyectos-idi-plan-nacional
 
-> 1. Revisar y sistematizar el debate teórico reciente (2000-2020) sobre los nuevos modos de ficción (audiovisuales, literarios, dramáticos, ludonarrativos) en la fase contemporánea de aparente disolución de las fronteras entre ficcionalidad y factualidad.
+> 1. Profundizar y contribuir a la revisión teórico-crítica de las fronteras entre la ficción y la no-ficción en el conjunto de la cultura mediática contemporánea.
 
-> 2. Analizar y contribuir al estudio de casos sobre la reacción crítica de la ficción a la disolución de sus fronteras y frente a la posverdad, incluyendo géneros experimentales, novela, teatro y performance, cine, series de televisión, videojuegos, narrativas interactivas y transmediales, con especial atención por desarrollos participativos y formas de creación y producción cultural colaborativa. 
+> 2. Determinar las funciones y valores que cumple la ficción, tanto a) en su dimensión narrativa, como b) dramático-espectacular y c) videolúdica, en el presente contexto transmedial a través de una serie de análisis crítico-culturales que sirvan de base para una revisión del concepto de posverdad en los ámbitos de la novela, el teatro, la performance, el cine, las series de televisión, los videojuegos y los nuevos medios.
 
-> 3. Participar y colaborar en co-producciones de obras y experiencias intermediales y transmediales que experimenten con las fronteras entre ficción y factualidad, en régimen de laboratorios de investigación con colaboraciones con instituciones, artistas y empresas asociadas al proyecto, aportando modelos descriptivos y explicativos capaces de ser empleados como índices de calidad o buenas prácticas en los mercados editoriales, audiovisuales y del infoentretenimiento frente a la posverdad.
-
-> 4. Desarrollar un laboratorio específico de investigación sobre ficción y creación transmedial teatral.
-
-> 5. Organizar eventos de alcance internacional sobre ficción, creación transmedial y posverdad, tanto en el ámbito más específicamente académico (seminarios de investigación, congreso), como mediante la implementación de una exposición (final del proyecto) con los resultados teórico-críticos del mismo, así como con los avances de tipo creativo que se produzcan en el ámbito de los distintos laboratorios proyectados.
-
-> 6. Desarrollar e implementar un repositorio y wiki de acceso abierto (Open Data) con el conjunto de datos, publicaciones y aportaciones del presente proyecto sobre ficción, creación transmedial y posverdad en la cultura mediática contemporánea, con el fin de facilitar y potenciar a través de éste el establecimiento posterior de redes de investigación y de colaboración afines.
+> 3. Fomentar la vinculación de la investigación teórico-crítica con la creación y producción de obras de ficción experimental en régimen de laboratorios de innovación, así como reforzar el carácter internacional de la investigación objeto del presente proyecto.
           
 ---
 
