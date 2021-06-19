@@ -557,11 +557,11 @@ https://investigacion.ugr.es/informacion/noticias/resolucion-provisional-proyect
 
 **Elogios:**
 
-> De la impureza
+> De la hibridación
 
-> De la colectividad
+> De la cultura colectiva
 
-> De las Ciencias Humanas y Sociales
+> De las ciencias humanas y sociales
 
 
 
