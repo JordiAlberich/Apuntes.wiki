@@ -209,7 +209,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **De los libros y capítulos de libro aportados (18), más de la mitad de éstos han sido publicados en editoriales de calidad contrastada indexadas en Scholarly Publishers Indicators (SPI), 7 en el primer tercil de la categoría Comunicación, 5 en el segundo tercil, y 4 más en el tercer y último tercil.**
 
-**Editor, coordinador y coautor de antologías editoriales de referencia:**
+**Editor, coordinador y coautor de dos antologías editoriales de referencia:**
 
 > **Comunicación audiovisual digital. Nuevos medios, nuevos usos, nuevas formas**. Alberich-Pascual, Jordi & Roig Telo, Antoni (Eds.). Barcelona: Editorial UOC. (2005; 2009). Nº de citas: 124 (Google Scholar), con reseñas en revistas científicas especializadas como ZER. Obra destacada e incluida en el directorio final de publicaciones académicas científicas de referencia en el informe final 'La investigación y los estudios de comunicación en Cataluña (2004-2006), del Dr. Miquel de Moragas i Spà, Universitat Autònoma de Barcelona, 2007.
 
