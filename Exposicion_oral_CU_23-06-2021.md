@@ -367,6 +367,8 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **6. La asignatura de Teoría y análisis del discurso audiovisual en el Plan de Estudios del Grado en Comunicación Audiovisual de la Universidad de Granada**
 
+> https://grados.ugr.es/audiovisual/pages/infoacademica/guiasdocentes
+
 ---
 
 ### II.3. PROPUESTA CURRICULAR
@@ -375,7 +377,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **2. Objetivos y competencias**
 
-**3. [Temario de la asignatura](https://drive.google.com/file/d/1PmKQqryp-ifi9Hl1Fq4ydgr8QlvfFqWu/view?usp=sharing)**
+**[3. Temario de la asignatura](https://drive.google.com/file/d/1PmKQqryp-ifi9Hl1Fq4ydgr8QlvfFqWu/view?usp=sharing)**
 
 > **I. Conocimiento histórico de los paradigmas relacionados con las teorías de la comunicación audiovisual: ¿qué es el cine?, ¿qué es un autor?.**
 
@@ -472,7 +474,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ---
 
-### III.2 TRANSMEDIALIZACIÓN Y CROWDSOURCING EN LA CULTURA MEDIÁTICA CONTEMPORÁNEA 
+###  [III.2 TRANSMEDIALIZACIÓN Y CROWDSOURCING EN LA CULTURA MEDIÁTICA CONTEMPORÁNEA](https://www.nar-trans.com/evento/seminario-transmedializacion-programa/) 
 
 **1. Emergencia y auge del crowdsourcing como práctica cultural**
 
@@ -496,14 +498,14 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 ### III.3 PROYECTO(S) DE INVESTIGACIÓN
 
-* Resumen
-* Palabras clave
-* Antecedentes y estado actual de los conocimientos científico-técnicos de la materia del proyecto
-* Hipótesis de partida, objetivos generales y adecuación
-* Cronograma
-* Impacto esperado de los resultados
-* Relación de investigadores que componen el equipo de investigación
-* Bibliografía básica
+_* Resumen_
+_* Palabras clave_
+_* Antecedentes y estado actual de los conocimientos científico-técnicos de la materia del proyecto_
+_* Hipótesis de partida, objetivos generales y adecuación_
+_* Cronograma_
+_* Impacto esperado de los resultados_
+_* Relación de investigadores que componen el equipo de investigación_
+_* Bibliografía básica_
           
 **1. Transmedialización y crowdsourcing en las narrativas de ficción y no ficción audiovisuales, periodísticas, dramáticas y literarias (NARTRANS2)**
 
@@ -586,5 +588,5 @@ https://investigacion.ugr.es/informacion/noticias/resolucion-provisional-proyect
 > De las ciencias humanas y sociales
 
 
-
+![](https://data.pixiz.com/output/user/frame/preview/400x400/6/0/7/3/1233706_6b7ea.jpg)
 
