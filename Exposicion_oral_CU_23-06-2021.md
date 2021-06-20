@@ -588,5 +588,5 @@ https://investigacion.ugr.es/informacion/noticias/resolucion-provisional-proyect
 > De las ciencias humanas y sociales
 
 
-![](https://data.pixiz.com/output/user/frame/preview/400x400/6/0/7/3/1233706_6b7ea.jpg)
+![](https://i.pinimg.com/474x/93/b5/f9/93b5f9913d2e4316cd6e541c67b9aed0.jpg)
 
