@@ -335,7 +335,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **3. La enseñanza universitaria de la Comunicación Audiovisual en la sociedad de la información**
 
-> _Debe eludirse una concepción rígida del conjunto del sector y de la cultura audiovisual. Frente a una visión segmentada (cuando no exclusivista) del profesional/titulado de Comunicación Audiovisual focalizada únicamente en su proyección a través de su incorporación en alguna de las principales empresas productoras audiovisuales, creemos que la enseñanza universitaria hoy de la Comunicación Audiovisual debe tener en cuenta las posibilidades variables que inaugura la comunicación digital y en red._ 
+> _"Debe eludirse una visión segmentada (cuando no exclusivista) del profesional/titulado de Comunicación Audiovisual focalizada únicamente en su proyección a través de su incorporación en alguna de las principales empresas productoras audiovisuales (...) la enseñanza universitaria hoy de la Comunicación Audiovisual debe tener en cuenta de forma creciente las posibilidades emergentes de la comunicación digital y en red"._ 
 
 **4. Convergencias e hibridaciones de sector audiovisual y sector multimedia**
 
@@ -353,17 +353,17 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **4. Los estudios de Información y Comunicación en la Facultad de Comunicación y Documentación de la Universidad de Granada**
 
-* 1983-84, inicio Diplomatura en Biblioteconomía y Documentación
-* 1994-95, inicio Licenciatura en Documentación
-* 2006-07, inicio Licenciatura en Comunicación Auiovisual
-* 2010-11, inicio Grado en Comunicación Audiovisual
-* 2016-17, inicio Máster Oficial en Nuevos Medios Interactivos y Periodismo Multimedia
+> * 1983-84, inicio Diplomatura en Biblioteconomía y Documentación
+> * 1994-95, inicio Licenciatura en Documentación
+> * 2006-07, inicio Licenciatura en Comunicación Auiovisual
+> * 2010-11, inicio Grado en Comunicación Audiovisual
+> * 2016-17, inicio Máster Oficial en Nuevos Medios Interactivos y Periodismo Multimedia
 
 > Bolaños-Carmona, J. & Alberich Pascual, J. (2020). “Los estudios de Información y Comunicación en la Universidad de Granada”. En: Docencia e Investigación en Comunicación en España. Observatorio ATIC, nº3. M. del Mar Ramírez y Jorge Clemente (Coords.). Madrid: Editorial Comunicación Social.
 
 **5. El proceso de diseño del Grado en Comunicación Audiovisual de la Universidad de Granada en el marco universitario de Andalucía**
 
-> Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica De Comunicación y Tecnologías Emergentes, Vol.7(3), 113-130. 
+> Alberich Pascual, J., Guarinos, V., & Mañas Valle, S. (2012). “Adaptación al EEES del Título de Grado en Comunicación”. Revista ICONO14 Revista Científica de Comunicación y Tecnologías Emergentes, Vol.7(3), 113-130. 
 
 **6. La asignatura de Teoría y análisis del discurso audiovisual en el Plan de Estudios del Grado en Comunicación Audiovisual de la Universidad de Granada**
 
@@ -515,7 +515,7 @@ https://www.nar-trans.com/
 
 > 3. Contribuir a la experimentación creativa de nuevos formatos de producciones transmediales desde una perspectiva interdisciplinar,  provocando nuevas colaboraciones entre la investigación académica y el mundo empresarial interesado en este tipo de creatividad. 
 
-> 4. Fomentar, a través de un foco específico en el conocimiento, la descripción 	y visibilización de fórmulas, estrategias y equipos-empresas productoras de creaciones colaborativas transmediales, especialmente aquellas de orientación social, que consideramos fundamentales en el contexto actual de las culturas digitales interactivas.
+> 4. Fomentar, a través de un foco específico en el conocimiento, la descripción y visibilización de fórmulas, estrategias y equipos-empresas productoras de creaciones colaborativas transmediales, especialmente aquellas de orientación social, que consideramos fundamentales en el contexto actual de las culturas digitales interactivas.
 
 > 5. Determinar las ventajas e inconvenientes de estos nuevos modelos de creación cultural a través del contacto directo y la experiencia conjunta con agentes, iniciativas y empresas audiovisuales de economía social y colaborativa, en los ámbitos nacional y europeo.
 
