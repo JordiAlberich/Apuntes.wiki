@@ -347,6 +347,12 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **4. Los estudios de Información y Comunicación en la Facultad de Comunicación y Documentación de la Universidad de Granada**
 
+* 1983-84, inicio Diplomatura en Biblioteconomía y Documentación
+* 1994-95, inicio Licenciatura en Documentación
+* 2006-07, inicio Licenciatura en Comunicación Auiovisual
+* 2010-11, inicio Grado en Comunicación Audiovisual
+* 2016-17, inicio Máster Oficial en Nuevos Medios Interactivos y Periodismo Multimedia
+
 > Bolaños-Carmona, J. & Alberich Pascual, J. (2020). “Los estudios de Información y Comunicación en la Universidad de Granada”. En: Docencia e Investigación en Comunicación en España. Observatorio ATIC, nº3. M. del Mar Ramírez y Jorge Clemente (Coords.). Madrid: Editorial Comunicación Social.
 
 **5. El proceso de diseño del Grado en Comunicación Audiovisual de la Universidad de Granada en el marco universitario de Andalucía**
