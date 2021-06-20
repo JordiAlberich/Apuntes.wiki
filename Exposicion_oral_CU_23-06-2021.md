@@ -321,6 +321,12 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **1. La Universidad en el siglo XXI**
 
+> 1. Sin libertad por parte de todos sus componentes no hay posibilidad formativa ni investigadora.
+> 2. La universidad no puede renunciar a formar a sus estudiantes bajo el principio de máxima exigencia.
+> 3. La universidad no puede, bajo ningún concepto, abdicar ni ceder en su 'método'.
+> 4. Graduarse debe ser equivalente a capacitarse en conocimientos, competencias y habilidades para un ejercicio profesional, pero también capacitarse en responsabilidad social.
+> 5. La universidad debe reivindicarse como defensora de la verdad ante el avance de la cultura de la posverdad.
+
 > “Valores e imagen pública de la Universidad en la era digital: veracidad ante la posverdad”, Ponencia presentada por Antonio Ángel Ruiz Rodríguez, Presidente de la Conferencia Española de Defensores Universitarios (CEDU), en el marco del XXI Encuentro Estatal de Defensores Universitarios (León, 24 octubre 2018), en cuya redacción tomé parte como miembro (desde 2015) del Comité Asesor de la Oficina del Defensor de la Universidad de Granada.
 
 **2. Opacidades analíticas, complejidad y burocratización del campo científico de la Comunicación**
@@ -329,7 +335,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **3. La enseñanza universitaria de la Comunicación Audiovisual en la sociedad de la información**
 
-> "Debe eludirse una concepción rígida del conjunto del sector y de la cultura audiovisual. Frente a una visión segmentada (cuando no exclusivista) del profesional/titulado de Comunicación Audiovisual focalizada únicamente en su proyección a través de su incorporación en alguna de las principales empresas productoras audiovisuales, creemos que la enseñanza universitaria hoy de la Comunicación Audiovisual debe tener en cuenta las posibilidades variables que inaugura la comunicación digital y en red". 
+> _Debe eludirse una concepción rígida del conjunto del sector y de la cultura audiovisual. Frente a una visión segmentada (cuando no exclusivista) del profesional/titulado de Comunicación Audiovisual focalizada únicamente en su proyección a través de su incorporación en alguna de las principales empresas productoras audiovisuales, creemos que la enseñanza universitaria hoy de la Comunicación Audiovisual debe tener en cuenta las posibilidades variables que inaugura la comunicación digital y en red._ 
 
 **4. Convergencias e hibridaciones de sector audiovisual y sector multimedia**
 
@@ -369,7 +375,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 **2. Objetivos y competencias**
 
-**3. Temario de la asignatura**
+**3. [Temario de la asignatura](https://drive.google.com/file/d/1PmKQqryp-ifi9Hl1Fq4ydgr8QlvfFqWu/view?usp=sharing)**
 
 > **I. Conocimiento histórico de los paradigmas relacionados con las teorías de la comunicación audiovisual: ¿qué es el cine?, ¿qué es un autor?.**
 
@@ -406,6 +412,16 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 **4. Recursos**
 
 **5. Metodología docente**
+
+> (1) Centralidad del estudiante
+
+> (2) Aprendizaje reflexivo
+
+> (3) Recursos y técnicas docentes
+
+> (4) Sesiones teórico-prácticas
+
+> (5) Más allá del aula
 
 **6. Evaluación**
 
