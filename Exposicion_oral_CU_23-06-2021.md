@@ -355,7 +355,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 > * 1983-84, inicio Diplomatura en Biblioteconomía y Documentación
 > * 1994-95, inicio Licenciatura en Documentación
-> * 2006-07, inicio Licenciatura en Comunicación Auiovisual
+> * 2006-07, inicio Licenciatura en Comunicación Audiovisual
 > * 2010-11, inicio Grado en Comunicación Audiovisual
 > * 2016-17, inicio Máster Oficial en Nuevos Medios Interactivos y Periodismo Multimedia
 
