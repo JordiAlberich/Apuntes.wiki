@@ -27,7 +27,7 @@ II. PROYECTO DOCENTE
 
 III. PROYECTO INVESTIGADOR
 
-IV. AGRADECIMIENTOS Y REIVINDICACIONES
+IV. AGRADECIMIENTOS Y ELOGIOS
 
 ---
 
@@ -561,7 +561,7 @@ https://investigacion.ugr.es/informacion/noticias/resolucion-provisional-proyect
 
 ---
 
-## IV. AGRADECIMIENTOS Y REIVINDICACIONES
+## IV. AGRADECIMIENTOS Y ELOGIOS
 
 ![](https://ychef.files.bbci.co.uk/976x549/p01khxt2.jpg)
 
@@ -579,7 +579,7 @@ https://investigacion.ugr.es/informacion/noticias/resolucion-provisional-proyect
 
 > A la Universidad de Granada
 
-**Reivindicaciones:**
+**Elogios:**
 
 > De la hibridación
 
