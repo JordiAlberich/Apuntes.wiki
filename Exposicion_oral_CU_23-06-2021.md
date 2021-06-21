@@ -231,7 +231,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 > **Plataformas y proyectos de crowdsourcing y crowdfunding cinematográfico en España (2007-2011)**. Martínez-Gallardo, F.D. & Alberich-Pascual, J. (2013). Historia y Comunicación Social, Vol. 18, Servicio de Publicaciones de la Universidad Complutense de Madrid, ISSN 1137-0734.
 
-> **Exploraciones transmedia en la creación cinematográfica colaborativa iberoamericana contemporánea**. Alberich-Pascual, J. & Gómez-Pérez, F.J. (2016). ArtNodes, Journal on Art, Science & Technology, Vol. 18, Fundació per a la Universitat Oberta de Catalunya, ISSN 1695-5951.
+> **Transmedia explorations in contemporary Ibero-American collaborative film-making**. Alberich-Pascual, J. & Gómez-Pérez, F.J. (2016). ArtNodes, Journal on Art, Science & Technology, Vol. 18, Fundació per a la Universitat Oberta de Catalunya, ISSN 1695-5951.
 
 > **Tiento para una Estética transmedia. Vectores estéticos en la creación, producción, uso y consumo de narrativas transmediales**. Alberich-Pascual, J.; Gómez-Pérez, F.J. (2017). Tropelías. Revista de Teoría de la Literatura y Literatura Comparada, Vol. 28, Universidad de Zaragoza, España, ISSN 2255-5463.
 
