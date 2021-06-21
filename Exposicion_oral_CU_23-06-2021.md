@@ -323,7 +323,7 @@ IP GRUPO DE INVESTIGACIÓN PAIDI:
 
 > 1. Sin libertad por parte de todos sus componentes no hay posibilidad formativa ni investigadora.
 > 2. La universidad no puede renunciar a formar a sus estudiantes bajo el principio de máxima exigencia.
-> 3. La universidad no puede, bajo ningún concepto, abdicar ni ceder en su 'método'.
+> 3. La universidad no puede, bajo ningún concepto, abdicar ni ceder en rigor metodológico.
 > 4. Graduarse debe ser equivalente a capacitarse en conocimientos, competencias y habilidades para un ejercicio profesional, pero también capacitarse en responsabilidad social.
 > 5. La universidad debe reivindicarse como defensora de la verdad ante el avance de la cultura de la posverdad.
 
