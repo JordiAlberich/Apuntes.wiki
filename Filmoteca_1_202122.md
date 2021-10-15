@@ -1,7 +1,7 @@
 
 ## Apuntes sesión Jordi Alberich-Pascual 2021-22
 
-![](https://res-3.cloudinary.com/dostuff-media/image/upload//c_fill,g_faces,f_auto,w_800/v1536151645/event-poster-9855949.jpg)
+![](https://www.karlstorkino.de/img/veranstaltung/ImLaufDerZeit.jpg)
 
 PROGRAMA 
 
