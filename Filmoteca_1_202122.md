@@ -3,10 +3,6 @@
 
 ![](https://www.karlstorkino.de/img/veranstaltung/ImLaufDerZeit.jpg)
 
-_Im Lauf der Zeit (Dir. Wim Wenders, 1976)_
-
-***
-
 PROGRAMA 
 
 * Las filmotecas: justificación, interés y razón de ser.
