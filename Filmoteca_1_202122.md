@@ -7,12 +7,12 @@ PROGRAMA
 
 * Las filmotecas: justificación, interés y razón de ser.
 * El archivo NO-DO.
+* **De filmotecas a centros de conservación y difusión de la cultura audiovisual y multimedia.**
+* **Direcciones cambiantes en la gestión y accesibilidad digital a la cinematografía.**
 * Fondos fílmicos. Fundamentos y desarrollo. La recuperación y preservación de soportes cinematográficos.
 * El caso de la Filmoteca de Andalucía. El Centro de documentación cinematográfica. La programación cinematográfica.
 * La digitalización del patrimonio audiovisual.
 * Normas internacionales y organismos para la conservación fílmica digital.
-* **De filmotecas a centros de conservación y difusión de la cultura audiovisual y multimedia.**
-* **Direcciones cambiantes en la gestión y accesibilidad digital a la cinematografía.**
 
 ***
 
