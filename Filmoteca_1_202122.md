@@ -2,8 +2,7 @@
 ## Apuntes sesión Jordi Alberich-Pascual 2021-22
 
 ![](https://www.karlstorkino.de/img/veranstaltung/ImLaufDerZeit.jpg)
-
-Im Lauf der Zeit (Dir. Wim Wenders, 1976)
+_Im Lauf der Zeit (Dir. Wim Wenders, 1976)_
 
 PROGRAMA 
 
