@@ -160,15 +160,15 @@ El concepto 'nuevos medios' resulta útil para subrayar la importancia históric
 
 **https://drive.google.com/file/d/1vsmGSlPrm1duoirqNmD_5IU-wMpQ3AWx/view?usp=sharing**
 
-**> 1. Representación numérica**
+> **1. Representación numérica**
 
-**> 2. Modularidad**
+> **2. Modularidad**
 
-**> 3. Automatización**
+> **3. Automatización**
 
-**> 4. Variabilidad**
+> **4. Variabilidad**
 
-**> 5. Transcodificación cultural**
+> **5. Transcodificación cultural**
 
 ***
 
