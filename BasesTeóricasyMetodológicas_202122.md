@@ -161,26 +161,24 @@ El concepto 'nuevos medios' resulta útil para subrayar la importancia históric
 **https://drive.google.com/file/d/1vsmGSlPrm1duoirqNmD_5IU-wMpQ3AWx/view?usp=sharing**
 
 **> 1. Representación numérica**
+
 **> 2. Modularidad**
+
 **> 3. Automatización**
+
 **> 4. Variabilidad**
+
 **> 5. Transcodificación cultural**
 
 ***
 
 ### I.2 LA REDEFINICIÓN CONTEMPORÁNEA DE LAS FORMAS DE USO Y CONSUMO COMUNICATIVO
 
-> (1) simulación/remediación de medios analógicos
+> (1) simulación/remediación de medios analógicos (MANOVICH, 2013; BOLTER & GRUSIN, 2010)
 
-> (MANOVICH, 2013; BOLTER & GRUSIN, 2010)
+> (2) hibridación/convergencia mediática (MANOVICH, 2013; JENKINS, 2006)
 
-> (2) hibridación/convergencia mediática
-
-> (MANOVICH, 2013; JENKINS, 2006)
-
-> (3) cultura participativa y colaborativa
-
-> (JENKINS, 2006; LESSIG, 2004)
+> (3) cultura participativa y colaborativa (JENKINS, 2006; LESSIG, 2004)
 
 ***
 
