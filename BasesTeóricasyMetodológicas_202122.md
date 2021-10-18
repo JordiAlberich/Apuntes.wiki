@@ -68,7 +68,7 @@ https://drive.google.com/file/d/1b_tNaRrUWUB-s9AA1QqIqLfRDensbzOU/view?usp=shari
 > _Martin Scorsese, Por qué las películas de Marvel no son cine, 2019._
 > https://drive.google.com/file/d/1RkIC2_ITJjfrCUeDDjnjQH7FMVrXlSkp/view?usp=sharing https://elpais.com/elpais/2019/11/06/opinion/1573066880_833386.html
 
-
+***
 
 > _The Third & The Seventh (Dir. Álex Román, 2009)._
 > https://drive.google.com/file/d/1DDelJG3MvYNuDGJztIV12HVGGs675EjB/view?usp=sharing
@@ -117,10 +117,9 @@ Algunas fuentes académicas "imprescindibles":
 
 Los debates teóricos actuales en torno a los 'nuevos medios' giran alrededor de una serie de complejos y profundos procesos de transformación que afectan al panorama de la comunicación (audiovisual) en el siglo XXI MARCO DEL DEBATE: voces evolucionistas / voces revolucionarias.
 
-http://www.revistalatinacs.org/074paper/1396/79es.html
-
-
 **¿QUÉ TIENEN DE 'NUEVO' LOS 'NUEVOS MEDIOS'?**
+
+http://www.revistalatinacs.org/074paper/1396/79es.html
 
 Una primera respuesta (incompleta) que goza de un amplio eco, es considerar que hablar de 'nuevos medios' es lo mismo que hablar de 'medios nuevos', es decir: referirnos a un conjunto de media emergentes que se definen en contraposición a otros medios anteriores y que por defecto podemos considerar como 'viejos'.
 
@@ -128,7 +127,7 @@ Así, el cine, la radio o la televisión se pueden considerar 'viejos medios', m
 
 
 
-PROBLEMAS-PELIGROS
+**PROBLEMAS-PELIGROS**
 
 La comprensión habitual de 'nuevos medios' a partir de la distinción entre medios emergentes (digitales) y medios tradicionales (analógicos):
 
@@ -147,13 +146,11 @@ La comprensión habitual de 'nuevos medios' a partir de la distinción entre med
 - Cada momento histórico tiene sus 'nuevos medios'. En cierto sentido,
 hablar de 'nuevos medios' no es nada nuevo.
 
-
-
-A MODO DE "CONCLUSIÓN NEGATIVA":
+**A MODO DE "CONCLUSIÓN NEGATIVA":**
 
 El concepto 'nuevos medios', como herramienta para definir unos medios en relación a otros, resulta una expresión problemática y poco esclarecedora.
 
-A MODO DE "CONCLUSIÓN POSITIVA":
+**A MODO DE "CONCLUSIÓN POSITIVA":**
 
 El concepto 'nuevos medios' resulta útil para subrayar la importancia histórica que han tenido los procesos de digitalización como motor de cambio en del sector/industria de la comunicación del siglo XXI.
 
@@ -161,17 +158,17 @@ El concepto 'nuevos medios' resulta útil para subrayar la importancia históric
 
 **LOS 5 PRINCIPIOS DE LOS NUEVOS MEDIOS, según Lev Manovich (2001)**
 
-https://drive.google.com/file/d/1vsmGSlPrm1duoirqNmD_5IU-wMpQ3AWx/view?usp=sharing
+**https://drive.google.com/file/d/1vsmGSlPrm1duoirqNmD_5IU-wMpQ3AWx/view?usp=sharing**
 
-> 1. Representación numérica
-> 2. Modularidad
-> 3. Automatización
-> 4. Variabilidad
-> 5. Transcodificación cultural
+**> 1. Representación numérica**
+**> 2. Modularidad**
+**> 3. Automatización**
+**> 4. Variabilidad**
+**> 5. Transcodificación cultural**
 
 ***
 
-### I.2 LA REDEFINICIÓN CONTEMPORÁNEA DE LAS FORMAS DE USO Y CONSUMO COMUNICATIVO (INTERNET COMO METAMEDIO)
+### I.2 LA REDEFINICIÓN CONTEMPORÁNEA DE LAS FORMAS DE USO Y CONSUMO COMUNICATIVO
 
 > (1) simulación/remediación de medios analógicos
 
