@@ -86,6 +86,9 @@ https://vimeo.com/7809605
 ### Capturing Avatar (Dir. James Cameron, 2010)
 https://drive.google.com/file/d/1P_tR0rsVogIX7PukN9hDpL1r8DU78Xg2/view?usp=sharing
 
+### Beyond Two Souls (Quantic Dream, 2013)
+https://drive.google.com/file/d/1LHW4CMn5XKRInyyP4-kcwskOq30Ows4z/view?usp=sharing
+
 ***
 
 ## III. EPÍLOGO 
