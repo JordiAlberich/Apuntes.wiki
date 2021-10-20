@@ -16,7 +16,7 @@ PROGRAMA
 
 ***
 
-## I. PREÁMBULO
+## I. PRÓLOGO
 
 ### Enrique HERRERA-VIEDMA; Javier LÓPEZ-GIJÓN (2013). Libraries Social Role in the Information Age. Science, Vol. 339, 22 March 2013.
 
