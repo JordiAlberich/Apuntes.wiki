@@ -49,6 +49,16 @@ https://drive.google.com/file/d/1sNhjK98c4GwZ4qBoBpkhhrFcVmf5XU6P/view?usp=shari
 
 - - -
 
+### Ángel QUINTANA, Después del cine. Imagen y realidad en la era digital, 2011
+https://drive.google.com/file/d/1jF470_7VmWKNKcgZmhUYJ5CJGEeLdmVt/view?usp=sharing                
+http://www.acantilado.es/catalogo/despues-del-cine-566.htm  
+
+### Martin SCORSESE, Por qué las películas de Marvel no son cine, 2019
+https://drive.google.com/file/d/1RkIC2_ITJjfrCUeDDjnjQH7FMVrXlSkp/view?usp=sharing
+https://elpais.com/elpais/2019/11/06/opinion/1573066880_833386.html 
+
+***
+
 ### Manuel J. LOMBARDO, Adiós a la Historia del cine, 2012
 https://drive.google.com/file/d/1CAgZK4ah44bZc6785TPhMnxKskNuUuaW/view?usp=sharing                                                       
 http://blogs.grupojoly.com/cine-y-otras-castastrofes/tag/manovich/ 
@@ -57,21 +67,11 @@ http://blogs.grupojoly.com/cine-y-otras-castastrofes/tag/manovich/
 https://drive.google.com/file/d/1VxzGYspp600kWAcYbVlyOxoLrdui_LCy/view?usp=sharing             
 http://bid.ub.edu/es/33/riambau2.htm
 
-- - -
-
 ### Natalia MARCOS, Si Shakespeare viviese hoy, escribiría para HBO, 2012
 https://drive.google.com/file/d/1yJeCAvu4aM3qq5qbnJAfvAJrIURQm9sR/view?usp=sharing
 http://sociedad.elpais.com/sociedad/2012/11/02/actualidad/1351882349_528064.html 
 
-### Martin SCORSESE, Por qué las películas de Marvel no son cine, 2019
-https://drive.google.com/file/d/1RkIC2_ITJjfrCUeDDjnjQH7FMVrXlSkp/view?usp=sharing
-https://elpais.com/elpais/2019/11/06/opinion/1573066880_833386.html 
-
 - - -
-
-### Ángel QUINTANA, Después del cine. Imagen y realidad en la era digital, 2011
-https://drive.google.com/file/d/1jF470_7VmWKNKcgZmhUYJ5CJGEeLdmVt/view?usp=sharing                
-http://www.acantilado.es/catalogo/despues-del-cine-566.htm  
 
 ### Lev MANOVICH, ¿Qué es el cine digital?, 1995
 https://drive.google.com/file/d/1nUzDPbs_fscPFYKL5C581sjMqJjGsVzo/view?usp=sharing                
