@@ -30,7 +30,7 @@ https://www.lib.ncsu.edu/huntlibrary
 
 ### Seattle Central Library
 
-http://oma.eu/projects/seattle-central-library
+https://www.spl.org/hours-and-locations/central-library
 
 ### Arlington Heights Memorial Library
 
