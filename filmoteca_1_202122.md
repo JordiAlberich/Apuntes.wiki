@@ -1,5 +1,5 @@
 
-## Apuntes sesión Jordi Alberich-Pascual 2021-22
+## Apuntes sesión Jordi Alberich Pascual 2021-22
 
 ![](https://www.karlstorkino.de/img/veranstaltung/ImLaufDerZeit.jpg)
 
