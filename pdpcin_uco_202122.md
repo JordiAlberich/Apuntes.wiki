@@ -1,40 +1,28 @@
-Máster en Cinematografía 
+### Apuntes sesiones Jordi Alberich Pascual, 4 de febrero de 2022
 
-Producción, Dirección y Postproducción Cinematográficas
-
-Universidad de Córdoba
-
-2021-22
+## El proceso de producción, dirección y postproducción de proyectos cinematográficos
 
 ![](https://www.accountingweb.co.uk/sites/default/files/styles/inline_banner/public/istock-157198651.jpg?itok=m9hlR4uM)
 
-Preámbulo(s)
+***
 
-- Un chiste para empezar
+## Preámbulo(s)
 
-- Procedencias heterogéneas ...
+> Un chiste para empezar ...
 
-- Sobre la problemática cientificidad de la producción, dirección y postproducción cinematográficas ...
+> Procedencias heterogéneas ...
 
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+> Sobre la problemática cientificidad de la producción, dirección y postproducción cinematográficas ...
 
-El proceso de producción de proyectos cinematográficos
+***
 
-Jordi Alberich Pascual, Dpto. Información y Comunicación, UGR
-
-(1) El ABC de la producción cinematográfica
-
-(2) Dejar que hable el propio cine ...
-
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
-
-I. EL 'ABC' DE LA PRODUCCIÓN CINEMATOGRÁFICA
+## I. EL 'ABC' DE LA PRODUCCIÓN CINEMATOGRÁFICA
 
 Una recomendación bibliográfica básica
 
 MARTÍNEZ ABADÍA, José & FERNÁNDEZ DÍEZ, Federico (2014: 2ª edición revisada). Manual del productor audiovisual. Barcelona: Editorial UOC.
- 
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+***
 
 FASES DEL PROCESO AUDIOVISUAL (conceptualización habitual)
      
