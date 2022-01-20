@@ -1,10 +1,10 @@
+Máster en Cinematografía 
 
-Máster en Cinematografía
 Producción, Dirección y Postproducción Cinematográficas
-Universidad de Córdoba
-2021-22
 
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+Universidad de Córdoba
+
+2021-22
 
 ![](https://www.accountingweb.co.uk/sites/default/files/styles/inline_banner/public/istock-157198651.jpg?itok=m9hlR4uM)
 
