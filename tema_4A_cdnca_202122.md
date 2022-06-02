@@ -1,4 +1,4 @@
-## Apuntes Sesión Licencias Creative Commons CDNCA 2020-21
+## Apuntes Sesión Licencias Creative Commons CDNCA 2021-22
 
 ![](https://autoeditarte.com/wp-content/uploads/2018/07/Sin-t%C3%ADtulo-1.jpg)
 
@@ -10,7 +10,7 @@
 
 (1) Incremento, explosión, crecimiento exponencial de difusión/publicación de contenidos on-line ... 
 
-(2) Auge del movimiento por la ciencia abierta, declaración DORA, cultura de datos abiertos, Open Knowledge Foundation, MOOCs, OpenCourseWare ...
+(2) Auge del movimiento por la 'Common Culture' (cultura de dominio público), declaración DORA, cultura de datos abiertos (Open Data), Open Knowledge Foundation, MOOCs, OpenCourseWare ...
 
 _**(over 1.4 billion works have been shared and counting!)**_
 
