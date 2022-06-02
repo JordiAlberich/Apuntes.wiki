@@ -121,7 +121,7 @@ Fuente: http://biblioteca.uoc.edu/sites/default/files/copyright_Es.pdf
 
 [#aCienciaCerca, Unidad de Cultura Científica de la Universidad de Granada](https://www.youtube.com/watch?v=6jC4y1oP4eI&list=PL9bUmTqTetzbT8ehtKnzkQENPcg2vPEhw&index=1)
 
-[Transmedia Narratives: Introduction, Artnodes, Journal on Art, Science and Technology](https://www.raco.cat/index.php/Artnodes/article/view/n18-sanchez-alberich-rosendo/408675)
+[Mosaic: Diseño, Interacción, Tecnologías](https://mosaic.uoc.edu/2020/06/03/flash-is-dead-long-live-flash-apuntes-para-una-epistemologia-del-software-de-autor/)
 
 ***
 ### BANCOS DE RECURSOS DE IMÁGENES CC
