@@ -1,5 +1,5 @@
 
-## Apuntes sesión Jordi Alberich Pascual 2021-22
+## Apuntes sesión Jordi Alberich Pascual 2022-23
 
 ![](https://www.karlstorkino.de/img/veranstaltung/ImLaufDerZeit.jpg)
 
@@ -42,12 +42,16 @@ https://www.uvu.edu/library/
 
 ***
 
-## II. DIRECCIONES CAMBIANTES EN EL ESCENARIO CINEMATOGRÁFICO; CINEFILIA Y CREACIÓN FÍLMICA DIGITAL
+## II. DIRECCIONES CAMBIANTES EN EL ESCENARIO CINEMATOGRÁFICO: CINEFILIA Y CREACIÓN FÍLMICA DIGITAL
 
 ### Im Lauf der Zeit (Dir. Wim Wenders, 1976)
 https://drive.google.com/file/d/1sNhjK98c4GwZ4qBoBpkhhrFcVmf5XU6P/view?usp=sharing
 
 - - -
+
+### Manuel J. LOMBARDO, Adiós a la Historia del cine, 2012
+https://drive.google.com/file/d/1CAgZK4ah44bZc6785TPhMnxKskNuUuaW/view?usp=sharing                                                       
+http://blogs.grupojoly.com/cine-y-otras-castastrofes/tag/manovich/ 
 
 ### Ángel QUINTANA, Después del cine. Imagen y realidad en la era digital, 2011
 https://drive.google.com/file/d/1jF470_7VmWKNKcgZmhUYJ5CJGEeLdmVt/view?usp=sharing                
@@ -58,20 +62,6 @@ https://drive.google.com/file/d/1RkIC2_ITJjfrCUeDDjnjQH7FMVrXlSkp/view?usp=shari
 https://elpais.com/elpais/2019/11/06/opinion/1573066880_833386.html 
 
 ***
-
-### Manuel J. LOMBARDO, Adiós a la Historia del cine, 2012
-https://drive.google.com/file/d/1CAgZK4ah44bZc6785TPhMnxKskNuUuaW/view?usp=sharing                                                       
-http://blogs.grupojoly.com/cine-y-otras-castastrofes/tag/manovich/ 
-
-### Esteve RIAMBAU, El cine en la era digital, 2014
-https://drive.google.com/file/d/1VxzGYspp600kWAcYbVlyOxoLrdui_LCy/view?usp=sharing             
-http://bid.ub.edu/es/33/riambau2.htm
-
-### Natalia MARCOS, Si Shakespeare viviese hoy, escribiría para HBO, 2012
-https://drive.google.com/file/d/1yJeCAvu4aM3qq5qbnJAfvAJrIURQm9sR/view?usp=sharing
-http://sociedad.elpais.com/sociedad/2012/11/02/actualidad/1351882349_528064.html 
-
-- - -
 
 ### Lev MANOVICH, ¿Qué es el cine digital?, 1995
 https://drive.google.com/file/d/1nUzDPbs_fscPFYKL5C581sjMqJjGsVzo/view?usp=sharing                
