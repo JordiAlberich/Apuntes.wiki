@@ -70,14 +70,14 @@ http://www.upv.es/laboluz/revista/pages/numero5/rev-5/manovich.htm
 - - -
 
 ### The Third & The Seventh (Dir. Álex Román, 2009)
-https://drive.google.com/file/d/1DDelJG3MvYNuDGJztIV12HVGGs675EjB/view?usp=sharing                      
+https://drive.google.com/file/d/1fbFTz4JjPJceAi8VcJYfunJPxIyrfKAU/view?usp=sharing                      
 https://vimeo.com/7809605
 
 ### Capturing Avatar (Dir. James Cameron, 2010)
-https://drive.google.com/file/d/1P_tR0rsVogIX7PukN9hDpL1r8DU78Xg2/view?usp=sharing
+https://drive.google.com/file/d/1Ab8gFt15FC3j1opC5dkvb22-uVE7RJHj/view?usp=sharing
 
 ### Beyond Two Souls (Quantic Dream, 2013)
-https://drive.google.com/file/d/1LHW4CMn5XKRInyyP4-kcwskOq30Ows4z/view?usp=sharing
+https://drive.google.com/file/d/1xMjV_5aN2zdprg54t-Z6kCsPsqHasojS/view?usp=sharing
 
 ***
 
