@@ -45,7 +45,7 @@ https://www.uvu.edu/library/
 ## II. DIRECCIONES CAMBIANTES EN EL ESCENARIO CINEMATOGRÁFICO: CINEFILIA Y CREACIÓN FÍLMICA DIGITAL
 
 ### Im Lauf der Zeit (Dir. Wim Wenders, 1976)
-https://drive.google.com/file/d/1sNhjK98c4GwZ4qBoBpkhhrFcVmf5XU6P/view?usp=sharing
+https://drive.google.com/file/d/1-tdokCs3yowXi-9CiL8dlDC7OjRJM0Xv/view?usp=sharing
 
 - - -
 
