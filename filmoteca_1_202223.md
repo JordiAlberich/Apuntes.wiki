@@ -59,7 +59,7 @@ http://www.acantilado.es/catalogo/despues-del-cine-566.htm
 
 ### Martin SCORSESE, Por qué las películas de Marvel no son cine, 2019
 https://drive.google.com/file/d/1RkIC2_ITJjfrCUeDDjnjQH7FMVrXlSkp/view?usp=sharing
-https://elpais.com/elpais/2019/11/06/opinion/1573066880_833386.html 
+https://drive.google.com/file/d/1t0DGxThzipjvHunprV310BgtSWPT1av3/view?usp=sharing 
 
 ***
 
