@@ -32,11 +32,11 @@ https://www.lib.ncsu.edu/huntlibrary
 
 https://www.spl.org/hours-and-locations/central-library
 
-### FINESTRES
+### Finestres
 
 https://www.llibreriafinestres.com/es/category/club-de-lectura/
 
-### CAFEBRERÍA
+### Cafebrería ad hoc
 
 https://cafebreriaadhoc.com/
 
