@@ -32,13 +32,13 @@ https://www.lib.ncsu.edu/huntlibrary
 
 https://www.spl.org/hours-and-locations/central-library
 
-### Arlington Heights Memorial Library
+### FINESTRES
 
-http://www.ahml.info/
+https://www.llibreriafinestres.com/es/category/club-de-lectura/
 
-### UVU Library
+### CAFEBRERÍA
 
-https://www.uvu.edu/library/
+https://cafebreriaadhoc.com/
 
 ***
 
