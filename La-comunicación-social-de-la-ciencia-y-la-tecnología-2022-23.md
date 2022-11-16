@@ -16,7 +16,7 @@
 
 ***
 
-![](https://www.editorialuoc.cat/media/resources/public/90/9015/90152c7305ae4e12bb3a91fb871fc8cc.jpg)
+![](https://m.media-amazon.com/images/I/51ulQTT-BlL._SR600%2C315_PIWhiteStrip%2CBottomLeft%2C0%2C35_SCLZZZZZZZ_FMpng_BG255%2C255%2C255.jpg)
 
 [Manuel Goyanes (2017). Desafío a la investigación estandar en comunicación: Crítica y alternativas.](https://books.google.es/books/about/Desaf%C3%ADo_a_la_investigaci%C3%B3n_est%C3%A1ndar_e.html?id=YFgtEAAAQBAJ&printsec=frontcover&source=kp_read_button&hl=es&redir_esc=y#v=onepage&q&f=false)
 
