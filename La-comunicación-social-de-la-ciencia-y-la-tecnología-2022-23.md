@@ -25,9 +25,9 @@
 ![](https://pictures.abebooks.com/inventory/31147806910.jpg)
 
 
-**[DNA. The secret of Photo 51 (NOVA, 2011)](https://drive.google.com/file/d/1B00vFEn8GPinOOeFI512kztYa7S9rnqg/view?usp=sharing)**
+[DNA. The secret of Photo 51 (NOVA, 2011)](https://drive.google.com/file/d/1B00vFEn8GPinOOeFI512kztYa7S9rnqg/view?usp=sharing)
 
-**[James Watson. TED Talks (2005)](https://drive.google.com/file/d/1TpXVht6502iSc8XrGC2uHVqHJxhLvQfT/view?usp=sharing)**
+[James Watson. TED Talks (2005)](https://drive.google.com/file/d/1TpXVht6502iSc8XrGC2uHVqHJxhLvQfT/view?usp=sharing)
 
 
 ***
