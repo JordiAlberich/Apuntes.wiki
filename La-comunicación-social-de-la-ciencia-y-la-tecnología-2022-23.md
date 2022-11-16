@@ -1,11 +1,6 @@
-## La comunicación social de la ciencia y la tecnología 2022-23
+## Sesión 2 La comunicación social de la ciencia y la tecnología 2022-23, Jueves 17 de Noviembre de 2022
 
 ![](https://www.granadahoy.com/2019/05/21/granada/fotografia-derecha-identifican-Franklin-Gosling_1356774314_104659990_1200x675.jpg)
-
-***
-
-### Sesión 2, Jueves 17 de Noviembre de 2022
-
 
 ***
 
