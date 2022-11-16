@@ -21,6 +21,8 @@
 
 ***
 
+![](https://www.editorialuoc.cat/media/resources/public/90/9015/90152c7305ae4e12bb3a91fb871fc8cc.jpg)
+
 [Manuel Goyanes (2017). Desafío a la investigación estandar en comunicación: Crítica y alternativas.](https://books.google.es/books/about/Desaf%C3%ADo_a_la_investigaci%C3%B3n_est%C3%A1ndar_e.html?id=YFgtEAAAQBAJ&printsec=frontcover&source=kp_read_button&hl=es&redir_esc=y#v=onepage&q&f=false)
 
 ***
@@ -28,10 +30,12 @@
 ![](https://pictures.abebooks.com/inventory/31147806910.jpg)
 
 
-The secret of Photo 51
+[DNA. The secret of Photo 51 (NOVA, 2011)](https://drive.google.com/file/d/1B00vFEn8GPinOOeFI512kztYa7S9rnqg/view?usp=sharing)
 
 
 
 ***
 
-Brian Goldman
+![](https://www.cbc.ca/mediacentre/content/images/whitecoatblackart-750.jpg)
+
+[Brian Goldman. White Coat, Black Art (CBC Radio, 2007-actualidad)](https://drive.google.com/file/d/1bMHIWOPo9L_xC-AcVwJ0bA-3Bt3Qy2I3/view?usp=sharing)
