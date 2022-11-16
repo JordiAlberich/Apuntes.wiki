@@ -8,12 +8,13 @@
 
 [WAGENSBERG, Jorge (1998). "¿Qué es la ciencia?". En: Ideas para la imaginación impura. Barcelona: Editorial Tusquets, pp. 4-5.](https://drive.google.com/file/d/118GyTz3Mr5lXpoYGKD6ynrAPbtUVAdgQ/view?usp=sharing)
 
+***
 
+[¿Neutrinos más rápidos que la luz?](http://sociedad.elpais.com/sociedad/2011/09/22/actualidad/1316642410_850215.html)
 
-http://sociedad.elpais.com/sociedad/2011/09/22/actualidad/1316642410_850215.html
+***
 
-https://www.lavanguardia.com/natural/20221102/8590689/misterio-circulos-hadas-namibia-nueva-hipotesis-larga-polemica-cientifica.html?utm_source=pocket_saves
-
+[Los círculos de hadas de Namibia](https://www.lavanguardia.com/natural/20221102/8590689/misterio-circulos-hadas-namibia-nueva-hipotesis-larga-polemica-cientifica.html)
 
 ***
 
@@ -25,7 +26,12 @@ https://www.lavanguardia.com/natural/20221102/8590689/misterio-circulos-hadas-na
 
 ***
 
+![](https://imagessl4.casadellibro.com/a/l/t7/34/9780753828434.jpg)
+
+
 The secret of Photo 51
+
+
 
 ***
 
