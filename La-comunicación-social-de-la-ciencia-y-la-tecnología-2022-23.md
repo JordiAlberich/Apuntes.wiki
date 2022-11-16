@@ -18,7 +18,7 @@
 
 ![](https://0.academia-photos.com/attachment_thumbnails/51795023/mini_magick20180818-2371-1q7uh80.png?1534625704)
 
-[Manuel Goyanes (2017). Desafío a la investigación estandar en comunicación: Crítica y alternativas.](https://books.google.es/books/about/Desaf%C3%ADo_a_la_investigaci%C3%B3n_est%C3%A1ndar_e.html?id=YFgtEAAAQBAJ&printsec=frontcover&source=kp_read_button&hl=es&redir_esc=y#v=onepage&q&f=false)
+**[Manuel Goyanes (2017). Desafío a la investigación estandar en comunicación: Crítica y alternativas.](https://books.google.es/books/about/Desaf%C3%ADo_a_la_investigaci%C3%B3n_est%C3%A1ndar_e.html?id=YFgtEAAAQBAJ&printsec=frontcover&source=kp_read_button&hl=es&redir_esc=y#v=onepage&q&f=false)**
 
 ***
 
@@ -35,3 +35,5 @@
 ![](https://www.cbc.ca/mediacentre/content/images/whitecoatblackart-750.jpg)
 
 **[Brian Goldman. White Coat, Black Art (CBC Radio, 2007-actualidad)](https://drive.google.com/file/d/1bMHIWOPo9L_xC-AcVwJ0bA-3Bt3Qy2I3/view?usp=sharing)**
+
+***
