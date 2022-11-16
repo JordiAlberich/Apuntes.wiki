@@ -4,7 +4,7 @@
 
 ***
 
-**[WAGENSBERG, Jorge (1998). "¿Qué es la ciencia?". En: Ideas para la imaginación impura. Barcelona: Editorial Tusquets, pp. 4-5.](https://drive.google.com/file/d/118GyTz3Mr5lXpoYGKD6ynrAPbtUVAdgQ/view?usp=sharing)**
+**[Jorge Wagensberg (1998). "¿Qué es la ciencia?". En: Ideas para la imaginación impura. Barcelona: Editorial Tusquets, pp. 4-5.](https://drive.google.com/file/d/118GyTz3Mr5lXpoYGKD6ynrAPbtUVAdgQ/view?usp=sharing)**
 
 [¿Neutrinos más rápidos que la luz?](http://sociedad.elpais.com/sociedad/2011/09/22/actualidad/1316642410_850215.html)
 
