@@ -4,7 +4,7 @@
 
 ***
 
-![](https://m.media-amazon.com/images/I/81hUdEkz3HL.jpg)
+![](https://cloud10.todocoleccion.online/libros-segunda-mano-ciencias/tc/2021/10/18/16/294380868.jpg)
 
 **[Jorge Wagensberg (1998). "¿Qué es la ciencia?". En: Ideas para la imaginación impura. Barcelona: Editorial Tusquets, pp. 4-5.](https://drive.google.com/file/d/118GyTz3Mr5lXpoYGKD6ynrAPbtUVAdgQ/view?usp=sharing)**
 
