@@ -1,10 +1,10 @@
-# La comunicación social de la ciencia y la tecnología 2022-23
+## La comunicación social de la ciencia y la tecnología 2022-23
 
 ![](https://www.granadahoy.com/2019/05/21/granada/fotografia-derecha-identifican-Franklin-Gosling_1356774314_104659990_1200x675.jpg)
 
 ***
 
-## Sesión 2, Jueves 17 de Noviembre de 2022
+### Sesión 2, Jueves 17 de Noviembre de 2022
 
 [WAGENSBERG, Jorge (1998). "¿Qué es la ciencia?". En: Ideas para la imaginación impura. Barcelona: Editorial Tusquets, pp. 4-5.](https://drive.google.com/file/d/118GyTz3Mr5lXpoYGKD6ynrAPbtUVAdgQ/view?usp=sharing)
 
