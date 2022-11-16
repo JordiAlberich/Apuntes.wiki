@@ -12,7 +12,7 @@
 
 ***
 
-[Alan Sokal (1996). Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity](https://drive.google.com/file/d/12EUowxenikfNBvlK1uXvVT8ThrGQjT_E/view?usp=sharing)
+**[Alan Sokal (1996). Transgressing the Boundaries: Towards a Transformative Hermeneutics of Quantum Gravity](https://drive.google.com/file/d/12EUowxenikfNBvlK1uXvVT8ThrGQjT_E/view?usp=sharing)**
 
 ***
 
@@ -25,12 +25,13 @@
 ![](https://pictures.abebooks.com/inventory/31147806910.jpg)
 
 
-[DNA. The secret of Photo 51 (NOVA, 2011)](https://drive.google.com/file/d/1B00vFEn8GPinOOeFI512kztYa7S9rnqg/view?usp=sharing)
+**[DNA. The secret of Photo 51 (NOVA, 2011)](https://drive.google.com/file/d/1B00vFEn8GPinOOeFI512kztYa7S9rnqg/view?usp=sharing)**
 
+**[James Watson. TED Talks (2005)](https://drive.google.com/file/d/1TpXVht6502iSc8XrGC2uHVqHJxhLvQfT/view?usp=sharing)**
 
 
 ***
 
 ![](https://www.cbc.ca/mediacentre/content/images/whitecoatblackart-750.jpg)
 
-[Brian Goldman. White Coat, Black Art (CBC Radio, 2007-actualidad)](https://drive.google.com/file/d/1bMHIWOPo9L_xC-AcVwJ0bA-3Bt3Qy2I3/view?usp=sharing)
+**[Brian Goldman. White Coat, Black Art (CBC Radio, 2007-actualidad)](https://drive.google.com/file/d/1bMHIWOPo9L_xC-AcVwJ0bA-3Bt3Qy2I3/view?usp=sharing)**
