@@ -26,7 +26,7 @@
 
 ***
 
-![](https://imagessl4.casadellibro.com/a/l/t7/34/9780753828434.jpg)
+![](https://pictures.abebooks.com/inventory/31147806910.jpg)
 
 
 The secret of Photo 51
