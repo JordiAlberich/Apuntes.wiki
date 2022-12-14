@@ -22,8 +22,11 @@
 
 ***
 
-![](https://pictures.abebooks.com/inventory/31147806910.jpg)
+[Comportamientos paradójicos en el proceso de producción y publicación del conocimiento científico (El Diario.es, 1 de diciembre de 2022)](https://www.eldiario.es/cienciacritica/comportamientos-paradojicos-proceso-produccion-publicacion-conocimiento-cientifico_132_9758174.html?utm_source=pocket_reader)
 
+***
+
+![](https://pictures.abebooks.com/inventory/31147806910.jpg)
 
 [DNA. The secret of Photo 51 (NOVA, 2011)](https://drive.google.com/file/d/1-jeu3Gb_Zqp2Y0QvVcrqau5z95Pa9q_2/view?usp=sharing)
 
