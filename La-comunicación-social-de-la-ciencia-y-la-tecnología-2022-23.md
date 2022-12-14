@@ -22,7 +22,7 @@
 
 ***
 
-[Comportamientos paradójicos en el proceso de producción y publicación del conocimiento científico (El Diario.es, 1 de diciembre de 2022)](https://www.eldiario.es/cienciacritica/comportamientos-paradojicos-proceso-produccion-publicacion-conocimiento-cientifico_132_9758174.html?utm_source=pocket_reader)
+**[Comportamientos paradójicos en el proceso de producción y publicación del conocimiento científico (El Diario.es, 1 de diciembre de 2022)](https://www.eldiario.es/cienciacritica/comportamientos-paradojicos-proceso-produccion-publicacion-conocimiento-cientifico_132_9758174.html?utm_source=pocket_reader)**
 
 ***
 
